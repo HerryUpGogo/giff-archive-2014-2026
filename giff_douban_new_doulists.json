@@ -1,0 +1,41 @@
+﻿{
+    "searched_at":  "2026-11-29",
+    "source_scope":  "豆瓣用户豆列全量枚举（Hello, World! / Lerry_li，共299个创建豆列）+ 360搜索、搜狗、必应 site:douban.com 检索",
+    "known_skipped":  [
+                          {
+                              "id":  "162539528",
+                              "year":  2025,
+                              "total":  130,
+                              "note":  "已提取，本次不重复",
+                              "edition":  11,
+                              "title":  "全●2025年第11届美国格伦代尔国际电影节"
+                          },
+                          {
+                              "id":  "159943529",
+                              "year":  2024,
+                              "total":  108,
+                              "note":  "已提取，本次不重复",
+                              "edition":  10,
+                              "title":  "第10届格伦代尔国际电影节(美国)(2024年)"
+                          }
+                      ],
+    "new_doulists":  [
+                         {
+                             "id":  "164710984",
+                             "title":  "片单｜2025年第11届美国格伦代尔国际电影节",
+                             "edition":  11,
+                             "year":  2025,
+                             "total":  1,
+                             "url":  "https://www.douban.com/doulist/164710984/",
+                             "items":  [
+                                           {
+                                               "title":  "A King\u0027s Curtain",
+                                               "url":  "https://movie.douban.com/subject/38399296/",
+                                               "year":  2026
+                                           }
+                                       ],
+                             "note":  "同一创建者的第11届独立片单，仅1部影片，与162539528（130部）不重复"
+                         }
+                     ],
+    "not_found":  "2014–2023 各届（第1–9届）以及第12届及以后：豆瓣不存在对应豆列/片单"
+}

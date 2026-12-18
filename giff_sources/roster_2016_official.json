@@ -1,0 +1,786 @@
+[
+ {
+  "film": "Crawdad Bulgar",
+  "cat": "Music Video",
+  "dur": "0:04:43",
+  "block": "Block ON1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Sugar!",
+  "cat": "Feature Film",
+  "dur": "1:21:00",
+  "block": "Block ON1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Scamps & Goons",
+  "cat": "Short Film",
+  "dur": "0:19:49",
+  "block": "Block A1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Pitch",
+  "cat": "Student Film",
+  "dur": "0:23:00",
+  "block": "Block A1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Rose Garden",
+  "cat": "Student Film",
+  "dur": "0:13:15",
+  "block": "Block A1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Two Steps Away",
+  "cat": "Student Film",
+  "dur": "0:08:05",
+  "block": "Block A1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Old Man and The Pears",
+  "cat": "Animation",
+  "dur": "0:05:01",
+  "block": "Block A1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Adventures of Lucy",
+  "cat": "Student Film",
+  "dur": "0:15:00",
+  "block": "Block A1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Book of Living & Dying",
+  "cat": "Student Film",
+  "dur": "0:12:35",
+  "block": "Block A2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "A New York Love Story",
+  "cat": "Short Film",
+  "dur": "0:06:00",
+  "block": "Block A2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Blazing Saddles",
+  "cat": "Short Film",
+  "dur": "0:11:32",
+  "block": "Block A2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Julia",
+  "cat": "Student Film",
+  "dur": "0:09:22",
+  "block": "Block A2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "LA Secret Spots: Newcomb's Ranch",
+  "cat": "Documentary",
+  "dur": "0:10:45",
+  "block": "Block A2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "My Dad Didn't Believe In Heaven",
+  "cat": "Short Film",
+  "dur": "0:10:00",
+  "block": "Block A2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Rag Doll",
+  "cat": "Short Film",
+  "dur": "0:09:16",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Arts & Crafts",
+  "cat": "Short Film",
+  "dur": "0:05:28",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "May I Die",
+  "cat": "Short Film",
+  "dur": "0:14:45",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Cut Me a Little More",
+  "cat": "Short Film",
+  "dur": "0:13:03",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Oct 23rd",
+  "cat": "Short Film",
+  "dur": "0:10:00",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Bloody Donny's Fingers",
+  "cat": "Student Film",
+  "dur": "0:18:00",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Bloody Luck",
+  "cat": "Short Film",
+  "dur": "0:13:01",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Dreamalities",
+  "cat": "Experimental",
+  "dur": "0:19:30",
+  "block": "Block A3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Thomas Salonga Showcase",
+  "cat": "Short Shorts",
+  "dur": "0:30:00",
+  "block": "Block B1A:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Vintage Glorious Glendale",
+  "cat": "Documentary",
+  "dur": "1:59:01",
+  "block": "Block B1A:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Stranger Inside",
+  "cat": "Feature Film",
+  "dur": "1:24:21",
+  "block": "Block B2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Remake",
+  "cat": "Feature Film",
+  "dur": "1:36:55",
+  "block": "Block X1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "LIMBO",
+  "cat": "Short Film",
+  "dur": "0:08:20",
+  "block": "Block X1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Coming to Terms Trailer",
+  "cat": "Student Film",
+  "dur": "0:01:17",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Coming to Terms",
+  "cat": "Student Film Short",
+  "dur": "0:12:07",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Echo",
+  "cat": "Short Film",
+  "dur": "0:12:38",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The OCD",
+  "cat": "Student Film Short",
+  "dur": "0:14:09",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Apartar",
+  "cat": "Student Film Short",
+  "dur": "0:14:11",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Advance",
+  "cat": "Student Film Short",
+  "dur": "0:04:58",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "That's Opportunity Knocking",
+  "cat": "Short Film",
+  "dur": "0:22:01",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Oprima Numero Dos",
+  "cat": "Short Film",
+  "dur": "0:03:30",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Goodbye at the End of the World",
+  "cat": "Music Video",
+  "dur": "0:04:22",
+  "block": "Block B3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "UnSlut: A Documentary Film",
+  "cat": "Documentary",
+  "dur": "0:38:08",
+  "block": "Block X2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Behind the Cove",
+  "cat": "Documentary",
+  "dur": "1:45:00",
+  "block": "Block C3A:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Aram Aram",
+  "cat": "Feature Film",
+  "dur": "1:19:28",
+  "block": "Block X3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Flight Fright",
+  "cat": "Short Film",
+  "dur": "0:06:55",
+  "block": "Block C4:",
+  "venue": "MGN"
+ },
+ {
+  "film": "KEOMA / BLACK",
+  "cat": "Music Video",
+  "dur": "0:04:30",
+  "block": "Block C4:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Sex Toy",
+  "cat": "Short Film",
+  "dur": "0:08:12",
+  "block": "Block C4:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Day In The Life: Sleeper Agent",
+  "cat": "Short Shorts",
+  "dur": "0:05:54",
+  "block": "Block C4:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Havresc: Stand On Courage",
+  "cat": "Documentary",
+  "dur": "0:35:00",
+  "block": "Block C4:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Where is She Now",
+  "cat": "Feature Film",
+  "dur": "1:59:00",
+  "block": "Block C4A:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Trophy Man",
+  "cat": "Animation",
+  "dur": "0:03:09",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Duhkha",
+  "cat": "Animation",
+  "dur": "0:03:45",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Agrinoui",
+  "cat": "Animation",
+  "dur": "0:19:40",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Notorious Corn",
+  "cat": "Animation",
+  "dur": "0:01:15",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Trace",
+  "cat": "Animation",
+  "dur": "0:04:08",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Sweetwater Seas in 100 Words",
+  "cat": "Short Shorts",
+  "dur": "0:02:07",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Lucky Star",
+  "cat": "Student Film",
+  "dur": "0:18:22",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Eclipse",
+  "cat": "Short Film",
+  "dur": "0:13:31",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "A Dance in the Green Garden",
+  "cat": "Short Shorts",
+  "dur": "0:07:55",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Interrumpere",
+  "cat": "Short Shorts",
+  "dur": "0:04:53",
+  "block": "Block D1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "A Capella",
+  "cat": "Web Series",
+  "dur": "0:06:32",
+  "block": "Block X5:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Breaking Legs",
+  "cat": "Feature Film",
+  "dur": "1:38:00",
+  "block": "Block X5:",
+  "venue": "MGN"
+ },
+ {
+  "film": "At the End of the Line",
+  "cat": "Music Video",
+  "dur": "0:05:00",
+  "block": "Block X5:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Vanishing Borders",
+  "cat": "Documentary",
+  "dur": "1:30:40",
+  "block": "Block X5:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Umishu",
+  "cat": "Short Film",
+  "dur": "0:15:00",
+  "block": "Block D3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Choice In Quantum",
+  "cat": "Short Film",
+  "dur": "0:17:05",
+  "block": "Block D3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Cold",
+  "cat": "Short Film",
+  "dur": "0:10:54",
+  "block": "Block D3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Anniversary",
+  "cat": "Short Film",
+  "dur": "0:05:55",
+  "block": "Block D3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Back",
+  "cat": "Short Film",
+  "dur": "0:19:00",
+  "block": "Block D3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Theory of Passion",
+  "cat": "Short Short",
+  "dur": "0:06:00",
+  "block": "Block D3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Redeemers",
+  "cat": "Short Film",
+  "dur": "0:20:00",
+  "block": "Block D3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Killing Ed",
+  "cat": "Documentary",
+  "dur": "1:34:00",
+  "block": "Block X6:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Resident Forever",
+  "cat": "Documentary",
+  "dur": "1:31:26",
+  "block": "Block D4:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Jasmine",
+  "cat": "Feature Film",
+  "dur": "1:20:00",
+  "block": "Block D5:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Call",
+  "cat": "Short Film",
+  "dur": "0:20:00",
+  "block": "Block D5:",
+  "venue": "MGN"
+ },
+ {
+  "film": "To Be Delivered",
+  "cat": "Short Film",
+  "dur": "0:16:44",
+  "block": "Block E2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "South Bureau Homicide",
+  "cat": "Documentary",
+  "dur": "1:18:00",
+  "block": "Block E2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "A King's Betrayal",
+  "cat": "Short Film",
+  "dur": "0:08:27",
+  "block": "Block F1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Blue Apples",
+  "cat": "Short Shorts",
+  "dur": "0:06:34",
+  "block": "Block F1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Other Side of Home",
+  "cat": "Documentary",
+  "dur": "0:40:00",
+  "block": "Block F2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Our Last Stand",
+  "cat": "Documentary",
+  "dur": "0:58:00",
+  "block": "Block F2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Little Star",
+  "cat": "Short Film",
+  "dur": "0:18:36",
+  "block": "Block F3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Break, Blow, Burn",
+  "cat": "Experimental Film",
+  "dur": "1:17:51",
+  "block": "Block F3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Operation Route 66",
+  "cat": "Documentary",
+  "dur": "1:30:19",
+  "block": "Block G1:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Thank You Rebbe",
+  "cat": "Short Film",
+  "dur": "0:13:57",
+  "block": "Block G2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Lunch Time!",
+  "cat": "Short Film",
+  "dur": "0:12:01",
+  "block": "Block G2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "I Will Rise",
+  "cat": "Music Video",
+  "dur": "0:04:30",
+  "block": "Block G2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Last Tear",
+  "cat": "Documentary",
+  "dur": "0:53:00",
+  "block": "Block G2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Me3",
+  "cat": "Short Film",
+  "dur": "0:16:56",
+  "block": "Block G2:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The New Sexy",
+  "cat": "Short Shorts",
+  "dur": "0:06:59",
+  "block": "Block G3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "The Chase",
+  "cat": "Short Shorts",
+  "dur": "0:05:15",
+  "block": "Block G3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "PLUG",
+  "cat": "Short Film",
+  "dur": "0:16:21",
+  "block": "Block G3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Finding Fortune",
+  "cat": "Feature Film",
+  "dur": "0:47:22",
+  "block": "Block G3:",
+  "venue": "MGN"
+ },
+ {
+  "film": "Liberating a Continent: John Paul II and the Fall of Communism",
+  "cat": "Documentary",
+  "dur": "1:32:33",
+  "block": "Block P1:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Guadalupe: The Miracle and the Message",
+  "cat": "Documentary",
+  "dur": "0:58:30",
+  "block": "Block P2:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Rock N' Roll Island",
+  "cat": "Documentary",
+  "dur": "0:31:59",
+  "block": "Block P2:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Faux Show",
+  "cat": "Web Series",
+  "dur": "0:49:00",
+  "block": "Block P3:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Miss Beverly Hills Ghost Episodes 1-6",
+  "cat": "Web Series",
+  "dur": "0:30:00",
+  "block": "Block P3:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Eden of Three",
+  "cat": "Short Film",
+  "dur": "0:14:44",
+  "block": "Block P3:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Speak Now",
+  "cat": "Feature Film",
+  "dur": "1:30:00",
+  "block": "Block P4:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Seeking Valentina",
+  "cat": "Short Film",
+  "dur": "0:20:29",
+  "block": "Block P5:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Index Funds: The 12-Step Recovery Program for Active Investors",
+  "cat": "Documentary",
+  "dur": "1:12:00",
+  "block": "Block P5:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Aveline",
+  "cat": "Short Shorts",
+  "dur": "0:02:19",
+  "block": "Block P6:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Bernie and Rebecca",
+  "cat": "Short Film",
+  "dur": "0:14:55",
+  "block": "Block P6:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Back Where She Came From",
+  "cat": "Short Film",
+  "dur": "0:09:49",
+  "block": "Block P6:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Short Term",
+  "cat": "Student Film",
+  "dur": "0:17:04",
+  "block": "Block P6:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Stuck In Time",
+  "cat": "Short Shorts",
+  "dur": "0:05:39",
+  "block": "Block P6:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Through the Rocky Southwest",
+  "cat": "Student Film",
+  "dur": "0:05:05",
+  "block": "Block P6:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Nevus",
+  "cat": "Student Film",
+  "dur": "0:08:40",
+  "block": "Block P8:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Next",
+  "cat": "Short Film",
+  "dur": "0:06:28",
+  "block": "Block P8:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Karmic",
+  "cat": "Short Film",
+  "dur": "0:10:30",
+  "block": "Block P8:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Bedtime",
+  "cat": "Short Shorts",
+  "dur": "0:03:13",
+  "block": "Block P8:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Cradle",
+  "cat": "Short Film",
+  "dur": "0:11:00",
+  "block": "Block P8:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Essential Tremors",
+  "cat": "Short Film",
+  "dur": "0:11:00",
+  "block": "Block P8:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Travis: The True Story of Travis Walton",
+  "cat": "Documentary",
+  "dur": "1:30:00",
+  "block": "Block P9:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Find Me",
+  "cat": "Feature Film",
+  "dur": "1:22:51",
+  "block": "Block P11:",
+  "venue": "PAC"
+ },
+ {
+  "film": "Everything",
+  "cat": "Short Film",
+  "dur": "0:15:54",
+  "block": "Block P11:",
+  "venue": "PAC"
+ }
+]

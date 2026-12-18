@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格伦代尔国际电影节 2023 年（第 9 届） · 按官方竞赛类别</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --line:#e8eaed; --txt:#1f2328; --sub:#6b7280;
+  --green:#00a05a; --blue:#2b6cb0; --chipbg:#f2f4f6;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--txt);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",sans-serif;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+header.hero{
+  background:linear-gradient(135deg,#1f2937,#374151 60%,#4b5563);
+  color:#fff;padding:38px 0 30px;margin-bottom:26px;
+  box-shadow:0 1px 0 rgba(0,0,0,.06);
+}
+header.hero .wrap{padding-bottom:0}
+header.hero h1{font-size:26px;line-height:1.4;margin:0 0 10px;font-weight:700;letter-spacing:.3px}
+header.hero .sub{font-size:14px;color:#d9dee5;margin:2px 0}
+header.hero .badges{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+header.hero .badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:3px 12px;font-size:12.5px;color:#eef2f6;
+}
+.layout{display:grid;grid-template-columns:1fr 232px;gap:26px;align-items:start}
+@media (max-width:1024px){.layout{grid-template-columns:1fr}}
+nav.toc{
+  position:sticky;top:16px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:14px 12px;max-height:calc(100vh - 40px);overflow:auto;
+}
+nav.toc .t{font-size:12.5px;color:var(--sub);letter-spacing:.6px;margin:2px 6px 8px;text-transform:uppercase}
+nav.toc a{display:block;padding:5px 8px;border-radius:7px;font-size:13.5px;color:#374151}
+nav.toc a:hover{background:#f1f3f5;text-decoration:none}
+nav.toc a.sub{padding-left:18px;font-size:12.8px;color:#6b7280}
+nav.toc a.active{background:#eafaef;color:#0b7a45;font-weight:600}
+main{min-width:0}
+section.season{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 18px;margin:0 0 22px}
+section.season>h2{
+  font-size:20px;margin:0 0 6px;padding:0 0 12px;border-bottom:2px solid var(--green);
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+}
+section.season>h2 .cnt{font-size:13px;color:var(--sub);font-weight:400}
+h3.sec{
+  font-size:15.5px;margin:26px 0 12px;padding-left:10px;border-left:4px solid var(--green);
+  color:#111827;font-weight:700;
+}
+h4.sub{font-size:14.5px;margin:20px 0 10px;color:#374151}
+p{font-size:14.6px}
+p.note{background:#f8fafc;border:1px solid var(--line);border-left:4px solid #cbd5e1;border-radius:8px;padding:10px 14px;color:#475569;font-size:13.8px;margin:12px 0}
+dl.fields{border-top:1px solid var(--line);margin:14px 0 10px;padding-top:10px}
+dl.fields div{display:grid;grid-template-columns:96px 1fr;gap:6px;padding:3px 0;font-size:14px;line-height:1.75}
+dl.fields dt{color:var(--sub);font-size:13.4px;letter-spacing:.2px}
+dl.fields dd{margin:0;color:#111827;word-break:break-word}
+article.film{
+  display:grid;grid-template-columns:112px 1fr;gap:18px;padding:18px 0;
+  border-bottom:1px dashed var(--line);
+}
+article.film:last-child{border-bottom:none}
+article.film.noposter{grid-template-columns:1fr}
+article.film.oneline{grid-template-columns:1fr}
+.poster{width:112px}
+.poster img{width:112px;border-radius:8px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#eef1f4;aspect-ratio:2/3;object-fit:cover}
+.film h4.fname{
+  font-size:17px;margin:0 0 2px;font-weight:700;line-height:1.45;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;
+}
+.film h4.fname .idx{
+  display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;padding:0 7px;
+  background:#eafaef;color:#0b7a45;border-radius:6px;font-size:12.5px;font-weight:700;
+}
+.film h4.fname .orig{font-size:14px;color:#4b5563;font-weight:500;font-style:italic}
+.film h4.fname .yr{font-size:13px;color:var(--sub);font-weight:400}
+.film .abstract{font-size:14.3px;color:#374151;margin:8px 0 8px}
+.film .abstract.tight{color:#4b5563}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.6px;padding:4px 11px;border-radius:999px;
+  background:var(--chipbg);border:1px solid var(--line);color:#374151;line-height:1.4;
+}
+.chip:hover{text-decoration:none;background:#e9edf1}
+.chip.imdb{border-color:#f5c518;background:#fff9e0;color:#7a5d00}
+.chip.douban{border-color:#d3e8d3;background:#f2fbf2;color:#0b7a45}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:13.2px;background:var(--card)}
+thead th{
+  background:#2f3742;color:#fff;font-weight:600;text-align:left;white-space:nowrap;
+  padding:9px 11px;border:none;position:sticky;top:0;
+}
+tbody td{padding:8px 11px;border-bottom:1px solid #eef0f2;vertical-align:top;color:#1f2328}
+tbody tr:nth-child(even){background:#fafbfc}
+tbody tr:hover{background:#f4faf6}
+tbody td:first-child{color:var(--sub);white-space:nowrap}
+details.appendix{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0;margin:0 0 18px;overflow:hidden}
+details.appendix>summary{
+  cursor:pointer;padding:18px 24px;font-size:17px;font-weight:700;color:#111827;
+  list-style:none;background:#fbfcfd;border-bottom:1px solid transparent;
+}
+details.appendix[open]>summary{border-bottom:1px solid var(--line)}
+details.appendix>summary::-webkit-details-marker{display:none}
+details.appendix>summary::before{content:"▸";color:var(--green);margin-right:10px;display:inline-block}
+details.appendix[open]>summary::before{content:"▾"}
+details.appendix .body{padding:6px 24px 18px}
+footer{color:var(--sub);font-size:12.6px;text-align:center;padding:30px 0 10px;border-top:1px solid var(--line);margin-top:30px}
+.tagline{font-size:12.6px;color:var(--sub);margin:2px 0 0}
+ul.lst{margin:10px 0 12px;padding-left:22px;font-size:14.2px;color:#1f2328}
+ul.lst li{margin:3px 0}
+code{background:#f1f3f5;border-radius:4px;padding:1px 5px;font-size:13px}
+header.hero .sub .hl{color:#fff;font-weight:600}
+</style>
+</head><body>
+<header class="hero"><div class="wrap">
+<h1>格伦代尔国际电影节 2023 年（第 9 届） · 按官方竞赛类别</h1>
+<p class="sub">格伦代尔国际电影节（GIFF）</p>
+<div class="badges">按官方竞赛类别 · 长片优先 · 组内 A-Z · 海报逐条核验 · 获奖标 ⭐</div>
+</div></header>
+<div class="wrap">
+<div class="layout">
+<main>
+<ul class="lst"><li>举办时间：2023-09-27 至 10-01</li><li>地点/形式：Glendale, CA</li><li>说明：第 9 届。官网存 2023 年影片指南（按放映 Program 编排，含主创与剧情简介），未单独公开提名/获奖页存档。</li><li>分组依据：该届官方未公布完整提名类别页，按官方影片指南为每部影片标示的<strong>类型单元</strong>分组。</li><li>类别顺序：<strong>长片 → 中片 → 短片 → 超短片 → 剧本</strong>；组内按英文片名 A-Z（忽略 The / A / An 冠词）；获奖标 ⭐。</li><li>海报口径：每张海报均经 <strong>OCR 文字核验</strong>或<strong>官方上传文件命名</strong>核对后绑定；无法自证者不配图。</li><li>图源标注：文件名以 <strong>net_ / web_ / omdb_ / off_</strong> 开头者为<strong>公开渠道检索到的同名海报</strong>（未获官方发布图；鼠标悬停图片可见“公开渠道同名”标注），其余为官方发布图；两类均要求图上文字或官方文件名与本条目片名一致，不一致者不配图。</li></ul>
+<section class="season" id="类别概览-按长片-中片-短片-超短片-剧本排序"><h2>类别概览（按长片 → 中片 → 短片 → 超短片 → 剧本排序）</h2>
+<div class="tablebox"><table><thead><tr><th>#</th><th>官方竞赛类别</th><th>层级</th><th>影片</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>长片（Feature）</td><td>长片</td><td>7</td><td>1</td></tr>
+<tr><td>2</td><td>纪录片（Documentary）</td><td>长片</td><td>6</td><td>0</td></tr>
+<tr><td>3</td><td>剧情短片（Drama）</td><td>短片</td><td>20</td><td>3</td></tr>
+<tr><td>4</td><td>喜剧短片（Comedy）</td><td>短片</td><td>11</td><td>1</td></tr>
+<tr><td>5</td><td>恐怖／惊悚短片（Horror/Thriller）</td><td>短片</td><td>7</td><td>1</td></tr>
+<tr><td>6</td><td>动作／悬疑短片（Action/Suspense）</td><td>短片</td><td>4</td><td>0</td></tr>
+<tr><td>7</td><td>学生影片（Student）</td><td>短片</td><td>19</td><td>1</td></tr>
+<tr><td>8</td><td>长片剧本（Feature Screenplay）</td><td>剧本</td><td>10</td><td>0</td></tr>
+<tr><td>9</td><td>短片剧本（Short Screenplay）</td><td>剧本</td><td>5</td><td>0</td></tr>
+<tr><td>—</td><td><strong>合计</strong></td><td>—</td><td>89</td><td>7</td></tr>
+</tbody></table></div>
+</section>
+<section class="season" id="长片-Feature"><h2>长片（Feature）</h2>
+<p>共 7 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-c693bb6671-poster.jpg" alt="DEPTH OF FIELD"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">景深</span><span class="orig">DEPTH OF FIELD</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>John F Uranday</dd></div>
+<div><dt>编剧</dt><dd>John F Uranday, Bobby Cloud</dd></div>
+<div><dt>制片</dt><dd>Bobby Cloud, Orlin Dobreff, Rafael Petardi, George Stroumboulopoulos, Tristan Salas Terry</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature, 1 hour 25 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 6 | Friday, September 29, 2023, 7:35pm</dd></div>
+</dl>
+<p class="abstract">两年前，查尔斯在一场他认为自己本可阻止的惨烈车祸中失去了妻子和孩子。如今他住在车库里，因为他不忍踏入那栋曾充满爱的房子；这时他听到从交恶的朋友家中传来声音——那是朋友家的寄养孩子瓦莱丽的声音。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-df4b4c3bc8-poster.jpg" alt="FLUORESCENT BEAST"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 2. 荧光野兽</span><span class="orig">FLUORESCENT BEAST</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Paul Osborne</dd></div>
+<div><dt>制片</dt><dd>Melanie Starks, Leslie Osborne</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature, 1 hour 31 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 16 | Saturday, September 30, 2023, 6:30pm</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳长片（Best Feature Film）·Melanie Starks、Leslie Osborne（制片）</dd></div>
+</dl>
+<p class="abstract">一名神秘高管派一个男人出差执行秘密任务。连他自己都不知道行程细节，他必须循着一连串神秘线索，揭开任务的真实性质。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt10172522/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_HE_WAY_38b99b.jpg" alt="HE WAY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">归途</span><span class="orig">HE WAY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Tata Feodoridi, Konstantin Frolov</dd></div>
+<div><dt>制片</dt><dd>Tata Feodoridi</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature, 1 hour 17 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 23 | Sunday, October 1, 2023, 2:00pm</dd></div>
+</dl>
+<p class="abstract">官方指南未提供</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/05566be0d8-poster.jpg" alt="HIDE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">躲藏</span><span class="orig">HIDE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Bixi Li</dd></div>
+<div><dt>制片</dt><dd>Bixi Li, Ruijia Wang</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature, 1 hour 32 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 4 | Friday, September 29, 2023, 5:15pm</dd></div>
+</dl>
+<p class="abstract">14 岁的乔伊因火灾而面容毁损，躺在医院病床上向一名警长讲述是什么让他的生活变成这样。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/77a18059bd-poster.jpg" alt="THE NANNY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">保姆</span><span class="orig">THE NANNY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Brian Reynolds</dd></div>
+<div><dt>制片</dt><dd>Morgan A. MacDouglas, Kimberly Connolly</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature, 1 hour 50 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 15 | Saturday, September 30, 2023, 4:30pm</dd></div>
+</dl>
+<p class="abstract">一对富裕夫妇从芬兰聘请一位年轻女孩照看他们的新生儿。这对新手父母本该沉浸在幸福之中，可为什么他们看起来像是在互相残杀？</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-bc09650197-poster.jpg" alt="OUTED"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">出柜之后</span><span class="orig">OUTED</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Blake Arthur (J. Senft)</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature, 1 hour 25 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 2 | Friday, September 29, 2023, 3:00pm</dd></div>
+</dl>
+<p class="abstract">刚高中毕业的奥利弗在父母发现他是同性恋后被赶出家门。他努力自力更生，设法筹措上大学的费用。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_SMILE_AS_YOU_KILL_0a8900.jpg" alt="SMILE AS YOU KILL"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">笑着杀戮</span><span class="orig">SMILE AS YOU KILL</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Michael Sarrow</dd></div>
+<div><dt>制片</dt><dd>Jon Carlo</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature, 1 hour 27 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 19 | Saturday, September 30, 2023, 9:35pm</dd></div>
+</dl>
+<p class="abstract">只剩几个月寿命，一个绝望的男人绑架了一位成功的广告总监，并提出一个要求：办一场在线筹款活动来支付治疗费用……否则就和他同命运。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt19365058/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="纪录片-Documentary"><h2>纪录片（Documentary）</h2>
+<p>共 6 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_BRAND_NEW_DAY_27a335.jpg" alt="BRAND NEW DAY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">崭新的一天</span><span class="orig">BRAND NEW DAY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Paul Mabon, Renee Chatman</dd></div>
+<div><dt>编剧</dt><dd>Paul Mabon</dd></div>
+<div><dt>制片</dt><dd>Andre Buchanan</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Documentary, 1 hour 32 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 17 | Saturday, September 30, 2023 , 7:10pm</dd></div>
+</dl>
+<p class="abstract">《崭新的一天》讲述疫情最严重时期职业诗人这一群体的故事。这个多元的艺术家团体中有一位桂冠诗人、一位 Def Poetry Jam 全国巡演成员、一位大学教授、一位国际诗歌巡演者，以及一位八次获得格莱美奖的人。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_THE_EYE_BEGINS_IN_THE_HAND_89aba2.jpg" alt="THE EYE BEGINS IN THE HAND"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">眼始于手</span><span class="orig">THE EYE BEGINS IN THE HAND</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Yehuda Sharim</dd></div>
+<div><dt>编剧</dt><dd>Lorena Alvarado</dd></div>
+<div><dt>制片</dt><dd>Elizabeth Michelle Lopez</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Documentary, 16 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 11 | Saturday, September 30, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">《眼睛始于双手》通过一位在奇卡诺艺术批评讨论中几乎缺席的艺术家鲁本·A·桑切斯的作品，致敬加州乡村农工的历史，同时也毫不煽情地清算许多文化工作者在付房租与创作追求之间挣扎的命运。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_THE_MISSING_BOYS_51f2e6.jpg" alt="THE MISSING BOYS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">失踪的男孩们</span><span class="orig">THE MISSING BOYS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Davide Catinari</dd></div>
+<div><dt>制片</dt><dd>Vox Day Soc. Coop</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Documentary, 54 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 9 | Friday, September 29, 2023, 9:50pm</dd></div>
+</dl>
+<p class="abstract">《失踪的男孩们》试图以电影方式重建一个关键的历史时期：代际裂痕催生了种种变化，从而促成新的人类学（社会、文化与美学）模型出现——这些模型继而改变了人们对当代世界的感知本身。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_NOTRE_VILLAGE_cae657.jpg" alt="NOTRE VILLAGE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">我们的村庄</span><span class="orig">NOTRE VILLAGE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Comes Chahbazian</dd></div>
+<div><dt>制片</dt><dd>Julien Contreau, Pauline Piris-Nury</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Documentary, 1 hour 7 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 21 | Sunday, October 1, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">90 年代初，在阿尔察赫（纳戈尔诺-卡拉巴赫），来自同一个村庄的平民志愿兵选择拿起武器抵抗，为解放他们的土地而战。他们轮流编织着属于自己的共同故事。在这种村庄生活里，日常的一举一动依然负载着战争无声的在场。三十年后，历史重演——战火再次燃起。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/ad3ddf2c54-poster.jpg" alt="WE THRIVE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">我们生长</span><span class="orig">WE THRIVE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>制片</dt><dd>Lisa Hagopian, Eric Harabadian</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Documentary, 1 hour 22 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 13 | Saturday, September 30, 2023, 2:15pm</dd></div>
+</dl>
+<p class="abstract">本纪录片表明，我们所有人都能超越生活中的挣扎与悲剧、超越祖先往往悲惨的历史，通过音乐活得蓬勃。我们看到一群风格各异却有着共同纽带的音乐人正是这样做的。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt27436519/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_WIENER_d469fb.jpg" alt="WIENER"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">香肠</span><span class="orig">WIENER</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Natalie Peracchio</dd></div>
+<div><dt>制片</dt><dd>Natalie Peracchio, Lauren Longstreet</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Documentary, 16 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">一部关于大学招生参观彻底搞砸了的「肉味」喜剧。</p>
+</div></article>
+</section>
+<section class="season" id="剧情短片-Drama"><h2>剧情短片（Drama）</h2>
+<p>共 20 部 · 获奖 3 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-b55486c75d-poster.jpg" alt="27 CHILDREN"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 1. 二十七个孩子</span><span class="orig">27 CHILDREN</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Daniel Wyland</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 18 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 14 | Saturday, September 30, 2023, 4:00pm</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳短片（Best Short Film）·Daniel Wyland</dd></div>
+</dl>
+<p class="abstract">40 岁、没有孩子的幼儿园老师安娜·佩特库（多萝西娅·彼得雷 饰，曾获 2005 年戛纳电影节最佳女演员）去看医生讨论化验结果——她多年来苦苦追问的问题得到了答案，同时也发现了在东欧共产主义阵营寄养体系下长大的后果。取材于真实事件。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt9821266/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Back-Home-Poster.png" alt="BACK HOME"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">归家</span><span class="orig">BACK HOME</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Bailey Castle</dd></div>
+<div><dt>编剧</dt><dd>David Cameli, Jeremy Schaye</dd></div>
+<div><dt>制片</dt><dd>David Cameli, Bailey Castle, Jules Quaas</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 15 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 22 | Sunday, October 1, 2023, 2:00pm</dd></div>
+</dl>
+<p class="abstract">父亲意外去世后，两个早已疏远的兄弟必须决定由谁来承担照顾患病母亲的责任。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_BEFORE_YOU_GO_7e1fb8.jpg" alt="BEFORE YOU GO"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">在你离开之前</span><span class="orig">BEFORE YOU GO</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Joe Thayer</dd></div>
+<div><dt>制片</dt><dd>David Ginsberg, Joe Thayer</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 10 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 12 | Saturday, September 30, 2023, 1:55pm</dd></div>
+</dl>
+<p class="abstract">一场家庭派对之后，两个少年聊着宇宙，回避着昨夜发生的事。他们约定在不得不面对新的现实之前，再一起喝最后一杯咖啡。这是青春期天真的最后时刻，却戛然而止。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-14d4baddde-poster.jpg" alt="BIENVENIDOS A LOS ANGELES"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 4. 欢迎来到洛杉矶</span><span class="orig">BIENVENIDOS A LOS ANGELES</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Lisa Cole</dd></div>
+<div><dt>制片</dt><dd>Vivian Johnson, Lisa Cole, Cindy Lu, Jolene Mendes, Benjamin O’Keefe, Lolia Etomi</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 17 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 20 | Sunday, October 1, 2023, 12:00pm</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳剧情短片（Best Drama Short）·Lisa Cole</dd></div>
+</dl>
+<p class="abstract">灵感来自真实事件，并在洛杉矶国际机场实地拍摄。影片讲述住在洛杉矶的尼日利亚单亲母亲伊玛尼，主动帮助一位素不相识的陌生人与其儿子团聚。然而伊玛尼发现，这一单纯的善举有可能危及她自己取得公民身份的道路。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt15560076/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/02fa2ba324-poster.jpg" alt="BROKEN"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">破碎</span><span class="orig">BROKEN</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Andrew Yi</dd></div>
+<div><dt>制片</dt><dd>Sophia Chang</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 13 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 20 | Sunday, October 1, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">德里克春假回家，却听到可能让整个家庭破裂的坏消息。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/0508e625c1-poster.jpg" alt="THE CAN"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">铁罐</span><span class="orig">THE CAN</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧/制片</dt><dd>Shadow C. LaValley</dd></div>
+<div><dt>导演</dt><dd>Shadow C. LaValley, Danielle Purdy</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 22 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 22 | Sunday, October 1, 2023, 2:00pm</dd></div>
+</dl>
+<p class="abstract">心气已碎的蒂姆在爱与失去之间挣扎，却从一只普通的罐头里发现了生活非凡的美。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-430bfc098b-poster.jpg" alt="CRACKS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">裂痕</span><span class="orig">CRACKS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Brian Edward Higgins, Jason Leonard Mildwaters, Anthony John Hicks</dd></div>
+<div><dt>制片</dt><dd>Brian Edward Higgins, Jason Leonard Mildwaters</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 8 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 12 | Saturday, September 30, 2023, 1:55pm</dd></div>
+</dl>
+<p class="abstract">短片《裂缝》以惊人的速度把观者抛入纷繁的异世界与多重感官冲击之中，体验视觉、声音、音乐与谜样世界的狂野融合。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-30b42746a2-poster.jpg" alt="CREATION"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">造物</span><span class="orig">CREATION</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Angel E. Vera</dd></div>
+<div><dt>制片</dt><dd>Georges N. Chamchoum</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 19 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 22 | Sunday, October 1, 2023, 2:00pm</dd></div>
+</dl>
+<p class="abstract">当一个来自未知国度的雕塑家被赋予意识，他便在滴答作响的落地钟声召唤下开始创造生命。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_EVER_SO_SLIGHTLY_d0d998.jpg" alt="EVER SO SLIGHTLY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">丝丝缕缕</span><span class="orig">EVER SO SLIGHTLY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 21 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 12 | Saturday, September 30, 2023, 1:55pm</dd></div>
+</dl>
+<p class="abstract">《微微而已》探讨我们为应对日常生活中不断袭来、无休无止的刺激所形成的应对机制与本能反应。我们大多数人都渴望平静与韧性，但怎样才能抵达那个噪音与攻击性不再有容身之处的地带？</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_THE_EXCHANGE_GIRL_6d2803.jpg" alt="THE EXCHANGE GIRL"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">10</span><span class="cn">换片女孩</span><span class="orig">THE EXCHANGE GIRL</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>George Larkin</dd></div>
+<div><dt>制片</dt><dd>George Larkin, Elizabeth Amery</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 12 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 14 | Saturday, September 30, 2023, 4:00pm</dd></div>
+</dl>
+<p class="abstract">《交换女孩》是一部短片纪录片，讲述在默片后期制作中于危险条件下工作的女性。这些岗位确实为女性进入电影工作提供了入口，但随着有声片的到来，这类工作突然消失。影片还探讨了伟大剪辑师之一玛格丽特·布斯如何正是由此起步，开启她的传奇生涯。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt27912549/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_IN_HER_EAR_71d81a.jpg" alt="IN HER EAR"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">11</span><span class="cn">在她耳边</span><span class="orig">IN HER EAR</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Kelsey Siepser</dd></div>
+<div><dt>制片</dt><dd>Ciaran Vejby</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 13 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 14 | Saturday, September 30, 2023, 4:00pm</dd></div>
+</dl>
+<p class="abstract">卢和马塞尔是两名三十多岁的创意工作者，婚姻恩爱，刚刚成为准父母。卢对自己身体的变化心情复杂，却已买遍所有怀孕书籍；马塞尔则活在当下。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt25446262/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-8220a65121-poster.jpg" alt="LA PIETRA"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 12. 石头</span><span class="orig">LA PIETRA</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Nikita Hattangady</dd></div>
+<div><dt>制片</dt><dd>Nouveau Journey Productions</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 15 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 14 | Saturday, September 30, 2023, 4:00pm</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳短片（Best Short Film）·Nikita Hattangady</dd></div>
+</dl>
+<p class="abstract">昔日的意大利歌剧歌手罗萨贝拉失去了生活的火花，直到挚友朱塞佩把她引见给一位睿智的妇人，帮她重拾魔力。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt26547834/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-fe9c06e2fd-poster.jpg" alt="LUCY’S LAST SONG"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">13</span><span class="cn">露西的最后一首歌</span><span class="orig">LUCY’S LAST SONG</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Raul Rosco Guerrero</dd></div>
+<div><dt>制片</dt><dd>Robert Craighead</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 21 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 22 | Sunday, October 1, 2023, 2:00pm</dd></div>
+</dl>
+<p class="abstract">《露西的最后一曲》讲述一个女人在多年分隔之后与疏远的父亲重新连接。随着夜色展开，他们的伤口被揭开，陈年旧账也被摊在阳光下。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14813204/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_MY_LITTLE_CAREGIVER_53c6b8.jpg" alt="MY LITTLE CAREGIVER"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">14</span><span class="cn">我的小护理员</span><span class="orig">MY LITTLE CAREGIVER</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Sam Solomon, Goldmond Fong</dd></div>
+<div><dt>编剧</dt><dd>Sam Solomon</dd></div>
+<div><dt>制片</dt><dd>Benjamin Bradley Gilbert, Sam Solomon, Goldmond Fong</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 15 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 20 | Sunday, October 1, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">当地护理机构定期上门的护士没有来上班，想象力丰富的 10 岁男孩以利亚抓住机会，与坐轮椅的母亲独处一天。下午一场短暂的争吵之后，以利亚醒来发现母亲神态异样，兴致勃勃地要陪儿子玩游戏。可这会不会好得不像真的？</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt27157223/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-058f7e437e-poster.jpg" alt="REAR"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">15</span><span class="cn">背面</span><span class="orig">REAR</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Edward Worthy</dd></div>
+<div><dt>制片</dt><dd>Edward Worthy, Telon Weathington, Danielle Worthy</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 20 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 20 | Sunday, October 1, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">当一名老师在孩子身上留下淤伤，一位提出异议的母亲无意间在她的南方黑人社区掀起了一场关于学校体罚的争论。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-d1661679fd-poster.jpg" alt="RECOGNITION"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">16</span><span class="cn">识别</span><span class="orig">RECOGNITION</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Maria Prieto</dd></div>
+<div><dt>编剧</dt><dd>Maria Prieto, Sara Eklund</dd></div>
+<div><dt>制片</dt><dd>Lily Darragh Harty</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 15 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 14 | Saturday, September 30, 2023, 4:00pm</dd></div>
+</dl>
+<p class="abstract">在不久的将来，一个沉溺于玫瑰色过往版本的女人向一位增强现实治疗师求助，以揭开自己记忆背后的黑暗真相。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_SLIPPERS_f140d1.jpg" alt="SLIPPERS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">17</span><span class="cn">拖鞋</span><span class="orig">SLIPPERS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Mark Ryan Walberg</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 13 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 12 | Saturday, September 30, 2023, 1:55pm</dd></div>
+</dl>
+<p class="abstract">父亲发来的一连串语无伦次的讯息，把乔一路引到加州沙漠深处，去收拾一场狂躁偏执发作留下的残局。然而途中她有两个发现：家里的其他人都已不愿再支持他；而他汽车的后备箱里塞满了数百只拖鞋……</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-e20eae5480-poster.jpg" alt="SWEETEST VACATION"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">18</span><span class="cn">最甜的假期</span><span class="orig">SWEETEST VACATION</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Ryan Stevens Harris</dd></div>
+<div><dt>编剧</dt><dd>John Michael Elfers, Ryan Stephens Harris, Phillip E. Walker, Alberto Anaya LÃ³pez, Hope D. Williams, Katherine Phillips, Margaret Newborn, Daniela Lugo, Franklin Whitlatch, Jacuetta Green</dd></div>
+<div><dt>制片</dt><dd>John Michael Elfers</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 6 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 22 | Sunday, October 1, 2023, 2:00pm</dd></div>
+</dl>
+<p class="abstract">曾在第 95 届奥斯卡颁奖礼电视转播中亮相的菲利普·E·沃克主演这部广受好评的、带赛林式风格的迷你短片，带观众在意识里展开一段黑色喜剧奇幻漫游。在那里，一位长者借助某种助力被推入另一个世界……</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt21979222/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Photo-7-TandT-Movie-Poster-2210-300.jpg" alt="THIS AND THAT"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">19</span><span class="cn">这个与那个</span><span class="orig">THIS AND THAT</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Katie Garibaldi</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 22 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 14 | Saturday, September 30, 2023, 4:00pm</dd></div>
+</dl>
+<p class="abstract">为了摆脱写作障碍，一位怀揣大志的准编剧决定不顾疑虑讲出自己的真相，同时应对离婚带来的艰难人生变化。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14346076/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/3958e7009a-poster.jpg" alt="WITH JOYFUL RING"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">20</span><span class="cn">以欢快的铃声</span><span class="orig">WITH JOYFUL RING</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Gary Karapetyan</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, 12 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 22 | Sunday, October 1, 2023, 2:00pm</dd></div>
+</dl>
+<p class="abstract">一个与抑郁抗争的男人，在节日期间渴望着一种喜乐的连结。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt17372776/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="喜剧短片-Comedy"><h2>喜剧短片（Comedy）</h2>
+<p>共 11 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_THE_BRAVE_LOCOMOTIVE_a38984.jpg" alt="THE BRAVE LOCOMOTIVE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">勇敢的小火车</span><span class="orig">THE BRAVE LOCOMOTIVE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Andrew Pierce Chesworth</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 17 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 10 | Saturday, September 30, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">一部带有 1940 年代风情的西部音乐故事：一列威猛的小火车面临一场令人心惊的灾难。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt16274342/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_DEATH_BY_KING_CAKE_014d44.jpg" alt="DEATH BY KING CAKE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">国王蛋糕致死</span><span class="orig">DEATH BY KING CAKE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Janssen Swent, David Luck</dd></div>
+<div><dt>编剧</dt><dd>David Luck</dd></div>
+<div><dt>制片</dt><dd>David Luck, Penny LeLeux, Doug Underwood, Janssen Swent, Brandon Masters</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 15 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 7 | Friday, September 29, 2023, 7:50pm</dd></div>
+</dl>
+<p class="abstract">黛西的梦想是成为演员，目标是考进表演艺术学校。她必须向招生主任介绍自己的家庭背景——考虑到黛西家族的经历里有职业摔角、敲诈勒索和一个致命的塑料婴儿，这或许是个难题。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt22879448/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_DINNER_FOR_SIX_f4df90.jpg" alt="DINNER FOR SIX"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">六人晚餐</span><span class="orig">DINNER FOR SIX</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Emily Kranking</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 6 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 7 | Friday, September 29, 2023, 7:50pm</dd></div>
+</dl>
+<p class="abstract">一个过度保护的家庭以荒诞的方式监视他们残疾女儿的初次约会。艾米莉·克兰金用她从小看惯的浪漫喜剧和迪士尼频道情景喜剧的形式，重述了自己初次约会的夸张版本。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt27327536/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film noposter">
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">生日宴</span><span class="orig">FÊTE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>海报</dt><dd>官方与公开渠道均未检索到经逐条核验的对应海报（不采用近似图或他片图片替代）</dd></div>
+<div><dt>导演</dt><dd>Krista Hovsepian, Cailleah Scott-Grimes</dd></div>
+<div><dt>编剧</dt><dd>Krista Hovsepian</dd></div>
+<div><dt>制片</dt><dd>Krista Hovsepian</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 24 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 7 | Friday, September 29, 2023, 7:50pm</dd></div>
+</dl>
+<p class="abstract">三姐妹在五年间每年相聚一次，为大姐庆祝生日。每一年都带来新的伴侣、挑战、心碎与疑虑，这是一部关于极度功能失调的家庭关系的混乱起伏悲喜剧。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt8893404/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_KEVIN_FROM_ANOTHER_WORLD_bcecc6.jpg" alt="KEVIN FROM ANOTHER WORLD"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">外星来的凯文</span><span class="orig">KEVIN FROM ANOTHER WORLD</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Diana Lee Woody</dd></div>
+<div><dt>制片</dt><dd>Trey Nichols, Diana Lee Woody</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 3 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 10 | Saturday, September 30, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">一只巨大的猫乘飞碟降临，在人类中引发恐慌。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_MEET_ME_AT_THE_BARRE_1e04e7.jpg" alt="MEET ME AT THE BARRE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">把杆边等我</span><span class="orig">MEET ME AT THE BARRE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Vera Wagman, Dawn Cobalt, Jill Remez, Karen Bankhead, Victoria Hoffman</dd></div>
+<div><dt>编剧</dt><dd>Cynthia Gravinese</dd></div>
+<div><dt>制片</dt><dd>Cynthia Gravinese</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 16 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 10 | Saturday, September 30, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">大学时代的恋人为一位千禧世代女孩离开她之后，这位心灰意冷的离婚女性在当地基督教青年会找到慰藉——那里有一群默契和不那么默契的舞者，跟着一位前百老汇舞者在把杆旁锻炼，再到「快乐之地」酒吧借酒浇愁。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_RIDE_IN_PEACE_dd7c28.jpg" alt="RIDE IN PEACE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">一路平安</span><span class="orig">RIDE IN PEACE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Anette Puskas</dd></div>
+<div><dt>编剧</dt><dd>Seth Lawrence, Anette Puskas</dd></div>
+<div><dt>制片</dt><dd>Jose Infante</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 9 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 10 | Saturday, September 30, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">「把每一天都当成最后一天来过！」这是汤米·奇尔顿的信条。他是个乐天派的专职司机，会去回应那些自动短信——通知随机某些人已到大限之时。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt21623294/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-48913e615c-poster.jpg" alt="SKIPPED"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">跳过</span><span class="orig">SKIPPED</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Bibo Bergeron</dd></div>
+<div><dt>制片</dt><dd>Lisa Kannakko</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 5 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 7 | Friday, September 29, 2023, 7:50pm</dd></div>
+</dl>
+<p class="abstract">一支爵士小号、三杯卡布奇诺、一个免费牛角包、轻松到手的钱，还有一杯理所当然的自来水。别眨眼，这是帕姆和卡姆短暂、首次也是最后一次的相亲。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_STAY_45953d.jpg" alt="STAY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">留下</span><span class="orig">STAY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Regina Ainsworth</dd></div>
+<div><dt>编剧</dt><dd>Megan McKenzie</dd></div>
+<div><dt>制片</dt><dd>Mary Lou Belli, Charles Dougherty</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 9 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 10 | Saturday, September 30, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">两个神经多元的陌生人在墓园相遇，结成一段出人意料的连结。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_THEATRE_TUBE_0d55fa.jpg" alt="THEATRE TUBE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">10</span><span class="cn">剧团直播间</span><span class="orig">THEATRE TUBE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Will Ahrens</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 16 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 10 | Saturday, September 30, 2023, 12:00pm</dd></div>
+</dl>
+<p class="abstract">一家刚起步的小剧团导演，才华或许配不上他的热情，他决定把排演莎士比亚《罗密欧与朱丽叶》的过程记录下来放到网上分享。我们跟随这群无所畏惧的演员排练、演出这位热切却可能误入歧途的导演对莎翁经典的构想。首演之夜临近，他们努力克服重重障碍。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_WORST_DATE_BEST_DATE_888912.jpg" alt="WORST DATE, BEST DATE"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 11. 最糟又最好的约会</span><span class="orig">WORST DATE, BEST DATE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Cameron Thrower, Writers/</dd></div>
+<div><dt>制片</dt><dd>Cameron Thrower, Heather Turman</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Comedy, 17 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 7 | Friday, September 29, 2023, 7:50pm</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳喜剧短片（Best Comedy Short）·Cameron Thrower（导演）</dd></div>
+</dl>
+<p class="abstract">艾米和查理被各自的祖母安排了一场相亲。一开始，这场约会似乎糟糕透顶，两人都在想办法脱身。然而随着交谈继续，他们发现彼此有着共同之处。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt21614478/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="恐怖-惊悚短片-Horror-Thriller"><h2>恐怖／惊悚短片（Horror/Thriller）</h2>
+<p>共 7 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_BEST_SERVED_COLD_5ce0d4.jpg" alt="…BEST SERVED COLD"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">……冷盘上桌</span><span class="orig">…BEST SERVED COLD</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Van Allen Cooper</dd></div>
+<div><dt>制片</dt><dd>Dale P Schomer</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Horror/Thriller, 13 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 8 | Friday, September 29, 2023, 9:50pm</dd></div>
+</dl>
+<p class="abstract">在一名心理医生与其病人的最后一次疗程中，真相游走于正义与复仇之间。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt34280776/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_BROKEN_VESSELS_bfaefa.jpg" alt="BROKEN VESSELS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">破碎之器</span><span class="orig">BROKEN VESSELS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Larry Ziegelman, Terry Ziegelman</dd></div>
+<div><dt>制片</dt><dd>Carroll Brown, Jonathan Levit, Blake Vaz</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Horror/Thriller, 22 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 8 | Friday, September 29, 2023, 9:50pm</dd></div>
+</dl>
+<p class="abstract">《破碎的器皿》是一部心理惊悚片，讲述身处有毒关系中的简学着挺身反抗丈夫，并面对一种致命疾病。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt11844476/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_GOOD_TIMES_BAD_TIMES_b3d50d.jpg" alt="GOOD TIMES/BAD TIMES"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">好时光，坏时光</span><span class="orig">GOOD TIMES/BAD TIMES</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Laura Medeiros</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Horror/Thriller, 3 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 8 | Friday, September 29, 2023, 9:50pm</dd></div>
+</dl>
+<p class="abstract">一位甜美的梦幻系女孩用自己人生中最美好时刻的照片装饰客厅墙面……可壁橱里传来的那奇怪而沉闷的声音是什么？</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-65a6086230-poster.jpg" alt="THE HANGMAN"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 4. 吊人</span><span class="orig">THE HANGMAN</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Cameron Sun</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Horror/Thriller, 7 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 8 | Friday, September 29, 2023, 9:50pm</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳恐怖／惊悚影片（Best Horror/Thriller）·Cameron Sun（导演）</dd></div>
+</dl>
+<p class="abstract">一名返家的女人被一个神秘的倒挂身影跟踪。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt31645789/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_HAPPINESS_IS_AN_ILLUSION_f2a94d.jpg" alt="HAPPINESS IS AN ILLUSION"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">幸福是幻觉</span><span class="orig">HAPPINESS IS AN ILLUSION</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Rebecca Demeter</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Horror/Thriller, 14 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 8 | Friday, September 29, 2023, 9:50pm</dd></div>
+</dl>
+<p class="abstract">一个女人试图弄懂现代亲密关系，却发现她可能错失了自己这辈子最重要的一段关系。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt21818204/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-97169f7aaf-poster.jpg" alt="THE NEEDLE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">针</span><span class="orig">THE NEEDLE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Casey de Fremery</dd></div>
+<div><dt>制片</dt><dd>Megan Williams</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Horror/Thriller, 13 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 8 | Friday, September 29, 2023, 9:50pm</dd></div>
+</dl>
+<p class="abstract">一个吸毒者躲在一座废弃仓库里强忍海洛因戒断反应，却被来自过去的鬼魂纠缠……</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-c973d7fe30-poster.jpg" alt="TESTIMONY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">证词</span><span class="orig">TESTIMONY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Jason Camp</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Horror/Thriller, 17 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 8 | Friday, September 29, 2023, 9:50pm</dd></div>
+</dl>
+<p class="abstract">谋杀嫌疑人迈克尔·雷恩斯在与一名古怪警探的较量中，开始质疑自己所认定的真相与真实；那名警探在一场审讯中想要的远不止一份供词。</p>
+</div></article>
+</section>
+<section class="season" id="动作-悬疑短片-Action-Suspense"><h2>动作／悬疑短片（Action/Suspense）</h2>
+<p>共 4 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_THE_ASSASSIN_S_APPRENTICE_2_SILBADORES_O_a1d8da.jpg" alt="THE ASSASSIN’S APPRENTICE 2: SILBADORES OF THE CANARY ISLANDS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">刺客学徒2：加那利群岛的哨声</span><span class="orig">THE ASSASSIN’S APPRENTICE 2: SILBADORES OF THE CANARY ISLANDS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Russ Emanuel</dd></div>
+<div><dt>编剧</dt><dd>Paul Hickman</dd></div>
+<div><dt>制片</dt><dd>Paul Hickman, Ryan T. Husk, Howard Nash</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Action/Suspense, 25 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 18 | Saturday, September 30, 2023, 8:55pm</dd></div>
+</dl>
+<p class="abstract">TAA 公司的见习刺客凯莉正在加那利群岛享受一场早该到来的假期，她的 Freerunner 无人机飞抵，投射出联络人里克的全息影像。里克告诉凯莉，她的假期被缩短了，她被紧急召回去执行新任务。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/LIVESTREAM.jpg" alt="LIVESTREAM"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">直播</span><span class="orig">LIVESTREAM</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Tanxuan Shi, Ziyuan Wang</dd></div>
+<div><dt>编剧</dt><dd>Tanxuan Shi</dd></div>
+<div><dt>制片</dt><dd>Ziyuan Wang</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Action/Suspense, 30 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 18 | Saturday, September 30, 2023, 8:55pm</dd></div>
+</dl>
+<p class="abstract">伊莎贝拉是一位过气的女团偶像，正遭遇事业与年龄的双重危机。她决定通过直播复出，计划靠推销一只新兴医疗生物领域基金、在北美打开销路，成为中国头部带货主播。但一名黑客闯入直播间，威胁要释放致命的生化病毒，她的直播由此失控……</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-659bc222c5-poster.jpg" alt="STICKY FINGERS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">三只手</span><span class="orig">STICKY FINGERS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Nicolai Joseph</dd></div>
+<div><dt>制片</dt><dd>Arun Fryer, Ana Carrizles</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Action/Suspense, 27 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 18 | Saturday, September 30, 2023, 8:55pm</dd></div>
+</dl>
+<p class="abstract">面对欠债与当地黑帮打手的暴力后果，两名潦倒的犯罪兄弟与各自的伴侣合谋去偷一块昂贵的腕表。但计划彻底泡汤之后，兄弟俩在逃亡途中发现有一份意外在等着他们。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt22409056/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_VAX_db9a2b.jpg" alt="VAX"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">疫苗</span><span class="orig">VAX</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Barak Shpiez</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Action/Suspense, 13 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 18 | Saturday, September 30, 2023, 8:55pm</dd></div>
+</dl>
+<p class="abstract">在三山制药的研究实验室深处，一项偶然发现本可挽救数百万人的生命——除非它扼杀了利润。</p>
+</div></article>
+</section>
+<section class="season" id="学生影片-Student"><h2>学生影片（Student）</h2>
+<p>共 19 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_BOYS_cbd537.jpg" alt="BOYS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">少年们</span><span class="orig">BOYS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Gihyun Yang</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 56 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 1 | Friday, September 29, 2023, 1:00pm</dd></div>
+</dl>
+<p class="abstract">一名以出卖身体为生的高中男生，发现一个曾在美留学的男人工作造假。男孩开始勒索他，要求付钱，否则就举报他。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/3bca9bcaa3-poster.jpg" alt="CANDLELIGHT"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">烛光</span><span class="orig">CANDLELIGHT</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Soobie</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 3 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">为 Soobie 的歌曲《烛光》拍摄的音乐录影带。故事讲述一枚从画作中被盗走的戒指，踏上寻找回家之路的冒险。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_THE_DINNER_9bb4fd.jpg" alt="THE DINNER"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">晚餐</span><span class="orig">THE DINNER</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Lexie Shamir</dd></div>
+<div><dt>制片</dt><dd>Kaytlyn Bunting, Sterling Gates, Ghassan Shamir, Ugliene Shamir</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 12 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">大学生克里斯托正处于她的第一段恋爱，她想证明母亲说错了：并非所有男人都像她父亲那样糟糕。她不确定这么早见父母是否妥当，男友还是陪她去了母亲家的晚餐。但这顿饭始终没吃到甜点——克里斯托那位过度保护、固执己见的母亲决定看看女儿的男友是否配得上她的感情。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_FINDING_PEACE_2ceaa6.jpg" alt="FINDING PEACE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">寻得安宁</span><span class="orig">FINDING PEACE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Jakob Wedel</dd></div>
+<div><dt>编剧</dt><dd>Hayden Brown</dd></div>
+<div><dt>制片</dt><dd>Jakob Wedel, Eddie Potvin, Jordan Zarou, Xavier Barrios</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 9 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">在一场惨痛的丧失之后，逝者的兄弟与伴侣寻找心灵的安顿，却意外发现一份专为他们留下的礼物。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_FLUTTER_64ddf7.jpg" alt="FLUTTER"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">扑翅</span><span class="orig">FLUTTER</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Jackson Paul Roberts, Ruoyu Chen</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 2 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">一个困惑的孩子面对家中亲人离世，困在梦境与现实之间。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-089052be8c-poster.jpg" alt="FRENZY FRIES"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">疯狂薯条</span><span class="orig">FRENZY FRIES</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Jee Suk Kim</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 2 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">一个婴儿太想吃薯条了。</p>
+</div></article>
+<article class="film noposter">
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">拿剪刀来</span><span class="orig">GET THE SCISSORS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>海报</dt><dd>官方与公开渠道均未检索到经逐条核验的对应海报（不采用近似图或他片图片替代）</dd></div>
+<div><dt>导演/编剧</dt><dd>Sheila Margaret O’Callaghan</dd></div>
+<div><dt>制片</dt><dd>Sophia Michael Weiland</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 9 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">笨手笨脚但心地善良的女孩们带残疾的堂妹帕特里夏去看电影。帕特里夏的反应让所有人大吃一惊。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_THE_KIKI_HOUSE_OF_VASE_c39841.jpg" alt="THE KIKI HOUSE OF VASE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">花器之家Kiki</span><span class="orig">THE KIKI HOUSE OF VASE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Syrus Sadvandi</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 8 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">Kiki House of Vase 是位于台北的一个舞会之家，一群 voguer 会参加名为「ball」的活动。然而舞会不只是跳舞的空间——在这里，LGBT 背景的人无论性取向或性别认同如何，都能找到无条件的支持与家人。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-11504d635b-poster.jpg" alt="LACK WHOLE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">缺处</span><span class="orig">LACK WHOLE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Brett Alan Calkins</dd></div>
+<div><dt>制片</dt><dd>Jess Hess</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 18 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">当院子里出现一个令人心悸的黑洞时，一对年轻的怀孕夫妇不得不直面流产的恐惧，在那个现象吞噬他们之前将其消除。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-b282ee1db1-poster.jpg" alt="LOVE, ANGELICA"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">10</span><span class="cn">亲爱的安吉丽卡</span><span class="orig">LOVE, ANGELICA</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Joshua Christoph</dd></div>
+<div><dt>编剧</dt><dd>Janet Valdovinos, Joshua Christoph, Julian Cudworth</dd></div>
+<div><dt>制片</dt><dd>Joshua Christoph, Janet Valdovinos, Julian Cudworth</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 12 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">失去挚友之后，安吉丽卡必须克服抑郁与焦虑，重新追寻幸福。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-688339be44-poster.jpg" alt="THE NESTLING MESSENGERS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">11</span><span class="cn">雏鸟信使</span><span class="orig">THE NESTLING MESSENGERS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Julianna Schuldt</dd></div>
+<div><dt>制片</dt><dd>Rocky Huang</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 6 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">一名有翼女子躲在巢里，因四周可怖的黑暗纠缠而无法展开翅膀飞翔。当一名受伤的陌生人坠落在她的巢上，她必须敞开心扉，面对陌生人给她这处脆弱避难所带来的挑战。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt28452599/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_OCCUPIED_78d50c.jpg" alt="OCCUPIED"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">12</span><span class="cn">占用中</span><span class="orig">OCCUPIED</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Liam Fink</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 5 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">一名公园管理员正在夜里关闭各处设施，却发现有一间洗手间仍在使用中……</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-0286925e80-poster.jpg" alt="PICKUP LIE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">13</span><span class="cn">搭讪谎言</span><span class="orig">PICKUP LIE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Robert Sturdevant</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 10 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">在心仪对象选择了一位姐妹会女孩而不是她之后，克里斯使用能穿越时空的药物改写自己的爱情命运，去赢得他的心。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt27846782/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_SERIOUS_CONDITION_bd9d9e.jpg" alt="SERIOUS CONDITION"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">14</span><span class="cn">病症严重</span><span class="orig">SERIOUS CONDITION</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Atticus Lutz</dd></div>
+<div><dt>编剧</dt><dd>Atticus Lutz, Will Hays</dd></div>
+<div><dt>制片</dt><dd>Atticus Lutz, Will Hays, Jake Manougian, Jesse Guzik</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 11 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">雷是个焦虑又诚实的年轻人，在生活中跌跌撞撞，直到他的一个「朋友」利用他骗钱。他决定不再任人摆布。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/Poster-b434796c88-poster.jpg" alt="THEY ARE NOT MEANT TO TELL THIS STORY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">15</span><span class="cn">他们不该讲这个故事</span><span class="orig">THEY ARE NOT MEANT TO TELL THIS STORY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Deepanwita Goswami</dd></div>
+<div><dt>制片</dt><dd>National Institute of Design</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 13 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 3 | Friday, September 29, 2023, 3:15pm</dd></div>
+</dl>
+<p class="abstract">桑塔尔人是南亚印度与孟加拉国的原住民族群。Handia 是当地以稻米发酵酿造的酒，在所有社群活动与场合中被视作日常饮品，并带有神圣意味；由稻米蒸馏进一步制成的 Chullu，在村庄经济中占据相当比重，尤其是贫困部落民的经济。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/off_TO_MY_FAVORITE_CHILD_9fef4e.jpg" alt="TO: MY FAVORITE CHILD"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">16</span><span class="cn">寄给我最疼的孩子</span><span class="orig">TO: MY FAVORITE CHILD</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Raymond Shamiryan</dd></div>
+<div><dt>制片</dt><dd>CandyJoe</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 7 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">影片讲述三个孩子的故事：父亲病重，他们靠一场散布全屋的谜题与线索游戏来追寻他的遗产。谁将接过他那支物质主义的火炬？</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_THE_TRIAL_3cd934.jpg" alt="THE TRIAL"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">17</span><span class="cn">审判</span><span class="orig">THE TRIAL</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Yu(Ray) Zhou</dd></div>
+<div><dt>编剧</dt><dd>Thomas D Gamburg, Yu(Ray) Zhou</dd></div>
+<div><dt>制片</dt><dd>Yu(Ray) Zhou, Yi(Andy) Li, Joey Cheng</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 18 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 5 | Friday, September 29, 2023, 5:20pm</dd></div>
+</dl>
+<p class="abstract">《审判》深入讲述一位丧子父亲的凄楚旅程——五年前他因新冠失去儿子。如今面对新出现的变异病毒，他陷入一个令人心碎的困境。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt21975100/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_VIDA_f27344.jpg" alt="VIDA"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 18. 薇达</span><span class="orig">VIDA</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Maria Valdez</dd></div>
+<div><dt>制片</dt><dd>Maria Valdez, Savana Vagueiro da Fonseca</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 20 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 1 | Friday, September 29, 2023, 1:00pm</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳短片（Best Short Film）·Maria Valdez</dd></div>
+</dl>
+<p class="abstract">洛杉矶——2053 年，一场血腥内战之后，有色人种女性被俘并被绝育，作为人口控制的手段。维达和一群抵抗战士正准备逃离，却突然有一位同伴被抓，他们不得不在自救与救她之间做出抉择。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/web_THE_WOMAN_IN_THE_DARKNESS_f1e0dd.jpg" alt="THE WOMAN IN THE DARKNESS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">19</span><span class="cn">黑暗中的女人</span><span class="orig">THE WOMAN IN THE DARKNESS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Lan Chi Chien</dd></div>
+<div><dt>编剧</dt><dd>Sherry Liu, Lan Chi Chien</dd></div>
+<div><dt>制片</dt><dd>Sherry Liu, Mingzhu Ye</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Student, 9 minutes</dd></div>
+<div><dt>放映</dt><dd>Program 1 | Friday, September 29, 2023, 1:00pm</dd></div>
+</dl>
+<p class="abstract">卡门是一位迷人的舞者，她走进一个神秘的幽暗空间。那里只有一块舞池、一支蜡烛和一张亡夫的相片。蜡烛亮起，音乐响起……随着她的独舞，一个深埋心底的秘密开始展开。在最深的夜里，她要如何挣脱黑暗的锁链？</p>
+</div></article>
+</section>
+<section class="season" id="长片剧本-Feature-Screenplay"><h2>长片剧本（Feature Screenplay）</h2>
+<p>共 10 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_EMMA_WHO_0bb779.jpg" alt="EMMA WHO?"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">哪个艾玛</span><span class="orig">EMMA WHO?</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Laura Edmundson</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">一个女儿回家，发现父亲已进入失智早期。然而鉴于两人关系动荡，她在照顾他、放任他自生自灭，或找一家愿意接收他的养老院之间难以抉择。</p>
+</div></article>
+<article class="film noposter">
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">羽毛与骨</span><span class="orig">FEATHER AND BONE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>海报</dt><dd>官方与公开网络渠道均未检索到</dd></div>
+<div><dt>编剧</dt><dd>Robert Browne</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">在中国，一位年轻母亲遭遇独女被拐。二十年后在旧金山，她相信自己找到了孩子。这个女儿可能牵涉一条从中国到旧金山的人口贩卖链条。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_GOLDFEATHER_895060.jpg" alt="GOLDFEATHER"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">金羽</span><span class="orig">GOLDFEATHER</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Mark Dylan Brown</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">一名潦倒的洛杉矶房地产经纪人被派往沙漠，去说服一个美洲原住民部落为一座主题公园项目卖掉他们的圣地；他遭遇的阻挠来自一位美丽的部落首领，以及一镇子古怪的当地人——他必须谈成，否则就丢掉工作。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_HEROES_AND_VILLAINS_31af22.jpg" alt="HEROES AND VILLAINS"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">英雄与恶棍</span><span class="orig">HEROES AND VILLAINS</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Timothy Burgess</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">二战爆发之初，三位推理作家偶然发现一场纳粹阴谋：要在 1941 年圣诞前夜于白宫刺杀温斯顿·丘吉尔与富兰克林·罗斯福。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_IN_THE_FOOTSTEPS_OF_THADDEUS_THACKERAY_18bdf9.jpg" alt="IN THE FOOTSTEPS OF THADDEUS THACKERAY"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">追寻萨迪厄斯·萨克雷的足迹</span><span class="orig">IN THE FOOTSTEPS OF THADDEUS THACKERAY</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Adam McDaniel</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">一部背景设定在 1943 年的获奖伙伴喜剧：14 岁的贾德森·康诺弗梦想与其最爱的卡通电影英雄都柏林·麦金一同冒险。但当他与麦金的漫画跟班——矮小的英国少年天才萨迪厄斯·萨克雷——神秘互换了身体，贾德森才意识到在动画连续剧里活下来比看上去难得多。与此同时，萨克雷流落在一个过于真实的战争世界里，必须设法把事情拨回正轨。唯一可能帮他的人，是贾德森的好友肯尼——而肯尼并不容易相信萨迪厄斯那套相当离奇的说辞。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_MENDOZA_THE_JEW_9c9e2e.jpg" alt="MENDOZA THE JEW"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">犹太人门多萨</span><span class="orig">MENDOZA THE JEW</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Robin Russin</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">1782 年：威尔士亲王的拳击教练看见一个犹太男孩在街头拳赛中压倒了比他高大的对手，史上最著名的拳坛宿怨之一就此诞生——年轻的丹尼尔·门多萨先成为「绅士」理查德·汉弗莱斯的门徒，随后成为他不共戴天的对手，最终崛起为英格兰第一位犹太拳击冠军；这个以「犹太佬门多萨」之名出战的弱者，被自己的人民称作「以色列之狮」。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_MOKSHA_8919b4.jpg" alt="MOKSHA"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">解脱</span><span class="orig">MOKSHA</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Saurin Lakhia</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">22 世纪后期，一位酷儿身份的印度裔美国人用迷幻科学引领人类前往新的星际家园，但他必须先直面自己的过去——地球上传来一条黑暗讯息，涉及他多年疏远的母亲和她那场集体仪式性自杀的邪教。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_NACELLE_f3c361.jpg" alt="NACELLE"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">吊舱</span><span class="orig">NACELLE</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Josh Erenberg</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">艾薇是个性情活泼的老年看护，她带丹尼——一位刚皈依犹太教的老人——去加州棕榈泉看风车。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_ROUGH_CUT_b62d7d.jpg" alt="ROUGH CUT"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">粗剪</span><span class="orig">ROUGH CUT</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Mitchell Slan</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">万圣节之夜，一个深居简出的视频剪辑师兼主播被一名蒙面杀手雇来剪一部恐怖片，却发现那些电影「场景」都是真的。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt17077910/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_SIX_SHOTS_FROM_NOW_b27b2e.jpg" alt="SIX SHOTS FROM NOW"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">10</span><span class="cn">六枪之内</span><span class="orig">SIX SHOTS FROM NOW</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>海报</dt><dd>官方与公开网络渠道均未检索到</dd></div>
+<div><dt>编剧</dt><dd>Mike Barroga</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Feature Screenplay</dd></div>
+</dl>
+<p class="abstract">只剩六颗子弹，一位正在戒毒的瘾君子要向杀害救命咨询师的六个人复仇。</p>
+</div></article>
+</section>
+<section class="season" id="短片剧本-Short-Screenplay"><h2>短片剧本（Short Screenplay）</h2>
+<p>共 5 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_KATE_S_BALLAD_1af726.jpg" alt="KATE’S BALLAD"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">凯特的歌谣</span><span class="orig">KATE’S BALLAD</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Rory O’Connor</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Short Screenplay</dd></div>
+</dl>
+<p class="abstract">这是一出戏中戏中戏：两名演员借着文本的暧昧，挣扎于彼此的情感。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_OKORO_2bafbf.jpg" alt="OKORO"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">奥科罗</span><span class="orig">OKORO</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Gregory Earls</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Short Screenplay</dd></div>
+</dl>
+<p class="abstract">一位科学家在引导自己创造的人工人类走向人性的过程中，探索仁慈与敌意之间的取舍。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_THE_REVVER_572b5b.jpg" alt="THE REVVER"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">轰油门</span><span class="orig">THE REVVER</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Mike Hanson</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Short Screenplay</dd></div>
+</dl>
+<p class="abstract">艾瑞丝的蛮气邻居不停轰着他那台巨型皮卡的油门，让她吃不下、睡不着，也画不完自己的杰作——但现在，是时候由她亲手解决问题了。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_WATCHING_WALTER_03f52c.jpg" alt="WATCHING WALTER"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">守望沃尔特</span><span class="orig">WATCHING WALTER</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Mark Dylan Brown</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>Short Screenplay</dd></div>
+</dl>
+<p class="abstract">一位顾客送来一只金怀表修理，这只表却勾起一位老年钟表匠、一位大屠杀幸存者一连串挥之不去的记忆。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt28098287/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2023/net_WINTER_LABORATORY_OF_LAMENT_0d97c9.jpg" alt="WINTER: LABORATORY OF LAMENT"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">冬天：哀悼实验室</span><span class="orig">WINTER: LABORATORY OF LAMENT</span><span class="yr">（2023）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Stephen Gillikin</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>类型/规格</dt><dd>US, Short Screenplay</dd></div>
+</dl>
+<p class="abstract">温特是个小女孩，与父母和两只狗斯克拉菲、露娜住在家中。但家里人并不知道，斯克拉菲和露娜还是强大的超级英雄，必须阻止一只邪恶的科学家狐狸偷走太阳的能量、毁掉整个太阳系。</p>
+</div></article>
+</section>
+</main>
+<nav class="toc"><div class="t">目录</div><a class="" href="#类别概览-按长片-中片-短片-超短片-剧本排序">类别概览（按长片 → 中片 → 短片 → 超短片 → 剧本排序）</a><a class="" href="#长片-Feature">长片（Feature）</a><a class="" href="#纪录片-Documentary">纪录片（Documentary）</a><a class="" href="#剧情短片-Drama">剧情短片（Drama）</a><a class="" href="#喜剧短片-Comedy">喜剧短片（Comedy）</a><a class="" href="#恐怖-惊悚短片-Horror-Thriller">恐怖／惊悚短片（Horror/Thriller）</a><a class="" href="#动作-悬疑短片-Action-Suspense">动作／悬疑短片（Action/Suspense）</a><a class="" href="#学生影片-Student">学生影片（Student）</a><a class="" href="#长片剧本-Feature-Screenplay">长片剧本（Feature Screenplay）</a><a class="" href="#短片剧本-Short-Screenplay">短片剧本（Short Screenplay）</a></nav>
+</div>
+<footer>本档案据影展官网与官方存档页逐条整理；站外链接仅保留可确证条目页，查证不到者不作链接。</footer>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function onScroll(){
+    var y=window.scrollY+120,idx=-1;
+    for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].offsetTop<=y)idx=i;}
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body></html>

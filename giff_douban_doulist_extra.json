@@ -1,0 +1,1552 @@
+{
+  "generated_at": "2026-11-29 11:36:36",
+  "task": "豆瓣站内检索全部 GIFF 相关豆列；重点补全第8届(2022)、第9届(2023)；提取每豆列全部条目(片名/年份/subject ID)",
+  "summary": {
+    "total_doulists_found": 3,
+    "editions_with_doulist": [
+      10,
+      11
+    ],
+    "editions_without_doulist": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12
+    ],
+    "edition8_2022": "未发现任何豆瓣豆列/片单",
+    "edition9_2023": "未发现任何豆瓣豆列/片单",
+    "note": "豆瓣站内已无豆列/片单搜索入口（相关接口全部404），结论基于：①GIFF 豆列创建者 Hello, World!(Lerry_li) 全部 259 个豆列/片单全量枚举；②第8/9届入围影片的豆瓣条目反查（影片页“推荐片单”模块）；③外部搜索引擎 site:douban.com/doulist 交叉检索。"
+  },
+  "edition_coverage": [
+    {
+      "edition": 8,
+      "year": 2022,
+      "doulist_found": false,
+      "evidence": [
+        "创建者 Lerry_li 全量 259 个豆列/片单（doulists/all、doulists/、subject_doulists/movie 三个入口合并）中，标题含「格伦代尔/Glendale」的仅 3 个：162539528、159943529、164710984，均属第10/11届",
+        "第8届 82 部入围片中豆瓣有条目者（如 subject/26761184、subject/34848578、subject/36624099、subject/36980232）的「推荐片单」列表内均无任何格伦代尔相关豆列",
+        "必应/搜狗 site:douban.com/doulist + 「格伦代尔国际电影节 2022」检索无豆列命中"
+      ]
+    },
+    {
+      "edition": 9,
+      "year": 2023,
+      "doulist_found": false,
+      "evidence": [
+        "创建者全量枚举未见第9届豆列",
+        "第9届 89 部入围片在豆瓣基本无条目页（档案统计：2023届豆瓣可关联 0 条），豆列缺乏可收录条目，反查链路上无任何格伦代尔豆列出现",
+        "必应/搜狗 site:douban.com/doulist + 「格伦代尔国际电影节 2023」检索无豆列命中"
+      ]
+    }
+  ],
+  "doulists": [
+    {
+      "doulist_id": "162539528",
+      "title": "全●2025年第11届美国格伦代尔国际电影节",
+      "edition": 11,
+      "festival_year": 2025,
+      "creator": "Hello, World! (Lerry_li)",
+      "url": "https://www.douban.com/doulist/162539528/",
+      "item_count": 130,
+      "items": [
+        {
+          "title": "第一人 Eugene O’Neill’s – The First Man",
+          "year": "2025",
+          "subject_id": "37525789",
+          "subject_url": "https://movie.douban.com/subject/37525789/"
+        },
+        {
+          "title": "心中充满希望 Heart Full of Hope",
+          "year": "2025",
+          "subject_id": "37559740",
+          "subject_url": "https://movie.douban.com/subject/37559740/"
+        },
+        {
+          "title": "内特和莫里亚在威尼斯 Nate and Moriah in Venice",
+          "year": "2025",
+          "subject_id": "37560044",
+          "subject_url": "https://movie.douban.com/subject/37560044/"
+        },
+        {
+          "title": "交界处 The Junction",
+          "year": "2025",
+          "subject_id": "37560398",
+          "subject_url": "https://movie.douban.com/subject/37560398/"
+        },
+        {
+          "title": "睡莲 수련",
+          "year": "2024",
+          "subject_id": "37315349",
+          "subject_url": "https://movie.douban.com/subject/37315349/"
+        },
+        {
+          "title": "大火之后|莱切咖啡馆 After The Fires",
+          "year": "2025",
+          "subject_id": "37559170",
+          "subject_url": "https://movie.douban.com/subject/37559170/"
+        },
+        {
+          "title": "街头智慧：电视偶像的教训 STREET SMART: Lessons from a TV Icon",
+          "year": "2025",
+          "subject_id": "37560345",
+          "subject_url": "https://movie.douban.com/subject/37560345/"
+        },
+        {
+          "title": "开场白 The Opener",
+          "year": "2025",
+          "subject_id": "37560412",
+          "subject_url": "https://movie.douban.com/subject/37560412/"
+        },
+        {
+          "title": "阿利亚达斯 Aliadas",
+          "year": "2025",
+          "subject_id": "37521783",
+          "subject_url": "https://movie.douban.com/subject/37521783/"
+        },
+        {
+          "title": "亲爱的 Darling",
+          "year": "2025",
+          "subject_id": "37559351",
+          "subject_url": "https://movie.douban.com/subject/37559351/"
+        },
+        {
+          "title": "归家黎明 Homeward Dawn",
+          "year": "2025",
+          "subject_id": "37559753",
+          "subject_url": "https://movie.douban.com/subject/37559753/"
+        },
+        {
+          "title": "无穷大！ INFINITY!",
+          "year": "2025",
+          "subject_id": "37528352",
+          "subject_url": "https://movie.douban.com/subject/37528352/"
+        },
+        {
+          "title": "生命支持 Life Support",
+          "year": "2025",
+          "subject_id": "37559946",
+          "subject_url": "https://movie.douban.com/subject/37559946/"
+        },
+        {
+          "title": "健美海滩 Muscle Beach",
+          "year": "2025",
+          "subject_id": "37560040",
+          "subject_url": "https://movie.douban.com/subject/37560040/"
+        },
+        {
+          "title": "禁止左转 No Left Turns",
+          "year": "2025",
+          "subject_id": "37560049",
+          "subject_url": "https://movie.douban.com/subject/37560049/"
+        },
+        {
+          "title": "企鹅在巴黎……一个爱情故事？ Penguins In Paris…A Love Story?",
+          "year": "2025",
+          "subject_id": "37529120",
+          "subject_url": "https://movie.douban.com/subject/37529120/"
+        },
+        {
+          "title": "回忆 Reminisce",
+          "year": "2025",
+          "subject_id": "37529124",
+          "subject_url": "https://movie.douban.com/subject/37529124/"
+        },
+        {
+          "title": "拼车 Ride Share",
+          "year": "2025",
+          "subject_id": "37529126",
+          "subject_url": "https://movie.douban.com/subject/37529126/"
+        },
+        {
+          "title": "追 Someday",
+          "year": "2025",
+          "subject_id": "37529135",
+          "subject_url": "https://movie.douban.com/subject/37529135/"
+        },
+        {
+          "title": "另一面 THE OTHER SIDE",
+          "year": "2025",
+          "subject_id": "37560414",
+          "subject_url": "https://movie.douban.com/subject/37560414/"
+        },
+        {
+          "title": "专业父母 THE PROFESSIONAL PARENT",
+          "year": "2025",
+          "subject_id": "37522096",
+          "subject_url": "https://movie.douban.com/subject/37522096/"
+        },
+        {
+          "title": "前进两步，后退一步 Two Step Forward, One Step Back",
+          "year": "2025",
+          "subject_id": "37525346",
+          "subject_url": "https://movie.douban.com/subject/37525346/"
+        },
+        {
+          "title": "看望沃尔特 Watching Walter",
+          "year": "2024",
+          "subject_id": "37527833",
+          "subject_url": "https://movie.douban.com/subject/37527833/"
+        },
+        {
+          "title": "我们曾年轻 We Were Young",
+          "year": "2025",
+          "subject_id": "37529243",
+          "subject_url": "https://movie.douban.com/subject/37529243/"
+        },
+        {
+          "title": "艾米的第一次高潮 Aimee Comes First",
+          "year": "2025",
+          "subject_id": "37330184",
+          "subject_url": "https://movie.douban.com/subject/37330184/"
+        },
+        {
+          "title": "贝多芬的玄孙 Beethoven’s Great Great Great Great Great Grandchild",
+          "year": "2025",
+          "subject_id": "37528310",
+          "subject_url": "https://movie.douban.com/subject/37528310/"
+        },
+        {
+          "title": "爸爸“拉希” DAD-rahpy",
+          "year": "2025",
+          "subject_id": "37528323",
+          "subject_url": "https://movie.douban.com/subject/37528323/"
+        },
+        {
+          "title": "折叠 Folded",
+          "year": "2025",
+          "subject_id": "37528338",
+          "subject_url": "https://movie.douban.com/subject/37528338/"
+        },
+        {
+          "title": "西耶娜与静坐 SIENNA AND THE SIT",
+          "year": "2025",
+          "subject_id": "37560205",
+          "subject_url": "https://movie.douban.com/subject/37560205/"
+        },
+        {
+          "title": "症状 Symptoms",
+          "year": "2025",
+          "subject_id": "37560353",
+          "subject_url": "https://movie.douban.com/subject/37560353/"
+        },
+        {
+          "title": "黑莓冬季 Blackberry Winter",
+          "year": "2025",
+          "subject_id": "37528316",
+          "subject_url": "https://movie.douban.com/subject/37528316/"
+        },
+        {
+          "title": "伯特和海瑟薇 Burt and Hathaway",
+          "year": "2025",
+          "subject_id": "37528318",
+          "subject_url": "https://movie.douban.com/subject/37528318/"
+        },
+        {
+          "title": "揭露 Exposé",
+          "year": "2025",
+          "subject_id": "37528335",
+          "subject_url": "https://movie.douban.com/subject/37528335/"
+        },
+        {
+          "title": "母爱 Motherload",
+          "year": "2025",
+          "subject_id": "37525855",
+          "subject_url": "https://movie.douban.com/subject/37525855/"
+        },
+        {
+          "title": "今天不行，明天也不行 Not Today, Not Tomorrow",
+          "year": "2025",
+          "subject_id": "37560057",
+          "subject_url": "https://movie.douban.com/subject/37560057/"
+        },
+        {
+          "title": "翻版 Spitting Image",
+          "year": "2025",
+          "subject_id": "37529137",
+          "subject_url": "https://movie.douban.com/subject/37529137/"
+        },
+        {
+          "title": "托比 Toby",
+          "year": "2025",
+          "subject_id": "37526109",
+          "subject_url": "https://movie.douban.com/subject/37526109/"
+        },
+        {
+          "title": "完全病态 TOTALLY SICK",
+          "year": "2025",
+          "subject_id": "37529216",
+          "subject_url": "https://movie.douban.com/subject/37529216/"
+        },
+        {
+          "title": "等待 Waiting",
+          "year": "2025",
+          "subject_id": "37526165",
+          "subject_url": "https://movie.douban.com/subject/37526165/"
+        },
+        {
+          "title": "为什么狗会叫 Why Dogs Howl",
+          "year": "2025",
+          "subject_id": "37529282",
+          "subject_url": "https://movie.douban.com/subject/37529282/"
+        },
+        {
+          "title": "原谅我 Forgive Me",
+          "year": "2024",
+          "subject_id": "37022011",
+          "subject_url": "https://movie.douban.com/subject/37022011/"
+        },
+        {
+          "title": "头部叹息 - 跳绳 Head Sighs’ – Jumprope",
+          "year": "2025",
+          "subject_id": "37559738",
+          "subject_url": "https://movie.douban.com/subject/37559738/"
+        },
+        {
+          "title": "Her House",
+          "year": "2024",
+          "subject_id": "37271474",
+          "subject_url": "https://movie.douban.com/subject/37271474/"
+        },
+        {
+          "title": "现场直播 The Spot",
+          "year": "2025",
+          "subject_id": "37560427",
+          "subject_url": "https://movie.douban.com/subject/37560427/"
+        },
+        {
+          "title": "扫兴 Buzzkill",
+          "year": "2025",
+          "subject_id": "37527845",
+          "subject_url": "https://movie.douban.com/subject/37527845/"
+        },
+        {
+          "title": "I-Scream",
+          "year": "2025",
+          "subject_id": "37525797",
+          "subject_url": "https://movie.douban.com/subject/37525797/"
+        },
+        {
+          "title": "女性特质：恐怖三部曲：母亲 Womanhood: A Trilogy of Horror: Mother",
+          "year": "2025",
+          "subject_id": "38377532",
+          "subject_url": "https://movie.douban.com/subject/38377532/"
+        },
+        {
+          "title": "缝纫机 Sewing Machine",
+          "year": "2025",
+          "subject_id": "37525871",
+          "subject_url": "https://movie.douban.com/subject/37525871/"
+        },
+        {
+          "title": "他们大获全胜 They Slay",
+          "year": "2025",
+          "subject_id": "37526107",
+          "subject_url": "https://movie.douban.com/subject/37526107/"
+        },
+        {
+          "title": "时代错置 ANACHRONISM",
+          "year": "2025",
+          "subject_id": "37559221",
+          "subject_url": "https://movie.douban.com/subject/37559221/"
+        },
+        {
+          "title": "回车 Carriage Return",
+          "year": "2025",
+          "subject_id": "37559302",
+          "subject_url": "https://movie.douban.com/subject/37559302/"
+        },
+        {
+          "title": "埃里伯斯 Erebus",
+          "year": "2025",
+          "subject_id": "37559647",
+          "subject_url": "https://movie.douban.com/subject/37559647/"
+        },
+        {
+          "title": "石园 Stone Garden",
+          "year": "2025",
+          "subject_id": "37560277",
+          "subject_url": "https://movie.douban.com/subject/37560277/"
+        },
+        {
+          "title": "教堂的钟 Church Bell",
+          "year": "2025",
+          "subject_id": "37559314",
+          "subject_url": "https://movie.douban.com/subject/37559314/"
+        },
+        {
+          "title": "负熵 Ectropy",
+          "year": "2025",
+          "subject_id": "37559589",
+          "subject_url": "https://movie.douban.com/subject/37559589/"
+        },
+        {
+          "title": "在爱的记忆我们的越轨行为 In Loving Memory Of Our Transgressions",
+          "year": "2025",
+          "subject_id": "37559877",
+          "subject_url": "https://movie.douban.com/subject/37559877/"
+        },
+        {
+          "title": "单人旅行 Solo Trip",
+          "year": "2025",
+          "subject_id": "37526098",
+          "subject_url": "https://movie.douban.com/subject/37526098/"
+        },
+        {
+          "title": "隔壁的家伙们 Guys Next Door",
+          "year": "2025",
+          "subject_id": "37528343",
+          "subject_url": "https://movie.douban.com/subject/37528343/"
+        },
+        {
+          "title": "喧闹：柴郡猫的诅咒 Hullabaloo: The Curse of the Cheshire Cat",
+          "year": "2025",
+          "subject_id": "37528348",
+          "subject_url": "https://movie.douban.com/subject/37528348/"
+        },
+        {
+          "title": "圣诞老人的魔法 The Magic of Santa Claus",
+          "year": "2025",
+          "subject_id": "37529202",
+          "subject_url": "https://movie.douban.com/subject/37529202/"
+        },
+        {
+          "title": "3分钟 3 MINUTOS",
+          "year": "2025",
+          "subject_id": "37525764",
+          "subject_url": "https://movie.douban.com/subject/37525764/"
+        },
+        {
+          "title": "终结 End of Things",
+          "year": "2025",
+          "subject_id": "37528334",
+          "subject_url": "https://movie.douban.com/subject/37528334/"
+        },
+        {
+          "title": "神仙哥哥 Fairy God Bro",
+          "year": "2025",
+          "subject_id": "37528336",
+          "subject_url": "https://movie.douban.com/subject/37528336/"
+        },
+        {
+          "title": "好孩子 Good Boy",
+          "year": "2025",
+          "subject_id": "37559720",
+          "subject_url": "https://movie.douban.com/subject/37559720/"
+        },
+        {
+          "title": "隐形篮球 Invisible Basketball",
+          "year": "2025",
+          "subject_id": "37528354",
+          "subject_url": "https://movie.douban.com/subject/37528354/"
+        },
+        {
+          "title": "例行程序 Routine",
+          "year": "2025",
+          "subject_id": "37560177",
+          "subject_url": "https://movie.douban.com/subject/37560177/"
+        },
+        {
+          "title": "搁浅 Stranded",
+          "year": "2025",
+          "subject_id": "37560340",
+          "subject_url": "https://movie.douban.com/subject/37560340/"
+        },
+        {
+          "title": "参与 To Engage",
+          "year": "2025",
+          "subject_id": "37529214",
+          "subject_url": "https://movie.douban.com/subject/37529214/"
+        },
+        {
+          "title": "访客 Visitant",
+          "year": "2025",
+          "subject_id": "37560483",
+          "subject_url": "https://movie.douban.com/subject/37560483/"
+        },
+        {
+          "title": "当它击中 When It Hits",
+          "year": "2025",
+          "subject_id": "37560491",
+          "subject_url": "https://movie.douban.com/subject/37560491/"
+        },
+        {
+          "title": "凯撒的储藏室 Caesar’s Cache",
+          "year": "2025",
+          "subject_id": "37521815",
+          "subject_url": "https://movie.douban.com/subject/37521815/"
+        },
+        {
+          "title": "不要忘记生活 Don’t Forget To Live",
+          "year": "2025",
+          "subject_id": "37521850",
+          "subject_url": "https://movie.douban.com/subject/37521850/"
+        },
+        {
+          "title": "埃尔巴·德埃尔南多 El Bar De Hernando",
+          "year": "2025",
+          "subject_id": "37521858",
+          "subject_url": "https://movie.douban.com/subject/37521858/"
+        },
+        {
+          "title": "F*CK ME!",
+          "year": "2025",
+          "subject_id": "37521880",
+          "subject_url": "https://movie.douban.com/subject/37521880/"
+        },
+        {
+          "title": "老爷吉普车 Jalopy",
+          "year": "2025",
+          "subject_id": "37521953",
+          "subject_url": "https://movie.douban.com/subject/37521953/"
+        },
+        {
+          "title": "自然选择 Natural Selection",
+          "year": "2025",
+          "subject_id": "37521989",
+          "subject_url": "https://movie.douban.com/subject/37521989/"
+        },
+        {
+          "title": "睡觉 Sleep",
+          "year": "2025",
+          "subject_id": "37522036",
+          "subject_url": "https://movie.douban.com/subject/37522036/"
+        },
+        {
+          "title": "灵魂 Soultones",
+          "year": "2025",
+          "subject_id": "37522040",
+          "subject_url": "https://movie.douban.com/subject/37522040/"
+        },
+        {
+          "title": "粉色裙子 The Pink Skirt",
+          "year": "2025",
+          "subject_id": "37522094",
+          "subject_url": "https://movie.douban.com/subject/37522094/"
+        },
+        {
+          "title": "這是一種藝術 It’s an Art",
+          "year": "2025",
+          "subject_id": "37521951",
+          "subject_url": "https://movie.douban.com/subject/37521951/"
+        },
+        {
+          "title": "帕尔马斯 Palmas",
+          "year": "2025",
+          "subject_id": "37522008",
+          "subject_url": "https://movie.douban.com/subject/37522008/"
+        },
+        {
+          "title": "躁动 RESTLESS",
+          "year": "2025",
+          "subject_id": "37522022",
+          "subject_url": "https://movie.douban.com/subject/37522022/"
+        },
+        {
+          "title": "第二次机会 Second Chance",
+          "year": "2025",
+          "subject_id": "37522030",
+          "subject_url": "https://movie.douban.com/subject/37522030/"
+        },
+        {
+          "title": "大丽花的怪物 Dahlia’s Monsters",
+          "year": "2025",
+          "subject_id": "37521842",
+          "subject_url": "https://movie.douban.com/subject/37521842/"
+        },
+        {
+          "title": "人类审判 Human Trial",
+          "year": "2025",
+          "subject_id": "37521932",
+          "subject_url": "https://movie.douban.com/subject/37521932/"
+        },
+        {
+          "title": "可怕的玛丽安，最可怕的图书管理员 Scary Marian, the Scariest Librarian",
+          "year": "2025",
+          "subject_id": "37522028",
+          "subject_url": "https://movie.douban.com/subject/37522028/"
+        },
+        {
+          "title": "保守秘密 Secrets Kept",
+          "year": "2025",
+          "subject_id": "37522031",
+          "subject_url": "https://movie.douban.com/subject/37522031/"
+        },
+        {
+          "title": "红杉 Sequoia",
+          "year": "2025",
+          "subject_id": "37522033",
+          "subject_url": "https://movie.douban.com/subject/37522033/"
+        },
+        {
+          "title": "噩梦日记 The Diary of Nightmares",
+          "year": "2025",
+          "subject_id": "37522054",
+          "subject_url": "https://movie.douban.com/subject/37522054/"
+        },
+        {
+          "title": "白色蛋奶冻 White Custard",
+          "year": "2025",
+          "subject_id": "37522164",
+          "subject_url": "https://movie.douban.com/subject/37522164/"
+        },
+        {
+          "title": "请勿打扰 Do Not Disturb",
+          "year": "2025",
+          "subject_id": "37521848",
+          "subject_url": "https://movie.douban.com/subject/37521848/"
+        },
+        {
+          "title": "逃脱大师 Escape Artist",
+          "year": "2025",
+          "subject_id": "37521876",
+          "subject_url": "https://movie.douban.com/subject/37521876/"
+        },
+        {
+          "title": "自己的本质 Essence of Yourself",
+          "year": "2025",
+          "subject_id": "37521878",
+          "subject_url": "https://movie.douban.com/subject/37521878/"
+        },
+        {
+          "title": "家庭晚餐",
+          "year": "2025",
+          "subject_id": "37505470",
+          "subject_url": "https://movie.douban.com/subject/37505470/"
+        },
+        {
+          "title": "羽毛和银 Feathers and Silver",
+          "year": "2025",
+          "subject_id": "37521883",
+          "subject_url": "https://movie.douban.com/subject/37521883/"
+        },
+        {
+          "title": "战斗机 FIGHTER",
+          "year": "2025",
+          "subject_id": "37521885",
+          "subject_url": "https://movie.douban.com/subject/37521885/"
+        },
+        {
+          "title": "God Dam",
+          "year": "2025",
+          "subject_id": "37521906",
+          "subject_url": "https://movie.douban.com/subject/37521906/"
+        },
+        {
+          "title": "该死的大冒险: 约会危机 Goddamn’s Great Big Adventure: The Dating Crisis",
+          "year": "2025",
+          "subject_id": "37521909",
+          "subject_url": "https://movie.douban.com/subject/37521909/"
+        },
+        {
+          "title": "爷爷的邮票 Grandpa’s Stamps",
+          "year": "2025",
+          "subject_id": "37521918",
+          "subject_url": "https://movie.douban.com/subject/37521918/"
+        },
+        {
+          "title": "我们仓鼠是如何死的 How We Hamsters Die",
+          "year": "2025",
+          "subject_id": "37521931",
+          "subject_url": "https://movie.douban.com/subject/37521931/"
+        },
+        {
+          "title": "Love & Gold",
+          "year": "2025",
+          "subject_id": "37521962",
+          "subject_url": "https://movie.douban.com/subject/37521962/"
+        },
+        {
+          "title": "不匹配 MISMATCH",
+          "year": "2025",
+          "subject_id": "37521978",
+          "subject_url": "https://movie.douban.com/subject/37521978/"
+        },
+        {
+          "title": "Offspring",
+          "year": "2025",
+          "subject_id": "37521995",
+          "subject_url": "https://movie.douban.com/subject/37521995/"
+        },
+        {
+          "title": "古怪 Outlandish",
+          "year": "2025",
+          "subject_id": "37522005",
+          "subject_url": "https://movie.douban.com/subject/37522005/"
+        },
+        {
+          "title": "博尔德理论 The Boulder Theory",
+          "year": "2025",
+          "subject_id": "37522048",
+          "subject_url": "https://movie.douban.com/subject/37522048/"
+        },
+        {
+          "title": "林特的孤独生活 The Lonely Life of Lint",
+          "year": "2025",
+          "subject_id": "37522063",
+          "subject_url": "https://movie.douban.com/subject/37522063/"
+        },
+        {
+          "title": "公主失踪了！ The Princess is Missing!",
+          "year": "2025",
+          "subject_id": "37522095",
+          "subject_url": "https://movie.douban.com/subject/37522095/"
+        },
+        {
+          "title": "一起 Together",
+          "year": "2025",
+          "subject_id": "37522130",
+          "subject_url": "https://movie.douban.com/subject/37522130/"
+        },
+        {
+          "title": "当天空是蓝色时 When The Skies Are Blue",
+          "year": "2025",
+          "subject_id": "37522149",
+          "subject_url": "https://movie.douban.com/subject/37522149/"
+        },
+        {
+          "title": "威尔伯和哈罗德 Wilbur & Harold",
+          "year": "2025",
+          "subject_id": "37522167",
+          "subject_url": "https://movie.douban.com/subject/37522167/"
+        },
+        {
+          "title": "暗流之下 BENEATH THE UNDERCURRENT",
+          "year": "2025",
+          "subject_id": "38375366",
+          "subject_url": "https://movie.douban.com/subject/38375366/"
+        },
+        {
+          "title": "不要吃纸！ Don’t Eat Paper!",
+          "year": "2026",
+          "subject_id": "38371752",
+          "subject_url": "https://movie.douban.com/subject/38371752/"
+        },
+        {
+          "title": "萨姆·卡特，侦探 Sam Katt, Detective",
+          "year": "2026",
+          "subject_id": "38371806",
+          "subject_url": "https://movie.douban.com/subject/38371806/"
+        },
+        {
+          "title": "魔鬼的圣杯 The Devil’s Chalice",
+          "year": "2026",
+          "subject_id": "38371826",
+          "subject_url": "https://movie.douban.com/subject/38371826/"
+        },
+        {
+          "title": "诗篇第四篇 The Fourth Psalm",
+          "year": "2026",
+          "subject_id": "38371831",
+          "subject_url": "https://movie.douban.com/subject/38371831/"
+        },
+        {
+          "title": "女神 Diwata: Muse",
+          "year": "2026",
+          "subject_id": "37535721",
+          "subject_url": "https://movie.douban.com/subject/37535721/"
+        },
+        {
+          "title": "登月 Moonshot",
+          "year": "2025",
+          "subject_id": "37560028",
+          "subject_url": "https://movie.douban.com/subject/37560028/"
+        },
+        {
+          "title": "海滴 Oceandrop",
+          "year": "2025",
+          "subject_id": "37560061",
+          "subject_url": "https://movie.douban.com/subject/37560061/"
+        },
+        {
+          "title": "分裂 Split",
+          "year": "2025",
+          "subject_id": "37560272",
+          "subject_url": "https://movie.douban.com/subject/37560272/"
+        },
+        {
+          "title": "老前辈和界外球 The Old Timers And The Foul Ball",
+          "year": "2025",
+          "subject_id": "37560408",
+          "subject_url": "https://movie.douban.com/subject/37560408/"
+        },
+        {
+          "title": "变形虫 Amoeba",
+          "year": "2026",
+          "subject_id": "38371725",
+          "subject_url": "https://movie.douban.com/subject/38371725/"
+        },
+        {
+          "title": "特立独行 Beat of Your Own Drum",
+          "year": "2026",
+          "subject_id": "38371726",
+          "subject_url": "https://movie.douban.com/subject/38371726/"
+        },
+        {
+          "title": "离开瓦卡维尔 Leaving Vacaville",
+          "year": "2026",
+          "subject_id": "38371779",
+          "subject_url": "https://movie.douban.com/subject/38371779/"
+        },
+        {
+          "title": "法官退休 The Judge Retires",
+          "year": "2026",
+          "subject_id": "38371837",
+          "subject_url": "https://movie.douban.com/subject/38371837/"
+        },
+        {
+          "title": "美好时光 Best of Times",
+          "year": "2026",
+          "subject_id": "38371727",
+          "subject_url": "https://movie.douban.com/subject/38371727/"
+        },
+        {
+          "title": "利维的转换 Levi’s Conversion",
+          "year": "2026",
+          "subject_id": "38371782",
+          "subject_url": "https://movie.douban.com/subject/38371782/"
+        },
+        {
+          "title": "劫案 The Heist",
+          "year": "2026",
+          "subject_id": "38371835",
+          "subject_url": "https://movie.douban.com/subject/38371835/"
+        },
+        {
+          "title": "最终 Ultimately",
+          "year": "2026",
+          "subject_id": "38371883",
+          "subject_url": "https://movie.douban.com/subject/38371883/"
+        },
+        {
+          "title": "印花布 Calico",
+          "year": "2025",
+          "subject_id": "37559298",
+          "subject_url": "https://movie.douban.com/subject/37559298/"
+        },
+        {
+          "title": "Prodigal",
+          "year": "2025",
+          "subject_id": "37560101",
+          "subject_url": "https://movie.douban.com/subject/37560101/"
+        }
+      ]
+    },
+    {
+      "doulist_id": "159943529",
+      "title": "第10届格伦代尔国际电影节(美国)(2024年)",
+      "edition": 10,
+      "festival_year": 2024,
+      "creator": "Hello, World! (Lerry_li)",
+      "url": "https://www.douban.com/doulist/159943529/",
+      "item_count": 108,
+      "items": [
+        {
+          "title": "Akilles",
+          "year": "2024",
+          "subject_id": "37059961",
+          "subject_url": "https://movie.douban.com/subject/37059961/"
+        },
+        {
+          "title": "烈火之梦 A Dream of Fire",
+          "year": "2024",
+          "subject_id": "37058883",
+          "subject_url": "https://movie.douban.com/subject/37058883/"
+        },
+        {
+          "title": "DOW",
+          "year": "2024",
+          "subject_id": "37059962",
+          "subject_url": "https://movie.douban.com/subject/37059962/"
+        },
+        {
+          "title": "脸盲症 Face Blindness",
+          "year": "2024",
+          "subject_id": "37059963",
+          "subject_url": "https://movie.douban.com/subject/37059963/"
+        },
+        {
+          "title": "哦, 我的心上人 Oh My Sweetheart",
+          "year": "2024",
+          "subject_id": "37067631",
+          "subject_url": "https://movie.douban.com/subject/37067631/"
+        },
+        {
+          "title": "Nerot Shel Shabbat",
+          "year": "2024",
+          "subject_id": "37059964",
+          "subject_url": "https://movie.douban.com/subject/37059964/"
+        },
+        {
+          "title": "平步青云 A Better Place",
+          "year": "1997",
+          "subject_id": "3827741",
+          "subject_url": "https://movie.douban.com/subject/3827741/"
+        },
+        {
+          "title": "费耶和莱克西 Faye&Lexi",
+          "year": "2024",
+          "subject_id": "37059967",
+          "subject_url": "https://movie.douban.com/subject/37059967/"
+        },
+        {
+          "title": "指路明灯 Guiding Light",
+          "year": "2024",
+          "subject_id": "37067218",
+          "subject_url": "https://movie.douban.com/subject/37067218/"
+        },
+        {
+          "title": "默默忍受 Silent Suffering – How Endometriosis Affects Teens",
+          "year": "2024",
+          "subject_id": "37067998",
+          "subject_url": "https://movie.douban.com/subject/37067998/"
+        },
+        {
+          "title": "Crunch",
+          "year": "2024",
+          "subject_id": "37066994",
+          "subject_url": "https://movie.douban.com/subject/37066994/"
+        },
+        {
+          "title": "来自日内瓦的现场直播！ Live from The Geneva!",
+          "year": "2024",
+          "subject_id": "37058876",
+          "subject_url": "https://movie.douban.com/subject/37058876/"
+        },
+        {
+          "title": "最初的爱，最后的爱 First Love, Last Love",
+          "year": "2024",
+          "subject_id": "37058875",
+          "subject_url": "https://movie.douban.com/subject/37058875/"
+        },
+        {
+          "title": "新雷蒙德 The New Raymond",
+          "year": "2024",
+          "subject_id": "37058874",
+          "subject_url": "https://movie.douban.com/subject/37058874/"
+        },
+        {
+          "title": "星光流转 Star Shower",
+          "year": "2024",
+          "subject_id": "37068137",
+          "subject_url": "https://movie.douban.com/subject/37068137/"
+        },
+        {
+          "title": "The Rain Cloud",
+          "year": "2024",
+          "subject_id": "37068358",
+          "subject_url": "https://movie.douban.com/subject/37068358/"
+        },
+        {
+          "title": "Erlkönig",
+          "year": "2024",
+          "subject_id": "37067095",
+          "subject_url": "https://movie.douban.com/subject/37067095/"
+        },
+        {
+          "title": "Split Ends",
+          "year": "2024",
+          "subject_id": "37068133",
+          "subject_url": "https://movie.douban.com/subject/37068133/"
+        },
+        {
+          "title": "蘇打水",
+          "year": "2024",
+          "subject_id": "37030633",
+          "subject_url": "https://movie.douban.com/subject/37030633/"
+        },
+        {
+          "title": "桑奇的决定 Sanchi’s Decision",
+          "year": "2024",
+          "subject_id": "37067774",
+          "subject_url": "https://movie.douban.com/subject/37067774/"
+        },
+        {
+          "title": "Man’s Best Friend",
+          "year": "2024",
+          "subject_id": "37067526",
+          "subject_url": "https://movie.douban.com/subject/37067526/"
+        },
+        {
+          "title": "Roadkill Jamboree",
+          "year": "2024",
+          "subject_id": "37067756",
+          "subject_url": "https://movie.douban.com/subject/37067756/"
+        },
+        {
+          "title": "小诗人 The Little Poet",
+          "year": "2023",
+          "subject_id": "36440422",
+          "subject_url": "https://movie.douban.com/subject/36440422/"
+        },
+        {
+          "title": "NUUNZAYA",
+          "year": "2024",
+          "subject_id": "37068522",
+          "subject_url": "https://movie.douban.com/subject/37068522/"
+        },
+        {
+          "title": "LAKAY",
+          "year": "2024",
+          "subject_id": "37067464",
+          "subject_url": "https://movie.douban.com/subject/37067464/"
+        },
+        {
+          "title": "Le Charade",
+          "year": "2024",
+          "subject_id": "37067475",
+          "subject_url": "https://movie.douban.com/subject/37067475/"
+        },
+        {
+          "title": "平常日 The Usual",
+          "year": "2024",
+          "subject_id": "37068376",
+          "subject_url": "https://movie.douban.com/subject/37068376/"
+        },
+        {
+          "title": "Amor Manet",
+          "year": "2024",
+          "subject_id": "37066863",
+          "subject_url": "https://movie.douban.com/subject/37066863/"
+        },
+        {
+          "title": "How We Met",
+          "year": "2024",
+          "subject_id": "37059649",
+          "subject_url": "https://movie.douban.com/subject/37059649/"
+        },
+        {
+          "title": "Go! I Need Space",
+          "year": "2024",
+          "subject_id": "37068523",
+          "subject_url": "https://movie.douban.com/subject/37068523/"
+        },
+        {
+          "title": "Chorus Notes",
+          "year": "2024",
+          "subject_id": "37059650",
+          "subject_url": "https://movie.douban.com/subject/37059650/"
+        },
+        {
+          "title": "EZ LIVIN’",
+          "year": "2024",
+          "subject_id": "37068524",
+          "subject_url": "https://movie.douban.com/subject/37068524/"
+        },
+        {
+          "title": "活灵 The Activated Man",
+          "year": "2023",
+          "subject_id": "36657437",
+          "subject_url": "https://movie.douban.com/subject/36657437/"
+        },
+        {
+          "title": "一家巧多事 Mother Father Sister Brother Frank",
+          "year": "2024",
+          "subject_id": "36994843",
+          "subject_url": "https://movie.douban.com/subject/36994843/"
+        },
+        {
+          "title": "开放心态 第一季 Open to It Season 1",
+          "year": "2022",
+          "subject_id": "36484313",
+          "subject_url": "https://movie.douban.com/subject/36484313/"
+        },
+        {
+          "title": "Clair de Lune",
+          "year": "2024",
+          "subject_id": "37059970",
+          "subject_url": "https://movie.douban.com/subject/37059970/"
+        },
+        {
+          "title": "Humberto De Luna",
+          "year": "2024",
+          "subject_id": "37067265",
+          "subject_url": "https://movie.douban.com/subject/37067265/"
+        },
+        {
+          "title": "First Time Machine",
+          "year": "2024",
+          "subject_id": "37059969",
+          "subject_url": "https://movie.douban.com/subject/37059969/"
+        },
+        {
+          "title": "Baggage Claim",
+          "year": "2024",
+          "subject_id": "37059971",
+          "subject_url": "https://movie.douban.com/subject/37059971/"
+        },
+        {
+          "title": "Blood Orange Tree",
+          "year": "2024",
+          "subject_id": "37066914",
+          "subject_url": "https://movie.douban.com/subject/37066914/"
+        },
+        {
+          "title": "宇宙25 Universe 25",
+          "year": "2024",
+          "subject_id": "37059972",
+          "subject_url": "https://movie.douban.com/subject/37059972/"
+        },
+        {
+          "title": "El Aleluya",
+          "year": "2024",
+          "subject_id": "37067072",
+          "subject_url": "https://movie.douban.com/subject/37067072/"
+        },
+        {
+          "title": "你够了 Enough of You",
+          "year": "2024",
+          "subject_id": "37067091",
+          "subject_url": "https://movie.douban.com/subject/37067091/"
+        },
+        {
+          "title": "Michael Dispenza",
+          "year": "2024",
+          "subject_id": "37068526",
+          "subject_url": "https://movie.douban.com/subject/37068526/"
+        },
+        {
+          "title": "CopyCataclysm",
+          "year": "2024",
+          "subject_id": "37066987",
+          "subject_url": "https://movie.douban.com/subject/37066987/"
+        },
+        {
+          "title": "失眠 “Sleepless” – Trashkat",
+          "year": "2024",
+          "subject_id": "37068645",
+          "subject_url": "https://movie.douban.com/subject/37068645/"
+        },
+        {
+          "title": "Dunes",
+          "year": "2024",
+          "subject_id": "37067051",
+          "subject_url": "https://movie.douban.com/subject/37067051/"
+        },
+        {
+          "title": "Somewhere",
+          "year": "2024",
+          "subject_id": "37068061",
+          "subject_url": "https://movie.douban.com/subject/37068061/"
+        },
+        {
+          "title": "Fielding Dreams: A Celebration of Baseball Scouts",
+          "year": "2021",
+          "subject_id": "37068703",
+          "subject_url": "https://movie.douban.com/subject/37068703/"
+        },
+        {
+          "title": "Casual Vignettes of Gilded Vulgarity",
+          "year": "2024",
+          "subject_id": "37059896",
+          "subject_url": "https://movie.douban.com/subject/37059896/"
+        },
+        {
+          "title": "Elmer",
+          "year": "2024",
+          "subject_id": "37067087",
+          "subject_url": "https://movie.douban.com/subject/37067087/"
+        },
+        {
+          "title": "或者，鲸鱼 Or, The Whale",
+          "year": "2024",
+          "subject_id": "37067643",
+          "subject_url": "https://movie.douban.com/subject/37067643/"
+        },
+        {
+          "title": "The Constructor",
+          "year": "2024",
+          "subject_id": "37068258",
+          "subject_url": "https://movie.douban.com/subject/37068258/"
+        },
+        {
+          "title": "Boiling Over",
+          "year": "2022",
+          "subject_id": "36575005",
+          "subject_url": "https://movie.douban.com/subject/36575005/"
+        },
+        {
+          "title": "Once More, Like Rain Man",
+          "year": "2024",
+          "subject_id": "37067638",
+          "subject_url": "https://movie.douban.com/subject/37067638/"
+        },
+        {
+          "title": "塑造现实：纪录片、民主和人类故事的未来 Shaping Reality: The Future of Documentary",
+          "year": "2024",
+          "subject_id": "37067963",
+          "subject_url": "https://movie.douban.com/subject/37067963/"
+        },
+        {
+          "title": "Like You",
+          "year": "2024",
+          "subject_id": "37067496",
+          "subject_url": "https://movie.douban.com/subject/37067496/"
+        },
+        {
+          "title": "玫瑰刺 ROSE",
+          "year": "2024",
+          "subject_id": "37067760",
+          "subject_url": "https://movie.douban.com/subject/37067760/"
+        },
+        {
+          "title": "Stay With Me",
+          "year": "2024",
+          "subject_id": "37068138",
+          "subject_url": "https://movie.douban.com/subject/37068138/"
+        },
+        {
+          "title": "Unforgiven",
+          "year": "2024",
+          "subject_id": "37061183",
+          "subject_url": "https://movie.douban.com/subject/37061183/"
+        },
+        {
+          "title": "寻找快乐 Finding Happy",
+          "year": "2024",
+          "subject_id": "37061184",
+          "subject_url": "https://movie.douban.com/subject/37061184/"
+        },
+        {
+          "title": "从中崛起 Rise From It",
+          "year": "2024",
+          "subject_id": "37067754",
+          "subject_url": "https://movie.douban.com/subject/37067754/"
+        },
+        {
+          "title": "Stampila",
+          "year": "2024",
+          "subject_id": "37061178",
+          "subject_url": "https://movie.douban.com/subject/37061178/"
+        },
+        {
+          "title": "CYCLES",
+          "year": "2024",
+          "subject_id": "37067001",
+          "subject_url": "https://movie.douban.com/subject/37067001/"
+        },
+        {
+          "title": "只需一口 Just One Bite",
+          "year": "2024",
+          "subject_id": "37067323",
+          "subject_url": "https://movie.douban.com/subject/37067323/"
+        },
+        {
+          "title": "The Gourd, The Brad, and The Ghostly",
+          "year": "2024",
+          "subject_id": "37061182",
+          "subject_url": "https://movie.douban.com/subject/37061182/"
+        },
+        {
+          "title": "Love and the All Night Horror Show",
+          "year": "2024",
+          "subject_id": "37070068",
+          "subject_url": "https://movie.douban.com/subject/37070068/"
+        },
+        {
+          "title": "我操！你的牙呢？ WHERE THE F*CK ARE YOUR TEETH?",
+          "year": "2024",
+          "subject_id": "37070069",
+          "subject_url": "https://movie.douban.com/subject/37070069/"
+        },
+        {
+          "title": "来自地狱的诱惑 The Seductress from Hell",
+          "year": "2024",
+          "subject_id": "36734898",
+          "subject_url": "https://movie.douban.com/subject/36734898/"
+        },
+        {
+          "title": "So Shot",
+          "year": "2024",
+          "subject_id": "37070071",
+          "subject_url": "https://movie.douban.com/subject/37070071/"
+        },
+        {
+          "title": "Burst the Silence",
+          "year": "2024",
+          "subject_id": "37061362",
+          "subject_url": "https://movie.douban.com/subject/37061362/"
+        },
+        {
+          "title": "痛苦作为第二语言 Anguish as a Second Language",
+          "year": "2024",
+          "subject_id": "37066868",
+          "subject_url": "https://movie.douban.com/subject/37066868/"
+        },
+        {
+          "title": "亚美尼亚的和平 Peace for Armenia",
+          "year": "2024",
+          "subject_id": "37070072",
+          "subject_url": "https://movie.douban.com/subject/37070072/"
+        },
+        {
+          "title": "Darcine’s Day",
+          "year": "2024",
+          "subject_id": "37070073",
+          "subject_url": "https://movie.douban.com/subject/37070073/"
+        },
+        {
+          "title": "Heart Problems",
+          "year": "2024",
+          "subject_id": "37061361",
+          "subject_url": "https://movie.douban.com/subject/37061361/"
+        },
+        {
+          "title": "音乐家 The Composer",
+          "year": "2024",
+          "subject_id": "37070074",
+          "subject_url": "https://movie.douban.com/subject/37070074/"
+        },
+        {
+          "title": "The Serena Variations",
+          "year": "2024",
+          "subject_id": "36782135",
+          "subject_url": "https://movie.douban.com/subject/36782135/"
+        },
+        {
+          "title": "就像咖啡里的灰烬 Like Ashes in Your Coffee",
+          "year": "2024",
+          "subject_id": "37061363",
+          "subject_url": "https://movie.douban.com/subject/37061363/"
+        },
+        {
+          "title": "Thin Air",
+          "year": "2024",
+          "subject_id": "37070075",
+          "subject_url": "https://movie.douban.com/subject/37070075/"
+        },
+        {
+          "title": "Discharge",
+          "year": "2024",
+          "subject_id": "37070076",
+          "subject_url": "https://movie.douban.com/subject/37070076/"
+        },
+        {
+          "title": "LYZ",
+          "year": "2024",
+          "subject_id": "37072520",
+          "subject_url": "https://movie.douban.com/subject/37072520/"
+        },
+        {
+          "title": "疯狂拔掉插头 Madness Unplugged",
+          "year": "2024",
+          "subject_id": "37085102",
+          "subject_url": "https://movie.douban.com/subject/37085102/"
+        },
+        {
+          "title": "Shame",
+          "year": "2024",
+          "subject_id": "37072517",
+          "subject_url": "https://movie.douban.com/subject/37072517/"
+        },
+        {
+          "title": "Smoke",
+          "year": "2024",
+          "subject_id": "37072512",
+          "subject_url": "https://movie.douban.com/subject/37072512/"
+        },
+        {
+          "title": "疗养院 Wandering Room",
+          "year": "2024",
+          "subject_id": "37085103",
+          "subject_url": "https://movie.douban.com/subject/37085103/"
+        },
+        {
+          "title": "Hope For The Holidays",
+          "year": "2024",
+          "subject_id": "37067255",
+          "subject_url": "https://movie.douban.com/subject/37067255/"
+        },
+        {
+          "title": "Look at Me",
+          "year": "2024",
+          "subject_id": "36676133",
+          "subject_url": "https://movie.douban.com/subject/36676133/"
+        },
+        {
+          "title": "它进入你的血液 It Gets in Your Blood",
+          "year": "2024",
+          "subject_id": "37085104",
+          "subject_url": "https://movie.douban.com/subject/37085104/"
+        },
+        {
+          "title": "The Scalpel",
+          "year": "1936",
+          "subject_id": "37072544",
+          "subject_url": "https://movie.douban.com/subject/37072544/"
+        },
+        {
+          "title": "当地球转动时",
+          "year": "2019",
+          "subject_id": "37085105",
+          "subject_url": "https://movie.douban.com/subject/37085105/"
+        },
+        {
+          "title": "最后的修理店 The Last Repair Shop",
+          "year": "2023",
+          "subject_id": "36538942",
+          "subject_url": "https://movie.douban.com/subject/36538942/"
+        },
+        {
+          "title": "EL MALE",
+          "year": "2025",
+          "subject_id": "37148323",
+          "subject_url": "https://movie.douban.com/subject/37148323/"
+        },
+        {
+          "title": "星系 Galaxies",
+          "year": "2024",
+          "subject_id": "37148356",
+          "subject_url": "https://movie.douban.com/subject/37148356/"
+        },
+        {
+          "title": "杀戮女巫工程师 Killswitch Engineer",
+          "year": "2024",
+          "subject_id": "37148973",
+          "subject_url": "https://movie.douban.com/subject/37148973/"
+        },
+        {
+          "title": "Pride",
+          "year": "2024",
+          "subject_id": "37149067",
+          "subject_url": "https://movie.douban.com/subject/37149067/"
+        },
+        {
+          "title": "破碎之心俱乐部 The Broken Hearts Club",
+          "year": "2024",
+          "subject_id": "37149140",
+          "subject_url": "https://movie.douban.com/subject/37149140/"
+        },
+        {
+          "title": "失望不可避免 The Inevitability of Disappointment",
+          "year": "2024",
+          "subject_id": "37149152",
+          "subject_url": "https://movie.douban.com/subject/37149152/"
+        },
+        {
+          "title": "恩德克利夫 Endcliffe",
+          "year": "2024",
+          "subject_id": "37148326",
+          "subject_url": "https://movie.douban.com/subject/37148326/"
+        },
+        {
+          "title": "蛋黄酱 Iggies",
+          "year": "2024",
+          "subject_id": "37148919",
+          "subject_url": "https://movie.douban.com/subject/37148919/"
+        },
+        {
+          "title": "Apt. 1B",
+          "year": "2024",
+          "subject_id": "37148007",
+          "subject_url": "https://movie.douban.com/subject/37148007/"
+        },
+        {
+          "title": "He/She/Us",
+          "year": "2024",
+          "subject_id": "37148404",
+          "subject_url": "https://movie.douban.com/subject/37148404/"
+        },
+        {
+          "title": "格里菲斯公园的爱情 Love in Griffith Park",
+          "year": "2024",
+          "subject_id": "37149014",
+          "subject_url": "https://movie.douban.com/subject/37149014/"
+        },
+        {
+          "title": "费城制造 Made in Philadelphia",
+          "year": "2024",
+          "subject_id": "37149018",
+          "subject_url": "https://movie.douban.com/subject/37149018/"
+        },
+        {
+          "title": "团聚 Reunion",
+          "year": "2024",
+          "subject_id": "37149078",
+          "subject_url": "https://movie.douban.com/subject/37149078/"
+        },
+        {
+          "title": "辛普尔顿 Simpleton",
+          "year": "2024",
+          "subject_id": "37149105",
+          "subject_url": "https://movie.douban.com/subject/37149105/"
+        },
+        {
+          "title": "沙漠神社 The Desert Shrine",
+          "year": "2024",
+          "subject_id": "37149142",
+          "subject_url": "https://movie.douban.com/subject/37149142/"
+        },
+        {
+          "title": "深红头发的女孩 The Girl with the Dark Red Hair",
+          "year": "2024",
+          "subject_id": "37149147",
+          "subject_url": "https://movie.douban.com/subject/37149147/"
+        },
+        {
+          "title": "比赛 The Race",
+          "year": "2024",
+          "subject_id": "37149164",
+          "subject_url": "https://movie.douban.com/subject/37149164/"
+        }
+      ]
+    },
+    {
+      "doulist_id": "164710984",
+      "title": "片单｜2025年第11届美国格伦代尔国际电影节",
+      "edition": 11,
+      "festival_year": 2025,
+      "creator": "Hello, World! (Lerry_li)",
+      "url": "https://www.douban.com/doulist/164710984/",
+      "item_count": 1,
+      "items": [
+        {
+          "title": "A King’s Curtain",
+          "year": "2026",
+          "subject_id": "38399296",
+          "subject_url": "https://movie.douban.com/subject/38399296/"
+        }
+      ]
+    }
+  ],
+  "search_log": {
+    "unavailable_endpoints": [
+      {
+        "url": "https://www.douban.com/j/doulist/search",
+        "status": "404 no such doulist"
+      },
+      {
+        "url": "https://movie.douban.com/j/doulist/search",
+        "status": "404 no such doulist"
+      },
+      {
+        "url": "https://www.douban.com/doulist/search",
+        "status": "404"
+      },
+      {
+        "url": "https://www.douban.com/search?cat=1006",
+        "status": "404（网页搜索分类已无豆列/片单）"
+      },
+      {
+        "url": "https://m.douban.com/rexxar/api/v2/search",
+        "status": "400 invalid_request_997"
+      },
+      {
+        "url": "https://frodo.douban.com/api/v2/search",
+        "status": "400 签名缺失"
+      }
+    ],
+    "working_methods": [
+      "创建者豆列全量枚举：https://www.douban.com/people/Lerry_li/doulists/all?start=N（步长25）",
+      "影片反查：https://movie.douban.com/subject/{id}/doulists（该片所在片单）"
+    ],
+    "reverse_lookup_subjects_checked": 238,
+    "reverse_lookup_new_doulists_found": 96,
+    "reverse_lookup_new_doulists_note": "反查 238 部（第10/11届豆列全部影片）得到 96 个其它用户豆列，均为一般观影片单/影展（FIRST、费那奇、ISFVF、台中动画影展等），无任何一个与格伦代尔国际电影节相关。"
+  }
+}

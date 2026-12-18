@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://giff-archive-2014-2026.netlify.app/sitemap.xml
+

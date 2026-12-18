@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格伦代尔国际电影节 2014（第 1 届）· 按官方类别 · 逐片详情与海报核验</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --line:#e8eaed; --txt:#1f2328; --sub:#6b7280;
+  --green:#00a05a; --blue:#2b6cb0; --chipbg:#f2f4f6;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--txt);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",sans-serif;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+header.hero{
+  background:linear-gradient(135deg,#1f2937,#374151 60%,#4b5563);
+  color:#fff;padding:38px 0 30px;margin-bottom:26px;
+  box-shadow:0 1px 0 rgba(0,0,0,.06);
+}
+header.hero .wrap{padding-bottom:0}
+header.hero h1{font-size:26px;line-height:1.4;margin:0 0 10px;font-weight:700;letter-spacing:.3px}
+header.hero .sub{font-size:14px;color:#d9dee5;margin:2px 0}
+header.hero .badges{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+header.hero .badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:3px 12px;font-size:12.5px;color:#eef2f6;
+}
+.layout{display:grid;grid-template-columns:1fr 232px;gap:26px;align-items:start}
+@media (max-width:1024px){.layout{grid-template-columns:1fr}}
+nav.toc{
+  position:sticky;top:16px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:14px 12px;max-height:calc(100vh - 40px);overflow:auto;
+}
+nav.toc .t{font-size:12.5px;color:var(--sub);letter-spacing:.6px;margin:2px 6px 8px;text-transform:uppercase}
+nav.toc a{display:block;padding:5px 8px;border-radius:7px;font-size:13.5px;color:#374151}
+nav.toc a:hover{background:#f1f3f5;text-decoration:none}
+nav.toc a.sub{padding-left:18px;font-size:12.8px;color:#6b7280}
+nav.toc a.active{background:#eafaef;color:#0b7a45;font-weight:600}
+main{min-width:0}
+section.season{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 18px;margin:0 0 22px}
+section.season>h2{
+  font-size:20px;margin:0 0 6px;padding:0 0 12px;border-bottom:2px solid var(--green);
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+}
+section.season>h2 .cnt{font-size:13px;color:var(--sub);font-weight:400}
+h3.sec{
+  font-size:15.5px;margin:26px 0 12px;padding-left:10px;border-left:4px solid var(--green);
+  color:#111827;font-weight:700;
+}
+h4.sub{font-size:14.5px;margin:20px 0 10px;color:#374151}
+p{font-size:14.6px}
+p.note{background:#f8fafc;border:1px solid var(--line);border-left:4px solid #cbd5e1;border-radius:8px;padding:10px 14px;color:#475569;font-size:13.8px;margin:12px 0}
+dl.fields{border-top:1px solid var(--line);margin:14px 0 10px;padding-top:10px}
+dl.fields div{display:grid;grid-template-columns:96px 1fr;gap:6px;padding:3px 0;font-size:14px;line-height:1.75}
+dl.fields dt{color:var(--sub);font-size:13.4px;letter-spacing:.2px}
+dl.fields dd{margin:0;color:#111827;word-break:break-word}
+article.film{
+  display:grid;grid-template-columns:112px 1fr;gap:18px;padding:18px 0;
+  border-bottom:1px dashed var(--line);
+}
+article.film:last-child{border-bottom:none}
+article.film.noposter{grid-template-columns:1fr}
+article.film.oneline{grid-template-columns:1fr}
+.poster{width:112px}
+.poster.none{display:flex;align-items:center;justify-content:center;width:112px;aspect-ratio:2/3;border:1px dashed #cfd6dd;border-radius:8px;background:#f7f9fb;color:#8a949e;font-size:11px;line-height:1.5;text-align:center}
+.poster.none span{display:block;padding:6px}
+.stills{margin-top:10px}
+.slabel{display:block;font-size:12px;color:#7b8794;margin-bottom:6px}
+.srow{display:flex;gap:8px;flex-wrap:wrap}
+.srow img{width:168px;border-radius:6px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.10);background:#eef1f4}
+.poster img{width:112px;border-radius:8px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#eef1f4;aspect-ratio:2/3;object-fit:cover}
+.film h4.fname{
+  font-size:17px;margin:0 0 2px;font-weight:700;line-height:1.45;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;
+}
+.film h4.fname .idx{
+  display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;padding:0 7px;
+  background:#eafaef;color:#0b7a45;border-radius:6px;font-size:12.5px;font-weight:700;
+}
+.film h4.fname .orig{font-size:14px;color:#4b5563;font-weight:500;font-style:italic}
+.film h4.fname .yr{font-size:13px;color:var(--sub);font-weight:400}
+.film .abstract{font-size:14.3px;color:#374151;margin:8px 0 8px}
+.film .abstract.tight{color:#4b5563}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.6px;padding:4px 11px;border-radius:999px;
+  background:var(--chipbg);border:1px solid var(--line);color:#374151;line-height:1.4;
+}
+.chip:hover{text-decoration:none;background:#e9edf1}
+.chip.imdb{border-color:#f5c518;background:#fff9e0;color:#7a5d00}
+.chip.douban{border-color:#d3e8d3;background:#f2fbf2;color:#0b7a45}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:13.2px;background:var(--card)}
+thead th{
+  background:#2f3742;color:#fff;font-weight:600;text-align:left;white-space:nowrap;
+  padding:9px 11px;border:none;position:sticky;top:0;
+}
+tbody td{padding:8px 11px;border-bottom:1px solid #eef0f2;vertical-align:top;color:#1f2328}
+tbody tr:nth-child(even){background:#fafbfc}
+tbody tr:hover{background:#f4faf6}
+tbody td:first-child{color:var(--sub);white-space:nowrap}
+details.appendix{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0;margin:0 0 18px;overflow:hidden}
+details.appendix>summary{
+  cursor:pointer;padding:18px 24px;font-size:17px;font-weight:700;color:#111827;
+  list-style:none;background:#fbfcfd;border-bottom:1px solid transparent;
+}
+details.appendix[open]>summary{border-bottom:1px solid var(--line)}
+details.appendix>summary::-webkit-details-marker{display:none}
+details.appendix>summary::before{content:"▸";color:var(--green);margin-right:10px;display:inline-block}
+details.appendix[open]>summary::before{content:"▾"}
+details.appendix .body{padding:6px 24px 18px}
+footer{color:var(--sub);font-size:12.6px;text-align:center;padding:30px 0 10px;border-top:1px solid var(--line);margin-top:30px}
+.tagline{font-size:12.6px;color:var(--sub);margin:2px 0 0}
+ul.lst{margin:10px 0 12px;padding-left:22px;font-size:14.2px;color:#1f2328}
+ul.lst li{margin:3px 0}
+code{background:#f1f3f5;border-radius:4px;padding:1px 5px;font-size:13px}
+header.hero .sub .hl{color:#fff;font-weight:600}
+</style>
+</head><body>
+<header class="hero"><div class="wrap">
+<h1>格伦代尔国际电影节 2014（第 1 届）· 按官方类别 · 逐片详情与海报核验</h1>
+<p class="sub">第 1 届 · 官方名单 + 逐片多方检索详情 + 海报逐张核验</p>
+<div class="badges">影片条目 <b>9</b> · 获奖 <b>9</b> · 有剧情详情 <b>7</b> · 有海报 <b>7</b>（OCR 核验 1 / 文件名核验 6） · 剧照 <b>2</b> · 无图 <b>2</b> · 人物荣誉 <b>1</b></div>
+</div></header>
+<div class="wrap">
+<div class="layout">
+<main>
+<ul class="lst"><li>举办信息：Glendale, California, USA 现场放映。官方存档页未逐年载明具体日程与场馆，故此处不拟日期，以官方存档页为准。</li><li>说明：第 1 届。创办人 Velvet Rhodes（2014 创节，2020 年去世；2021 年停办，2022 年起由 Glendale Arts 运营）。该届官方站点（Wix 存档）保留的公开资料为获奖名单（13 项），未公开发布逐片影片指南，故本页在官方名单基础上逐片做多方公开检索补全。</li><li>收录完整性：本页收录官方公开的全部 9 个条目（获奖 9、入围/提名/入选 0）。官方从未公开的入围名单不作推测补全；IMDb 影展页（event/ev0002696）与 OMDb 仅用于交叉核验与详情补全，不作为名单来源。</li><li>多方查询方式（逐片执行）：① 官方存档页（glendaleinternationalfilmfestival.com，Wix 存档）→ ② IMDb 影展页 event/ev0002696/2014 → ③ IMDb 名称联想接口（按片名 + 年份严格同名，年份差 ≤1 才采信）→ ④ OMDb 公开接口（按 IMDb ID / 按片名 + 年份）→ ⑤ Cinemeta（IMDb 元数据镜像，取梗概／导演／主演／片长／类型）→ ⑥ 公开搜索引擎按「片名 + 影展名」定向检索片方官网与影片资料站 → ⑦ 豆瓣站内同名检索（仅作译名与是否公映的旁证，不作剧情来源）。任一环节命中即标注来源，跨年或名称仅相近者一律标为存疑。</li><li>数据分层：<strong>A 官方载录</strong>（片名、奖项、部分导演，来自官方存档页）→ <strong>B 公开条目核证</strong>（IMDb／OMDb 同名同年条目，含梗概、导演、主演、片长）→ <strong>C 公开检索核证</strong>（片方官网、影展档案、影片资料站等公开页面，逐条附链接）。三源皆空者列为「公开渠道未获独立条目资料」，如实标注，不补写任何未经来源支持的剧情或主创。</li><li>分组依据：官方存档页公布的口径（9 个分组）。</li><li>类别顺序：<strong>长片 → 纪录片 → 动画 → 短片 → 超短片 → 剧本 → 其他（音乐录影带／预告片／网络剧集等）</strong>，官方未标类别的一组置末；组内按英文片名 A-Z（忽略 The / A / An 冠词）；获奖标 ⭐。</li><li>详情口径：每部影片的导演／编剧／主演／类型规格／剧情简介均来自<strong>逐片多方检索</strong>——官方存档页（片名、奖项、部分导演）→ OMDb（IMDb 公开数据）→ IMDb / Cinemeta → 同名同年交叉核对。中文简介为英文原始梗概的机器翻译（非官方译名译稿），英文原名一并在"英文梗概"内标注，便于溯源。</li><li>海报口径：每张海报须经 <strong>OCR 图上文字核验</strong>（图上片名与本条目一致）或<strong>官方／公开渠道文件命名核验</strong>后才绑定；无法自证者不配图，标注“未检索到”，不以近似图或他片图片顶替。</li><li>图源标注：文件名以 <strong>net_ / web_ / omdb_ / off_</strong> 开头者为<strong>公开渠道检索到的同名海报</strong>（该届官方未发布逐片海报），鼠标悬停图片可见“公开渠道同名”标注。</li><li>剧照口径：标注“剧照（公开渠道检索）”者为<strong>横版宣传剧照／幕后照</strong>，来自多引擎（Bing／Google）与社媒（Instagram／Facebook）定向检索所得页面的官方分享图，与同片竖版海报分别存放、互不顶替；仅用于辨识画面，不作为海报使用。</li><li>核验等级：A = 官方导演与 IMDb 双向一致；B = IMDb 同名同年精确匹配；C = 仅官方片名／IMDb 标题相近（存疑，已在条目内注明）。</li></ul>
+<section class="season" id="类别概览-按长片-纪录片-动画-短片-超短片-剧本-其他排序"><h2>类别概览（按长片 → 纪录片 → 动画 → 短片 → 超短片 → 剧本 → 其他排序）</h2>
+<div class="tablebox"><table><thead><tr><th>#</th><th>官方分组</th><th>层级</th><th>影片</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>最佳长片</td><td>长片</td><td>1</td><td>1</td></tr>
+<tr><td>2</td><td>最佳纪录片</td><td>纪录片</td><td>1</td><td>1</td></tr>
+<tr><td>3</td><td>最佳短片</td><td>短片</td><td>1</td><td>1</td></tr>
+<tr><td>4</td><td>最佳超短片（Short Short）</td><td>超短片</td><td>1</td><td>1</td></tr>
+<tr><td>5</td><td>最佳学生影片</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>6</td><td>最佳实验影片</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>7</td><td>最佳导演</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>8</td><td>最佳本地电影人</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>9</td><td>最佳音乐录影带</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>—</td><td><strong>合计</strong></td><td>—</td><td>9</td><td>9</td></tr>
+</tbody></table></div>
+</section>
+<section class="season" id="最佳长片"><h2>最佳长片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2014/net_Leaving_Limbo_dfc4e0.jpg" alt="离开灵薄狱 *Leaving Limbo*（2014） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">离开灵薄狱 <em>Leaving Limbo</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Sandy Boikian</dd></div>
+<div><dt>编剧</dt><dd>Sandy Boikian</dd></div>
+<div><dt>主演</dt><dd>Mandy Brown, Elias Cecil, David Fruechting</dd></div>
+<div><dt>类型/规格</dt><dd>Drama, Romance / 93 min / IMDb 年份 2013</dd></div>
+<div><dt>官方奖项记录</dt><dd>Best Feature｜Leaving Limbo</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">莫妮卡·怀亚特 (Monica Wyatt) 是一位完全是 80 多岁的青少年，正处于光明未来的边缘，但一场车祸摧毁了她的梦想，让她昏迷了 19 年。 38 岁那年，莫妮卡奇迹般地苏醒，她发现自己曾经完美的生活陷入了混乱，周围的世界变得面目全非。当她努力融入星巴克和手机的世界时，她试图赢回她一生的挚爱。在这个过程中，她经历了真正的警钟。 Monica Wyatt is a totally '80s teenager on the brink of a bright future when her dreams are destroyed by a car wreck that leaves her in a coma for 19 years. After miraculously awakening at age 38, Monica finds her once-perfect life in shambles and an unrecognizable world around her. As she struggles to fit into a world of Starbucks and cell phones, she attempts to win back the love of her life. In the process, she experiences a true wake-up call.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt1723127/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳纪录片"><h2>最佳纪录片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2014/net_Gone_South_How_Canada_Invented_Hollywood_b6f993.jpg" alt="南下：加拿大如何发明了好莱坞 *Gone South: How Canada Invented Hollywood*（2014） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">南下：加拿大如何发明了好莱坞 <em>Gone South: How Canada Invented Hollywood</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Leslie D. Bland, Ian Ferguson</dd></div>
+<div><dt>编剧</dt><dd>Ian Ferguson</dd></div>
+<div><dt>主演</dt><dd>Tracy Thomas, Neve Campbell, Tommy Chong</dd></div>
+<div><dt>类型/规格</dt><dd>Documentary, Comedy, History / 100 min</dd></div>
+<div><dt>官方奖项记录</dt><dd>Best Documentary｜Gone South: How Canada Invented Hollywood" LESLIE BLAND</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">以搞笑和调查的方式审视加拿大人对美国流行文化发展的悠久历史和重大影响。它包含从好莱坞诞生至今的名人采访和经典档案图像。这部纪录片提出了这样的论点：如果没有加拿大缓慢而颠覆性的影响，众所周知的好莱坞就不会也不可能存在。 A hilarious and investigative look at the long history and major influence Canadians have had on the development of American pop culture. It features celebrity interviews and classic archival images from the very beginnings of Hollywood right through to the present day. The documentary presents the argument that without the slow and subversive influence of Canada, Hollywood as it is known would not and could not exist.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3570768/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳短片"><h2>最佳短片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2014/net_Bite_The_Musical_86e703.jpg" alt="咬一口：音乐剧 *Bite: The Musical*（2014） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">咬一口：音乐剧 <em>Bite: The Musical</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Susana Matos Allongo（IMDb 载录；官方存档页记 Susana Matos）</dd></div>
+<div><dt>编剧</dt><dd>Susana Matos Allongo</dd></div>
+<div><dt>主演</dt><dd>Clara Batista Bobet, Aurymarie Cerda Claudio, Juan Carlos Cruz Echevarria</dd></div>
+<div><dt>类型/规格</dt><dd>Short, Comedy, Horror / 17 min / IMDb 年份 2013</dd></div>
+<div><dt>官方奖项记录</dt><dd>Best Short｜Bite: The Musical；Best Actress｜Shelly Regner, "BITE: THE MUSICAL</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">当一名年轻女子的丈夫成为行尸走肉时，音乐剧讲述的“从此幸福快乐”的婚姻就出轨了。 The musical telling of a 'Happily Ever After' marriage derailed when a young woman's husband becomes one of the walking dead.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3490712/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳超短片-Short-Short"><h2>最佳超短片（Short Short）</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film noposter">
+<div class="poster none"><span>未检索到<br>可核验海报</span></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">婴儿拳击之夜 <em>Baby Fight Night</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Gary Rolin</dd></div>
+<div><dt>编剧</dt><dd>Gary Rolin</dd></div>
+<div><dt>主演</dt><dd>Julia Carpenter, Elodie Cammarata, Derek Iversen, John O'Bryan</dd></div>
+<div><dt>类型/规格</dt><dd>Short, Comedy / 5 min</dd></div>
+<div><dt>官方奖项记录</dt><dd>Best Short Short｜Baby Fight Night</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+<div><dt>海报核验</dt><dd>检索到的图片无法自证与本人条目一致，按不顶替原则不配图；第六轮（2026-12-02）经 Bing／DuckDuckGo／Google／百度／搜狗／360 图片、YouTube、TMDB、JustWatch、Letterboxd、FilmFreeway、IMDb、OMDb、Cinemeta、Wayback 及导演作品集页 https://garyrolin.myportfolio.com/ 逐页核查，官方作品集仅含该片剧照与无字画面，未发布宣传海报，故仍不配图。</dd></div>
+</dl>
+<p class="abstract">有一个由父母组成的秘密地下网络，他们将孩子放在比约恩婴儿背带中并与他们战斗，这是其中一场战斗的故事 There is a secret underground network of parents who put their children in Baby Bjorn carriers and fight them, This is the story of one of the fights</p>
+<div class="stills"><span class="slabel">公开渠道检索剧照（1 张，非海报，仅作剧照参考）</span><div class="srow">
+<img loading="lazy" src="giff_stills/2014/still_baby_fight_night_8db0bb.jpg" alt="婴儿拳击之夜 *Baby Fight Night*（2014） ⭐ 剧照">
+</div></div>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3638438/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳学生影片"><h2>最佳学生影片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2014/net_Martian_American_4ddfb1.jpg" alt="火星裔美国人 *Martian American*（2014） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">火星裔美国人 <em>Martian American</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Lee Citron</dd></div>
+<div><dt>编剧</dt><dd>John Barr, Lee Citron, Lee Citron</dd></div>
+<div><dt>主演</dt><dd>Dominic Conti, David Josh Lawrence, Briana Alegria, Amelia Brantley</dd></div>
+<div><dt>类型/规格</dt><dd>Short, Comedy / 21 min</dd></div>
+<div><dt>官方奖项记录</dt><dd>Best Student Film｜Martian American；Best Actor｜Dominic Conti "Martian American</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">一个孤独的火星人前往洛杉矶开始新的生活并结交新朋友，但当面临逆境、文化冲击和自我怀疑时，他努力寻找留下来的勇气。 A lonely Martian travels to Los Angeles to start a new life and make new friends, but when faced with adversity, culture shock, and self doubt, he struggles to find the courage to stay.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3598812/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳实验影片"><h2>最佳实验影片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film noposter">
+<div class="poster none"><span>未检索到<br>可核验海报</span></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">电影工厂第一号 <em>Cinema Fabrique No. 1</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>官方奖项记录</dt><dd>Best Experimental Film｜Cinema Fabrique No. 1</dd></div>
+<div><dt>说明</dt><dd>已依次检索 ① 官方存档页 ② IMDb 影展页 event/ev0002696/2014 ③ IMDb 名称联想（片名 + 年份，年份差 ≤1）④ OMDb 按名／按 ID ⑤ Cinemeta 元数据镜像 ⑥ 公开搜索引擎按「片名 + Glendale International Film Festival」定向检索 ⑦ 豆瓣站内同名检索，<strong>均未获得与该片确证对应的独立条目资料</strong>（同名异片一律不予采信）；官方存档页亦未公开该片剧情梗概。按“查不到即不臆造”原则，本条目只保留可证的官方载录信息，不补写主创与简介。</dd></div>
+<div><dt>数据来源</dt><dd>官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>海报核验</dt><dd>检索到的图片无法自证与本人条目一致，按不顶替原则不配图；第六轮（2026-12-02）多引擎与 IMDb／TMDB／JustWatch／Letterboxd／Wayback 检索，仅见高度近似但不一致的《Cineme' Fabrique No. 1》（2006），按同名异片不采信，未获可自证海报。</dd></div>
+</dl>
+<div class="stills"><span class="slabel">公开渠道检索剧照（1 张，非海报，仅作剧照参考）</span><div class="srow">
+<img loading="lazy" src="giff_stills/2014/still_cinema_fabrique_no_1_3e0382.jpg" alt="电影工厂第一号 *Cinema Fabrique No. 1*（2014） ⭐ 剧照">
+</div></div>
+</div></article>
+</section>
+<section class="season" id="最佳导演"><h2>最佳导演</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2014/net_The_Mourning_Hour_01c020.jpg" alt="哀悼时刻 *The Mourning Hour*（2014） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">哀悼时刻 <em>The Mourning Hour</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Susan Cohen</dd></div>
+<div><dt>编剧</dt><dd>Shevaun Kastl</dd></div>
+<div><dt>主演</dt><dd>Shevaun Kastl, Robert Knepper, Brandon Barash</dd></div>
+<div><dt>类型/规格</dt><dd>Short, Drama / 16 min</dd></div>
+<div><dt>官方获奖</dt><dd>⭐ Award for Excellence In Film making；Best Director</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">弗吉尼亚·贝克利 (Virginia Bakely) 是 1950 年代的郊区家庭主妇，患有心脏病，当她得知丈夫不幸去世时，她必须经历“哀悼时刻”——一个违背逻辑和秩序的时间空间，死亡与重生在此交汇。当她努力调和失落感与新获得的独立和复活被遗忘已久的激情时，弗吉尼亚发现自己处于十字路口，她必须独自回答这个问题：“什么支撑着人类的心？”灵感来自凯特·肖邦的《一小时的故事》。 When Virginia Bakely, a 1950's suburban housewife afflicted with a heart condition, learns of her husband's tragic death, she must journey through The Mourning Hour - a space of time defying logic and order, in which death and rebirth converge. As she struggles to reconcile feelings of loss with newfound independence and a resurrection of a long-forgotten passion, Virginia finds herself at a crossroads, where she alone must answer the question "What sustains the human heart?" Inspired by Kate Chopin's "The Story of an Hour".</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt1928292/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳本地电影人"><h2>最佳本地电影人</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2014/net_ATLOS_Neon_5bd8de.jpg" alt="阿特拉斯霓虹 *ATLOS Neon*（2014） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">阿特拉斯霓虹 <em>ATLOS Neon</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>类型/规格</dt><dd>10 min / IMDb 年份 2012</dd></div>
+<div><dt>年份差异提示（存疑）</dt><dd>IMDb 载录年份为 2012，与本届年份 2014 相差 2 年。同名异年既可能是成片早于参展，也可能是同名异片；本条的梗概与主创<strong>仅作旁证，未采信为确定资料</strong>，请以官方存档页载录为准。</dd></div>
+<div><dt>官方获奖</dt><dd>⭐ Best Local Filmmaker</dd></div>
+<div><dt>数据来源</dt><dd>IMDb 同名条目（年份不同，仅作旁证）／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">几个世纪前，一场大灾难几乎消灭了地球上所有的生命。幸存的一代人类建造了一个名为 ATLOS 的枢纽。主要特点... It is several centuries after a major cataclysm had wiped out nearly all life on the planet Earth. The surviving generation of humans had constructed a hub called the ATLOS. The major trait...</p>
+</div></article>
+</section>
+<section class="season" id="最佳音乐录影带"><h2>最佳音乐录影带</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2014/web_1776_4b58c7.jpg" alt="一七七六 *1776*（2014） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">一七七六 <em>1776</em>（2014） ⭐</span></h4>
+<dl class="fields">
+<div><dt>官方奖项记录</dt><dd>Best Music Video｜1776</dd></div>
+<div><dt>说明</dt><dd>已依次检索 ① 官方存档页 ② IMDb 影展页 event/ev0002696/2014 ③ IMDb 名称联想（片名 + 年份，年份差 ≤1）④ OMDb 按名／按 ID ⑤ Cinemeta 元数据镜像 ⑥ 公开搜索引擎按「片名 + Glendale International Film Festival」定向检索 ⑦ 豆瓣站内同名检索，<strong>均未获得与该片确证对应的独立条目资料</strong>（同名异片一律不予采信）；官方存档页亦未公开该片剧情梗概。按“查不到即不臆造”原则，本条目只保留可证的官方载录信息，不补写主创与简介。</dd></div>
+<div><dt>数据来源</dt><dd>官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+</dl>
+</div></article>
+</section>
+<section class="season" id="附-官方人物荣誉-非影片条目-不计入影片统计"><h2>附：官方人物荣誉（非影片条目，不计入影片统计）</h2>
+<p>官方获奖名单中下列奖项的获奖主体为<strong>电影人个人</strong>而非影片。原始名单把奖项与获奖者并列，容易误当作片名，故单列于此，既不设影片卡片，也不计入本页影片数。</p>
+<ul class="lst"><li><strong>最佳本地电影人</strong>：Thomas Salonga</li><li>处理说明：官方获奖名单中该项为人名（电影人个人荣誉），非影片；原表 value 直接录入人名，故移入人物荣誉，不计入影片统计。</li></ul>
+</section>
+<section class="season" id="附-官方获奖记录中未见于本页影片条目的条目-1-项"><h2>附：官方获奖记录中未见于本页影片条目的条目（1 项）</h2>
+<p>该届官方获奖名单中，下列奖项的获奖主体<strong>未出现在官方公开的入围／入选名单（即本页影片条目）里</strong>，因此本页没有对应的影片卡片，也无从为其检索公开海报与梗概；仅按官方原文如实登记，不作补全、不计入本页影片统计。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>官方分组</th><th>奖项（原文）</th><th>获奖主体（原文）</th></tr></thead><tbody>
+<tr><td>1</td><td>FORD AUSTIN</td><td>BEST SCREENPLAY</td><td>VANDALS BY ADAM FRANKLIN Home</td></tr>
+</tbody></table></div>
+</section>
+<section class="season" id="附-官方获奖名单汇总-9-项"><h2>附：官方获奖名单汇总（9 项）</h2>
+<p>按官方存档页口径汇总，仅列奖项与获奖影片，供核对（获奖作品已在正文条目标 ⭐）。</p>
+<div class="tablebox"><table><thead><tr><th>官方分组</th><th>影片</th><th>类别</th></tr></thead><tbody>
+<tr><td>最佳长片</td><td>Leaving Limbo</td><td>获奖</td></tr>
+<tr><td>最佳纪录片</td><td>Gone South: How Canada Invented Hollywood</td><td>获奖</td></tr>
+<tr><td>最佳短片</td><td>Bite: The Musical</td><td>获奖</td></tr>
+<tr><td>最佳超短片（Short Short）</td><td>Baby Fight Night</td><td>获奖</td></tr>
+<tr><td>最佳学生影片</td><td>Martian American</td><td>获奖</td></tr>
+<tr><td>最佳实验影片</td><td>Cinema Fabrique No. 1</td><td>获奖</td></tr>
+<tr><td>最佳导演</td><td>The Mourning Hour</td><td>获奖</td></tr>
+<tr><td>最佳本地电影人</td><td>ATLOS Neon</td><td>获奖</td></tr>
+<tr><td>最佳音乐录影带</td><td>1776</td><td>获奖</td></tr>
+</tbody></table></div>
+</section>
+</main>
+<nav class="toc"><div class="t">目录</div><a class="" href="#类别概览-按长片-纪录片-动画-短片-超短片-剧本-其他排序">类别概览（按长片 → 纪录片 → 动画 → 短片 → 超短片 → 剧本 → 其他排序）</a><a class="" href="#最佳长片">最佳长片</a><a class="" href="#最佳纪录片">最佳纪录片</a><a class="" href="#最佳短片">最佳短片</a><a class="" href="#最佳超短片-Short-Short">最佳超短片（Short Short）</a><a class="" href="#最佳学生影片">最佳学生影片</a><a class="" href="#最佳实验影片">最佳实验影片</a><a class="" href="#最佳导演">最佳导演</a><a class="" href="#最佳本地电影人">最佳本地电影人</a><a class="" href="#最佳音乐录影带">最佳音乐录影带</a><a class="" href="#附-官方人物荣誉-非影片条目-不计入影片统计">附：官方人物荣誉（非影片条目，不计入影片统计）</a><a class="" href="#附-官方获奖记录中未见于本页影片条目的条目-1-项">附：官方获奖记录中未见于本页影片条目的条目（1 项）</a><a class="" href="#附-官方获奖名单汇总-9-项">附：官方获奖名单汇总（9 项）</a></nav>
+</div>
+<footer>本档案据影展官网与官方存档页逐条整理；站外链接仅保留可确证条目页，查证不到者不作链接。</footer>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function onScroll(){
+    var y=window.scrollY+120,idx=-1;
+    for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].offsetTop<=y)idx=i;}
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body></html>

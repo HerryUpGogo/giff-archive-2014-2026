@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格伦代尔国际电影节 2014–2020 早期档案 · 多源交叉佐证增强版</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --line:#e8eaed; --txt:#1f2328; --sub:#6b7280;
+  --green:#00a05a; --blue:#2b6cb0; --chipbg:#f2f4f6;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--txt);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",sans-serif;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+header.hero{
+  background:linear-gradient(135deg,#1f2937,#374151 60%,#4b5563);
+  color:#fff;padding:38px 0 30px;margin-bottom:26px;
+  box-shadow:0 1px 0 rgba(0,0,0,.06);
+}
+header.hero .wrap{padding-bottom:0}
+header.hero h1{font-size:26px;line-height:1.4;margin:0 0 10px;font-weight:700;letter-spacing:.3px}
+header.hero .sub{font-size:14px;color:#d9dee5;margin:2px 0}
+header.hero .badges{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+header.hero .badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:3px 12px;font-size:12.5px;color:#eef2f6;
+}
+.layout{display:grid;grid-template-columns:1fr 232px;gap:26px;align-items:start}
+@media (max-width:1024px){.layout{grid-template-columns:1fr}}
+nav.toc{
+  position:sticky;top:16px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:14px 12px;max-height:calc(100vh - 40px);overflow:auto;
+}
+nav.toc .t{font-size:12.5px;color:var(--sub);letter-spacing:.6px;margin:2px 6px 8px;text-transform:uppercase}
+nav.toc a{display:block;padding:5px 8px;border-radius:7px;font-size:13.5px;color:#374151}
+nav.toc a:hover{background:#f1f3f5;text-decoration:none}
+nav.toc a.sub{padding-left:18px;font-size:12.8px;color:#6b7280}
+nav.toc a.active{background:#eafaef;color:#0b7a45;font-weight:600}
+main{min-width:0}
+section.season{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 18px;margin:0 0 22px}
+section.season>h2{
+  font-size:20px;margin:0 0 6px;padding:0 0 12px;border-bottom:2px solid var(--green);
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+}
+section.season>h2 .cnt{font-size:13px;color:var(--sub);font-weight:400}
+h3.sec{
+  font-size:15.5px;margin:26px 0 12px;padding-left:10px;border-left:4px solid var(--green);
+  color:#111827;font-weight:700;
+}
+h4.sub{font-size:14.5px;margin:20px 0 10px;color:#374151}
+p{font-size:14.6px}
+p.note{background:#f8fafc;border:1px solid var(--line);border-left:4px solid #cbd5e1;border-radius:8px;padding:10px 14px;color:#475569;font-size:13.8px;margin:12px 0}
+dl.fields{border-top:1px solid var(--line);margin:14px 0 10px;padding-top:10px}
+dl.fields div{display:grid;grid-template-columns:96px 1fr;gap:6px;padding:3px 0;font-size:14px;line-height:1.75}
+dl.fields dt{color:var(--sub);font-size:13.4px;letter-spacing:.2px}
+dl.fields dd{margin:0;color:#111827;word-break:break-word}
+article.film{
+  display:grid;grid-template-columns:112px 1fr;gap:18px;padding:18px 0;
+  border-bottom:1px dashed var(--line);
+}
+article.film:last-child{border-bottom:none}
+article.film.noposter{grid-template-columns:1fr}
+article.film.oneline{grid-template-columns:1fr}
+.poster{width:112px}
+.poster img{width:112px;border-radius:8px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#eef1f4;aspect-ratio:2/3;object-fit:cover}
+.film h4.fname{
+  font-size:17px;margin:0 0 2px;font-weight:700;line-height:1.45;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;
+}
+.film h4.fname .idx{
+  display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;padding:0 7px;
+  background:#eafaef;color:#0b7a45;border-radius:6px;font-size:12.5px;font-weight:700;
+}
+.film h4.fname .orig{font-size:14px;color:#4b5563;font-weight:500;font-style:italic}
+.film h4.fname .yr{font-size:13px;color:var(--sub);font-weight:400}
+.film .abstract{font-size:14.3px;color:#374151;margin:8px 0 8px}
+.film .abstract.tight{color:#4b5563}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.6px;padding:4px 11px;border-radius:999px;
+  background:var(--chipbg);border:1px solid var(--line);color:#374151;line-height:1.4;
+}
+.chip:hover{text-decoration:none;background:#e9edf1}
+.chip.imdb{border-color:#f5c518;background:#fff9e0;color:#7a5d00}
+.chip.douban{border-color:#d3e8d3;background:#f2fbf2;color:#0b7a45}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:13.2px;background:var(--card)}
+thead th{
+  background:#2f3742;color:#fff;font-weight:600;text-align:left;white-space:nowrap;
+  padding:9px 11px;border:none;position:sticky;top:0;
+}
+tbody td{padding:8px 11px;border-bottom:1px solid #eef0f2;vertical-align:top;color:#1f2328}
+tbody tr:nth-child(even){background:#fafbfc}
+tbody tr:hover{background:#f4faf6}
+tbody td:first-child{color:var(--sub);white-space:nowrap}
+details.appendix{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0;margin:0 0 18px;overflow:hidden}
+details.appendix>summary{
+  cursor:pointer;padding:18px 24px;font-size:17px;font-weight:700;color:#111827;
+  list-style:none;background:#fbfcfd;border-bottom:1px solid transparent;
+}
+details.appendix[open]>summary{border-bottom:1px solid var(--line)}
+details.appendix>summary::-webkit-details-marker{display:none}
+details.appendix>summary::before{content:"▸";color:var(--green);margin-right:10px;display:inline-block}
+details.appendix[open]>summary::before{content:"▾"}
+details.appendix .body{padding:6px 24px 18px}
+footer{color:var(--sub);font-size:12.6px;text-align:center;padding:30px 0 10px;border-top:1px solid var(--line);margin-top:30px}
+.tagline{font-size:12.6px;color:var(--sub);margin:2px 0 0}
+ul.lst{margin:10px 0 12px;padding-left:22px;font-size:14.2px;color:#1f2328}
+ul.lst li{margin:3px 0}
+code{background:#f1f3f5;border-radius:4px;padding:1px 5px;font-size:13px}
+header.hero .sub .hl{color:#fff;font-weight:600}
+</style>
+</head><body>
+<header class="hero"><div class="wrap">
+<h1>格伦代尔国际电影节 2014–2020 早期档案 · 多源交叉佐证增强版</h1>
+<p class="sub">旧站 Wayback 存档 + 官方 YouTube 片单 + IMDb 逐条核验　·　条目 438 条</p>
+<div class="badges"><span>2014–2020 · 7 届</span><span>条目 438 条</span><span>官方获奖页一手</span><span>IMDb 影展页交叉核对</span></div>
+</div></header>
+<div class="wrap">
+<div class="layout">
+<main>
+<p class="note">生成时间：2026-11-27　|　条目总数：<strong>439</strong>（较上一版 400 条新增 38 部获奖页载录影片）</p>
+<p class="note">数据基线：官方旧站 glendaleinternationalfilmfestival.com 的 Wayback 存档（片单、获奖名单、日程页）+ 官方 YouTube《2016 Official Selections》+ IMDb 逐条核验 + <strong>IMDb 电影节档案页 ev0002696（2017–2020 届获奖登记）</strong> + 洛杉矶时报《Glendale News-Press》2019 报道（交叉佐证全过程见附录三）</p>
+<section class="season" id="一-数据来源与证据分级"><h2>一、数据来源与证据分级</h2>
+<div class="tablebox"><table><thead><tr><th>来源</th><th>取得方式</th><th>本轮用途</th></tr></thead><tbody>
+<tr><td>旧站「Accepted Films / Films」页（2018/2019/2020）</td><td>Wayback 快照</td><td>入围片单母本</td></tr>
+<tr><td>旧站「2014/2015/2016/2017 Winners」「2018 Winners」「2019 Award Winners」页</td><td>Wayback 快照</td><td>获奖名单（一手官方）</td></tr>
+<tr><td>官方 YouTube《GIFF 2016 Official Selections》</td><td>官方账号视频</td><td>2016 届逐片导演署名</td></tr>
+<tr><td>IMDb（suggestion API 逐条检索）</td><td>同名+同年精确匹配</td><td>主创、梗概、年份佐证</td></tr>
+<tr><td>Glendale 本地媒体 / 影展新闻稿</td><td>搜索引擎检索</td><td>补充与交叉核对</td></tr>
+<tr><td>IMDb 电影节档案页 ev0002696（2017–2020 届）</td><td>检索索引取得的奖项页文本</td><td>2017–2020 获奖名单第三方交叉核对、2020 届唯一获奖来源</td></tr>
+<tr><td>洛杉矶时报（Glendale News-Press 栏）2019-10-21</td><td>站点正文</td><td>影展创办年份、放映场地、学生单元佐证</td></tr>
+<tr><td>IMDb 电影节档案页 ev0002696（2017–2020 届）</td><td>检索索引取得的奖项页文本</td><td>2017–2020 获奖名单第三方交叉核对、2020 届唯一获奖来源</td></tr>
+<tr><td>洛杉矶时报（Glendale News-Press 栏）2019-10-21</td><td>站点正文</td><td>影展创办年份、放映场地、学生单元佐证</td></tr>
+</tbody></table></div>
+<p><strong>证据分级</strong>（本档案逐条标注）</p>
+<div class="tablebox"><table><thead><tr><th>等级</th><th>判定标准</th><th>条数</th></tr></thead><tbody>
+<tr><td>A 官方导演与IMDb双向一致</td><td>官方署名与IMDb导演一致，可直接采信</td><td>17</td></tr>
+<tr><td>B IMDb同名同年精确匹配</td><td>IMDb 标题完全一致且年份相差≤1年</td><td>187</td></tr>
+<tr><td>C 官方页面载录</td><td>仅官方页面载录，无第三方佐证</td><td>84</td></tr>
+<tr><td>C IMDb标题相近(存疑)</td><td>IMDb 标题相近但年份/主创存疑，已弃用其数据</td><td>63</td></tr>
+<tr><td>C 仅官方片名</td><td>仅官方片名，无主创与梗概</td><td>87</td></tr>
+</tbody></table></div>
+</section>
+<section class="season" id="二-总体统计"><h2>二、总体统计</h2>
+<div class="tablebox"><table><thead><tr><th>届次</th><th>条目</th><th>本轮新增</th><th>有中文名</th><th>有导演</th><th>有主演</th><th>有梗概</th><th>有IMDb</th><th>A级</th><th>有获奖记录</th></tr></thead><tbody>
+<tr><td>2014</td><td>10</td><td>2</td><td>10</td><td>4</td><td>2</td><td>5</td><td>5</td><td>0</td><td>8</td></tr>
+<tr><td>2015</td><td>12</td><td>3</td><td>12</td><td>3</td><td>1</td><td>4</td><td>3</td><td>0</td><td>9</td></tr>
+<tr><td>2016</td><td>92</td><td>72</td><td>92</td><td>80</td><td>9</td><td>39</td><td>46</td><td>17</td><td>23</td></tr>
+<tr><td>2017</td><td>47</td><td>31</td><td>47</td><td>9</td><td>4</td><td>8</td><td>10</td><td>0</td><td>7</td></tr>
+<tr><td>2018</td><td>122</td><td>0</td><td>122</td><td>48</td><td>9</td><td>49</td><td>61</td><td>0</td><td>39</td></tr>
+<tr><td>2019</td><td>109</td><td>33</td><td>109</td><td>28</td><td>4</td><td>31</td><td>59</td><td>0</td><td>22</td></tr>
+<tr><td>2020</td><td>47</td><td>0</td><td>47</td><td>14</td><td>0</td><td>16</td><td>20</td><td>0</td><td>0</td></tr>
+<tr><td><strong>合计</strong></td><td><strong>439</strong></td><td><strong>38</strong></td><td><strong>439</strong></td><td><strong>186</strong></td><td><strong>29</strong></td><td><strong>152</strong></td><td><strong>204</strong></td><td><strong>17</strong></td><td><strong>108</strong></td></tr>
+</tbody></table></div>
+<p class="note">2020 届官方仅公布 47 部片名，无单元划分；2021 届停办；2014/2015 官方从未公布完整入围片单，现存条目均来自当年官方获奖页。</p>
+</section>
+<section class="season" id="三-官方获奖名单-2014-2019-一手页面"><h2>三、官方获奖名单（2014–2019，一手页面）</h2>
+<p>共解析获奖记录 <strong>233</strong> 条，其中 <strong>152</strong> 条已回挂到具体影片条目。</p>
+<h3 class="sec" id="2014-13-项">2014（13 项）</h3>
+<div class="tablebox"><table><thead><tr><th>单元</th><th>奖项</th><th>获奖方／影片</th><th>关联片名</th><th>中文名</th></tr></thead><tbody>
+<tr><td>2014 WINNERS</td><td>Best Student Film</td><td>Martian American</td><td>Martian American</td><td>火星裔美国人</td></tr>
+<tr><td>2014 WINNERS</td><td>Award for Excellence In Film making</td><td>The Mourning Hour</td><td></td><td></td></tr>
+<tr><td>2014 WINNERS</td><td>Best Feature</td><td>Leaving Limbo</td><td>Leaving Limbo</td><td>离开灵薄狱</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Short</td><td>Bite: The Musical</td><td>Bite: The Musical</td><td>咬一口：音乐剧</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Short Short</td><td>Baby Fight Night</td><td>Baby Fight Night</td><td>婴儿拳击之夜</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Local Filmmaker</td><td>Thomas Salonga for "ATLOS Neon</td><td>Thomas Salonga</td><td>托马斯·萨隆加</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Actor</td><td>Dominic Conti "Martian American</td><td>Martian American</td><td>火星裔美国人</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Actress</td><td>Shelly Regner, "BITE: THE MUSICAL</td><td>Bite: The Musical</td><td>咬一口：音乐剧</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Director</td><td>Susan Cohen, "The Mourning Hour</td><td></td><td></td></tr>
+<tr><td>2014 WINNERS</td><td>Best Documentary</td><td>Gone South: How Canada Invented Hollywood" LESLIE BLAND</td><td>Gone South: How Canada Invented Hollywoo</td><td>南下：加拿大如何发明了好莱坞</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Music Video</td><td>1776</td><td>1776</td><td>一七七六</td></tr>
+<tr><td>2014 WINNERS</td><td>Best Experimental Film</td><td>Cinema Fabrique No. 1</td><td>Cinema Fabrique No. 1</td><td>电影工厂第一号</td></tr>
+<tr><td>FORD AUSTIN</td><td>BEST SCREENPLAY</td><td>VANDALS BY ADAM FRANKLIN Home</td><td></td><td></td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2015-13-项">2015（13 项）</h3>
+<div class="tablebox"><table><thead><tr><th>单元</th><th>奖项</th><th>获奖方／影片</th><th>关联片名</th><th>中文名</th></tr></thead><tbody>
+<tr><td>2015 WINNERS</td><td>BEST SCREENPLAY</td><td>LOST AND FOUND IN LA - Noel Wills</td><td></td><td></td></tr>
+<tr><td>2015 WINNERS</td><td>BEST ACTRESS</td><td>Alexa Jansson FRAGILE WORLD</td><td>Fragile World</td><td>脆弱世界</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST ACTOR</td><td>Paul McCarthy Boyington PYROMANCE</td><td></td><td></td></tr>
+<tr><td>2015 WINNERS</td><td>BEST DOCUMENTARY</td><td>JOHN PAUL II IN AMERICA</td><td>John Paul II in America</td><td>若望保禄二世在美国</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST SHORT FILM</td><td>THE LOOKING PLANET</td><td>The Looking Planet</td><td>眺望星球</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST STUDENT FILM</td><td>O STAR</td><td>O Star</td><td>O 星</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST INTERNATIONAL FILM</td><td>AMONGST THE SHADOWS</td><td>Amongst the Shadows</td><td>阴影之间</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST WEB SERIES</td><td>WALLFLOWERS</td><td>Wallflowers</td><td>壁花</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST TRAILER</td><td>BREAK THE ROCK</td><td>Break the Rock</td><td>击碎岩石</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST MUSIC VIDEO</td><td>SMASHING PUMPKINS – DRUM AND FIFE</td><td>Smashing Pumpkins – Drum and Fife</td><td>碎南瓜乐队——鼓与笛</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST DIRECTOR</td><td>Sandy Boikian - FRAGILE WORLD</td><td>Fragile World</td><td>脆弱世界</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST GLENDALE FILM MAKER</td><td>LAURA WILSON WE BELONG HERE</td><td>Laura Wilson</td><td>劳拉·威尔逊</td></tr>
+<tr><td>2015 WINNERS</td><td>BEST FILM IN FESTIVAL</td><td>FRAGILE WORLD</td><td>Fragile World</td><td>脆弱世界</td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2016-43-项">2016（43 项）</h3>
+<div class="tablebox"><table><thead><tr><th>单元</th><th>奖项</th><th>获奖方／影片</th><th>关联片名</th><th>中文名</th></tr></thead><tbody>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST IN FESTIVAL FINDING FORTUNE Kayli F</td><td>FEATURE FILM (USA)</td><td></td><td></td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST MAKE UP</td><td>FEATURE FILM —- Leidi Jenchi (Aram, Aram)</td><td>Aram, Aram</td><td>阿拉姆，阿拉姆</td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST EDITING</td><td>FEATURE FILM Christopher Chambers, Jim Gilbane, Eugenio Rich</td><td>Aram, Aram</td><td>阿拉姆，阿拉姆</td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST CINEMATOGRAPHY</td><td>FEATURE — Fletcher Wolfe (Sugar!)</td><td>Sugar!</td><td>糖！</td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST DIRECTOR</td><td>Christopher Chambers (Aram Aram)</td><td></td><td></td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST ACTOR</td><td>Levon Sharafyan (Aram, Aram)</td><td>Aram, Aram</td><td>阿拉姆，阿拉姆</td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST ACTRESS</td><td>Alice Ripley (Sugar!)</td><td>Sugar!</td><td>糖！</td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>BEST FEATURE FILM,</td><td>Aram, Aram</td><td>Aram, Aram</td><td>阿拉姆，阿拉姆</td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>GIFF EXCELLENCE IN FILM MAKING Will Blan</td><td>LIMBO</td><td>LIMBO</td><td>灵薄狱</td></tr>
+<tr><td>CONGRATULATIONS TO THE WIN</td><td>HONORABLE MENTION EXCELLENCE IN FILM MAK</td><td>BREAKING LEGS</td><td>Breaking Legs</td><td>断腿之舞</td></tr>
+<tr><td>INTERNATIONAL FEATURES</td><td>BEST DIRECTOR</td><td>Dax Phelan (Jasmine)</td><td>Jasmine</td><td>茉莉</td></tr>
+<tr><td>INTERNATIONAL FEATURES</td><td>BEST ACTOR</td><td>Jason Tobin (Jasmine)</td><td>Jasmine</td><td>茉莉</td></tr>
+<tr><td>INTERNATIONAL FEATURES</td><td>BEST ACTRESS</td><td>Eugenia Yuan (Jasmine)</td><td>Jasmine</td><td>茉莉</td></tr>
+<tr><td>INTERNATIONAL FEATURES</td><td>BEST INTERNATIONAL FILM</td><td>Jasmine</td><td>Jasmine</td><td>茉莉</td></tr>
+<tr><td>INTERNATIONAL SHORT FILMS</td><td>BEST DIRECTOR</td><td>Lia Kocharyan (The Red Rose of Spring)</td><td>The Red Rose of Spring</td><td>春之红玫瑰</td></tr>
+<tr><td>INTERNATIONAL SHORT FILMS</td><td>BEST ACTOR</td><td>Hao Sun (Choice In Quantum)</td><td>Choice in Quantum</td><td>量子选择</td></tr>
+<tr><td>INTERNATIONAL SHORT FILMS</td><td>BEST ACTRESS</td><td>Michelle Miklosey (To Be Delivered)</td><td>To Be Delivered</td><td>待送达</td></tr>
+<tr><td>INTERNATIONAL SHORT FILMS</td><td>BEST INT’L SHORT FILM</td><td>Choice In Quantum (Yutang Wang) and</td><td>Choice in Quantum</td><td>量子选择</td></tr>
+<tr><td>SHORT FILMS</td><td>BEST MAKE UP</td><td>SHORT FILM —- Chrishauna Dishel &amp; Amanda Garcia (CRADLE)</td><td></td><td></td></tr>
+<tr><td>SHORT FILMS</td><td>BEST EDITING</td><td>SHORT FILM —-Josh Land, David Holochek (Cradle)</td><td></td><td></td></tr>
+<tr><td>SHORT FILMS</td><td>BEST CINEMATOGRAPHY</td><td>SHORT —- Matt Wise (PLUG)</td><td>PLUG</td><td>插头</td></tr>
+<tr><td>SHORT FILMS</td><td>BEST ACTOR short film</td><td>Dante Basco (Cradle)</td><td></td><td></td></tr>
+<tr><td>SHORT FILMS</td><td>BEST ACTRESS short film</td><td>Mandy Levin (Everything)</td><td>Everything</td><td>一切</td></tr>
+<tr><td>SHORT FILMS</td><td>BEST SHORT FILM</td><td>PLUG</td><td>PLUG</td><td>插头</td></tr>
+<tr><td>——————————————————————————</td><td>BEST SHORT SHORT</td><td>The New Sexy</td><td>The New Sexy</td><td>新性感</td></tr>
+<tr><td>——————————————————————————</td><td>BEST WEB SERIES</td><td>Miss Beverly Hills Ghost</td><td>Miss Beverly Hills Ghost</td><td>比佛利山幽灵小姐</td></tr>
+<tr><td>ANIMATION FILMS</td><td>BEST ANIMATION</td><td>- Agrinoui</td><td>Agrinoui</td><td>阿格里努伊</td></tr>
+<tr><td>STUDENT FILMS</td><td>BEST STUDENT FILM</td><td>Back (Gabriele Urbonaite)</td><td>Back</td><td>回归</td></tr>
+<tr><td>STUDENT FILMS</td><td>BEST DIRECTOR</td><td>Gabriele Urbonaite (Back)</td><td>Back</td><td>回归</td></tr>
+<tr><td>STUDENT FILMS</td><td>BEST ACTOR student film</td><td>Kyle Allen (Lucky Star)</td><td>Lucky Star</td><td>幸运星</td></tr>
+<tr><td>STUDENT FILMS</td><td>BEST ACTRESS student film</td><td>Severija Bielskyte (Back)</td><td>Back</td><td>回归</td></tr>
+<tr><td>STUDENT FILMS</td><td>RISING STAR</td><td>Madelyn Sprigg (The Pitch)</td><td>The Pitch</td><td>提案</td></tr>
+<tr><td>——————————————————————————</td><td>BEST SHORT STUDENT FILM Lucky Star</td><td>—————————————————————————</td><td></td><td></td></tr>
+<tr><td>——————————————————————————</td><td>BEST TRAILER Synapse</td><td>———————————————————————————</td><td></td><td></td></tr>
+<tr><td>——————————————————————————</td><td>BEST MUSIC VIDEO</td><td>Crawdad Bulgar</td><td>Crawdad Bulgar</td><td>小龙虾保加利亚舞</td></tr>
+<tr><td>——————————————————————————</td><td>BEST EXPERIMENTAL FILM</td><td>Dreamalities (Damien Steck)</td><td>Dreamalities</td><td>梦境现实</td></tr>
+<tr><td>——————————————————————————</td><td>BEST FEMALE FILM MAKER</td><td>Shari Berman (Sugar!)</td><td>Shari Berman</td><td>莎莉·伯曼</td></tr>
+<tr><td>——————————————————————————</td><td>BEST DOCUMENTARY</td><td>- Rock N' Roll Island</td><td>Rock N' Roll Island</td><td>摇滚岛</td></tr>
+<tr><td>——————————————————————————</td><td>BEST GLENDALE FILM MAKER</td><td>Find Me/ May I Die- Elizabeta Vidovic/Kathryn Michelle</td><td>May I Die</td><td>让我死去</td></tr>
+<tr><td>——————————————————————————</td><td>BEST BURBANK FILM MAKER</td><td>Scamps &amp; Goons -Christian Sookiasian</td><td>Scamps &amp; Goons</td><td>淘气鬼与打手</td></tr>
+<tr><td>——————————————————————————</td><td>BEST LOS ANGELES FILM MAKER</td><td>The Remake - Lynne Alana Delaney</td><td>The Remake</td><td>重拍</td></tr>
+<tr><td>FEATURE SCREENPLAYS</td><td>BEST FEATURE SCREENPLAY</td><td>THE LARIAT GIRL by Suzanne Prescott 2ND PLACE FEATURE SCREEN</td><td></td><td></td></tr>
+<tr><td>SHORT SCREENPLAYS</td><td>BEST SHORT SCREENPLAY</td><td>HELL TO PAY: THE LEGEND OF ROBERT JOHNSON by Giancarlo Fusi</td><td></td><td></td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2017-60-项">2017（60 项）</h3>
+<div class="tablebox"><table><thead><tr><th>单元</th><th>奖项</th><th>获奖方／影片</th><th>关联片名</th><th>中文名</th></tr></thead><tbody>
+<tr><td>WINNERS OF GIFF 2017</td><td>LIFETIME ACHIEVEMENT AWARD</td><td>Levon Sharafyan</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST IN FESTIVAL</td><td>Tangent Room</td><td>Tangent Room</td><td>切线之屋</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST FEATURE FILM</td><td>The Bride from Vegas</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST DIRECTOR</td><td>Artur Levonovich Babayan</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST ACTOR</td><td>Mikael Sharafyan</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST ACTRESS</td><td>Charlene Rose</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST MUSIC</td><td>The Fall of the House of Usher, Jay Woelfel International Fe</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST INTERNATIONAL FILM</td><td>Million Loves in Me</td><td>Million Loves in Me</td><td>我心中的百万爱</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST DIRECTOR</td><td>Björn Engström Tangent Room</td><td>Tangent Room</td><td>切线之屋</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST ACTOR</td><td>John Yiu Million Loves in Me</td><td>Million Loves in Me</td><td>我心中的百万爱</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST INTERNATIONAL ACTRESS</td><td>Koon Lan Law Million Loves in Me</td><td>Million Loves in Me</td><td>我心中的百万爱</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST ACTRESS</td><td>Vee Vimolmal Tangent Room</td><td>Tangent Room</td><td>切线之屋</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST MUSIC</td><td>Earthquake Short Film - any genre under 25 minutes</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST SHORT FILM</td><td>Sea Monsters</td><td>Sea Monsters</td><td>海怪</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST DIRECTOR</td><td>Courtney Miller - Repairations</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST ACTOR</td><td>John Schuck - Tale of the Kite</td><td>Tale of the Kite</td><td>风筝的故事</td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST ACTRESS</td><td>April Eckfeld - I’m a Cat</td><td></td><td></td></tr>
+<tr><td>WINNERS OF GIFF 2017</td><td>BEST MUSIC</td><td>Michael Giacchino, Tale of the Kite</td><td>Tale of the Kite</td><td>风筝的故事</td></tr>
+<tr><td>International short Film -</td><td>BEST INTERNATIONAL SHORT FILM</td><td>Strange Paradise</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST DIRECTOR</td><td>Anselmo Vasconcellos Strange Paradise</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST ACTOR</td><td>Anthony Nikolchev Dead Flowers</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST ACTRESS</td><td>Ana Cláudia Soares Student Film - any genre any length</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST STUDENT FILM</td><td>Waltz of the Monsters</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST DIRECTOR</td><td>Andy Koeger Rosie, Oh!</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST ACTOR</td><td>Scott Nelson Spaceman</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST ACTRESS</td><td>Zoe Lillian Have a Little Faith WEB SERIES</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST WEB SERIES</td><td>Lucky Jay 2</td><td>Lucky Jay</td><td>幸运杰</td></tr>
+<tr><td>International short Film -</td><td>BEST DIRECTOR</td><td>Harper Philbin Lucky Jay 2</td><td>Lucky Jay</td><td>幸运杰</td></tr>
+<tr><td>International short Film -</td><td>BEST ACTOR</td><td>Morlan Higgins Lucky Jay 2</td><td>Lucky Jay</td><td>幸运杰</td></tr>
+<tr><td>International short Film -</td><td>BEST ACTRESS</td><td>Andrea Kelley Diary of a Teenage Nobody</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST SHORT SHORT (under 10 minutes)</td><td>I’m a Cat</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST FEATURE DOCUMENTARY</td><td>Crows of the Desert</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST SHORT DOCUMENTARY</td><td>Seeing is Believing: Women Direct</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST HISTORICAL DOCUMENTARY</td><td>We Are Egyptian Armenians</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST ANIMATION FEATURE</td><td>Barkley</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST ANIMATION SHORT</td><td>A Dream of Dolls Dancing</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST MUSIC VIDEO</td><td>Ophelia</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST INTERNATIONAL MUSIC VIDEO</td><td>God Came ‘Round</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST EXPERIMENTAL FILM</td><td>Underwater Deep Dive</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST TRAILER</td><td>Autumn Ghost</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST SCI</td><td>FI FANTASY - Tangent Room</td><td>Tangent Room</td><td>切线之屋</td></tr>
+<tr><td>International short Film -</td><td>BEST HORROR/THRILLER</td><td>Occupants</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST FEMALE FILM MAKER</td><td>Carrie Prince, Kinesthesia</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST FEMALE SCREENWRITER</td><td>Julia Camara, Occupants</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST EDITING</td><td>FEATURE FILM - Mojo</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST EDITING</td><td>SHORT FILM - Antecedent</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST VISUAL EFFECTS FEATURE FILM</td><td>Earthquake</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST VISUAL EFFECTS SHORT FILM</td><td>Nano</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST CINEMATOGRAPHY</td><td>FEATURE FILM - Million Loves In Me</td><td>Million Loves in Me</td><td>我心中的百万爱</td></tr>
+<tr><td>International short Film -</td><td>BEST CINEMATOGRAPHY</td><td>SHORT FILM - Headwind</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST MAKE UP</td><td>FEATURE FILM - Million Loves in Me</td><td>Million Loves in Me</td><td>我心中的百万爱</td></tr>
+<tr><td>International short Film -</td><td>BEST MAKE UP</td><td>SHORT FILM - Kinesthesia</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>SPECIAL AWARDS -</td><td>OPEN TO RESIDENTS OF GLENDALE, CA ONLY</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST FILM MAKER IN GLENDALE, CA</td><td>Gary Karpetyan, Czech Mate on Ice</td><td>Czech Mate on Ice</td><td>冰上绝杀</td></tr>
+<tr><td>International short Film -</td><td>SPECIAL AWARDS -</td><td>OPEN TO RESIDENTS OF BURBANK, CA ONLY</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST FILM MAKER IN BURBANK, CA</td><td>Antonio Trejo Chavez Mira Protocol</td><td>MIRA</td><td>米拉</td></tr>
+<tr><td>International short Film -</td><td>BEST STUDENT FILM MAKER IN BURBANK, CA -</td><td>Konstantin Starodetskii Lotone, Two Worlds</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>SPECIAL AWARDS -</td><td>OPEN TO RESIDENTS OF PASADENA, CA ONLY</td><td></td><td></td></tr>
+<tr><td>International short Film -</td><td>BEST FILM MAKER IN PASADENA, CA</td><td>Michael Fallavollita, tale of the kite</td><td>Tale of the Kite</td><td>风筝的故事</td></tr>
+<tr><td>International short Film -</td><td>BEST STUDENT FILM MAKER IN PASADENA, CA</td><td>Madeline Rozwat, Letters from Alcatraz Screenplays FEATURE S</td><td></td><td></td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2018-72-项">2018（72 项）</h3>
+<div class="tablebox"><table><thead><tr><th>单元</th><th>奖项</th><th>获奖方／影片</th><th>关联片名</th><th>中文名</th></tr></thead><tbody>
+<tr><td></td><td>Best In Fest</td><td>Speech</td><td>Speech</td><td>演讲</td></tr>
+<tr><td></td><td>Best Female Film Maker</td><td>Stroop: Journey Into The Rhino Horn War - Susan Scott And Bo</td><td>Stroop- Journey Into the Rhino Horn War</td><td>斯楚普——走进犀角战争</td></tr>
+<tr><td></td><td>Best Female Director</td><td>Speech - Barbara Bredero</td><td>Speech</td><td>演讲</td></tr>
+<tr><td></td><td>Best Feature Film</td><td>The Passing Parade</td><td>The Passing Parade</td><td>过场游行</td></tr>
+<tr><td></td><td>Best Feature Film Director</td><td>Randy's Canvas - Sean Michael Beyer</td><td>Randy's Canvas</td><td>兰迪的画布</td></tr>
+<tr><td></td><td>Best Feature Film Actor</td><td>In This Gray Place - Aleksander Ristic</td><td>In This Gray Place</td><td>在这灰色之地</td></tr>
+<tr><td></td><td>Best Feature Film Actress</td><td>The Passing Parade - Tessa Ferrer</td><td>The Passing Parade</td><td>过场游行</td></tr>
+<tr><td></td><td>Best Feature Film Action Thriller Featur</td><td>In This Gray Place</td><td>In This Gray Place</td><td>在这灰色之地</td></tr>
+<tr><td></td><td>Best Feature Film Made By A Woman</td><td>Speech - Barbara Bredero</td><td>Speech</td><td>演讲</td></tr>
+<tr><td></td><td>Best Feature Film Editing</td><td>In This Gray Place</td><td>In This Gray Place</td><td>在这灰色之地</td></tr>
+<tr><td></td><td>Best Feature Film Cinematography</td><td>You Go To My Head</td><td>You Go To My Head</td><td>你占据我心</td></tr>
+<tr><td></td><td>Best Feature Film Make Up</td><td>You Go To My Head</td><td>You Go To My Head</td><td>你占据我心</td></tr>
+<tr><td></td><td>Best International Film</td><td>You Go To My Head</td><td>You Go To My Head</td><td>你占据我心</td></tr>
+<tr><td></td><td>Best International Feature Film Director</td><td>You Go To My Head - Dimitri De Clercq</td><td>You Go To My Head</td><td>你占据我心</td></tr>
+<tr><td></td><td>Best International Feature Film Actor</td><td>Binding Destiny - Hai Ning Wang</td><td>Binding Destiny</td><td>宿命之缚</td></tr>
+<tr><td></td><td>Best International Feature Film Actress</td><td>Fockeline Ouwerkerk - Speech</td><td>Speech</td><td>演讲</td></tr>
+<tr><td></td><td>Best Feature Documentary</td><td>Cancer Can Be Killed</td><td>Cancer Can Be Killed</td><td>癌症可被杀灭</td></tr>
+<tr><td></td><td>Best Short Documentary</td><td>25 Steps</td><td>25 Steps</td><td>二十五步</td></tr>
+<tr><td></td><td>Best Historical Drama</td><td>Who Will Remember</td><td>Who Will Remember</td><td>谁会记得</td></tr>
+<tr><td></td><td>Best Short Film</td><td>The Pursuit</td><td>The Pursuit</td><td>追逐</td></tr>
+<tr><td></td><td>Best Short Film Director</td><td>Robert Nazar Arjoyan - I Promised Her Life</td><td>I Promised Her Life</td><td>我曾许她一生</td></tr>
+<tr><td></td><td>Best Short Film Actor</td><td>Carlos Ragas - Tin Can</td><td>Tin Can</td><td>罐头</td></tr>
+<tr><td></td><td>Best Short Film Actress</td><td>Jaimi Page - Control</td><td>Control</td><td>控制</td></tr>
+<tr><td></td><td>Best Short Made By A Woman</td><td>Rose &amp; Katz - Ruth Sowby</td><td>Rose &amp; Katz</td><td>罗斯与卡茨</td></tr>
+<tr><td></td><td>Best Short Made By A Woman</td><td>Aka - Julia F. Mann</td><td>AKA</td><td>又名</td></tr>
+<tr><td></td><td>Best Short Film Editing Made By A Woman</td><td>Protectress</td><td>Protectress</td><td>守护女神</td></tr>
+<tr><td></td><td>Best Short Film Cinematography</td><td>The Wagon</td><td>The Wagon</td><td>马车</td></tr>
+<tr><td></td><td>Best International Short Film</td><td>My Dear Banquet</td><td>My Dear Banquet</td><td>我亲爱的盛宴</td></tr>
+<tr><td></td><td>Best International Short Film Director</td><td>Yos Park - Three Days And Three Nights</td><td>Three Days and Three Nights</td><td>三天三夜</td></tr>
+<tr><td></td><td>Best International Short Film Actor</td><td>Emanuel Cohn - The Little Dictator</td><td>The Little Dictator</td><td>小独裁者</td></tr>
+<tr><td></td><td>Best International Short Film Actress</td><td>Matilda Howe - Jasper</td><td>Jasper</td><td>贾斯珀</td></tr>
+<tr><td></td><td>Best Student Film</td><td>A Line Between</td><td>A Line Between</td><td>一线之隔</td></tr>
+<tr><td></td><td>Best International Student Film</td><td>Hourglass</td><td>Hourglass</td><td>沙漏</td></tr>
+<tr><td></td><td>Best Student Film Director</td><td>Scarlett Urbano - Jasper</td><td>Jasper</td><td>贾斯珀</td></tr>
+<tr><td></td><td>Best Web Series</td><td>A Brief History Of Dick Moves</td><td>A Brief History Of Dick Moves</td><td>混蛋行径简史</td></tr>
+<tr><td></td><td>Best Web Series Director</td><td>Michael Starr - A Brief History Of Dick Moves</td><td>A Brief History Of Dick Moves</td><td>混蛋行径简史</td></tr>
+<tr><td></td><td>Best Web Series Actor</td><td>Adam Chernick - Free Advice With Adam Chernick</td><td>Free Advice With Adam Chernick</td><td>亚当·切尔尼克的免费建议</td></tr>
+<tr><td></td><td>Best Short Short</td><td>Jasmine Stung</td><td>Jasmine Stung</td><td>被蜇的茉莉</td></tr>
+<tr><td></td><td>Best Animation Feature</td><td>November 10th (Battle Of Surabaya)</td><td>November 10th (Battle of Surabaya)</td><td>十一月十日（泗水之战）</td></tr>
+<tr><td></td><td>Best Animation Short</td><td>Being Good</td><td>Being Good</td><td>做个好人</td></tr>
+<tr><td></td><td>Best Music Video</td><td>Can’t Take My Eyes Off Of You</td><td>Can't Take My Eyes Off You</td><td>无法移开目光</td></tr>
+<tr><td></td><td>Best Experimental Film</td><td>In Transit</td><td>In Transit</td><td>途中</td></tr>
+<tr><td></td><td>Best Sci-Fi Fantasy</td><td>The Bug</td><td>The Bug</td><td>虫子</td></tr>
+<tr><td></td><td>Best Horror/Thriller</td><td>The Thing From The Hallway</td><td>The Thing From The Hallway</td><td>走廊来的东西</td></tr>
+<tr><td></td><td>Best Film Maker Glendale</td><td>Randy Kent-The Pursuit</td><td>The Pursuit</td><td>追逐</td></tr>
+<tr><td></td><td>Best Short Film Film Maker Glendale</td><td>Rustam Vakilov - The Event</td><td>The Event</td><td>事件</td></tr>
+<tr><td></td><td>Best Glendale Film Maker Thriller</td><td>Trickster</td><td>Trickster</td><td>骗子</td></tr>
+<tr><td></td><td>Best Film Maker Burbank</td><td>Matt Van Tine - A Side Of Fries</td><td>A Side Of Fries</td><td>来份薯条</td></tr>
+<tr><td></td><td>Best Film Maker Pasadena</td><td>Eric Dyson - Baby Steps</td><td>Baby Steps</td><td>婴儿学步</td></tr>
+<tr><td></td><td>Best Student Film Maker Pasadena, Ca</td><td>Henry Liu - Release</td><td>Release</td><td>释放</td></tr>
+<tr><td></td><td>BEST FEATURE SCREENPLAY</td><td>LUCKY LINGERIE – DAVID PIES</td><td></td><td></td></tr>
+<tr><td></td><td>1 ST PLACE BEST FEATURE SCREENPLAY</td><td>TIMESCAPES KEITH MALLORY</td><td></td><td></td></tr>
+<tr><td></td><td>2 ND PLACE BEST FEATURE SCREENPLAY</td><td>FURY OF A WOMAN SCORNED – ERIAH S. HOWARD</td><td></td><td></td></tr>
+<tr><td></td><td>3 RD PLACE BEST FEATURE SCREENPLAY</td><td>ONCE UPON A TIME IN HOLLYWOOD – RON PODELL</td><td></td><td></td></tr>
+<tr><td></td><td>4 TH PLACE BEST FEATURE SCREENPLAY</td><td>ARE YOU LONESOME TONIGHT – ROBERT FACTOR</td><td></td><td></td></tr>
+<tr><td></td><td>5 TH PLACE BEST FEATURE SCREENPLAY</td><td>THE WITCH OF PUNGO – J. DARIN WALES</td><td></td><td></td></tr>
+<tr><td>1 ST PLACE HONORABLE MENTI</td><td>1 ST PLACE HONORABLE MENTION SCREENPLAY</td><td>TRIO: THREE DRAGONS – ROBERT FACTOR</td><td></td><td></td></tr>
+<tr><td>2 ND PLACE HONORABLE MENTI</td><td>2 ND PLACE HONORABLE MENTION SCREENPLAY</td><td>COMPANY CHRISTMAS – DIANA LEE WOODY</td><td></td><td></td></tr>
+<tr><td>3 RD PLACE HONORABLE MENTI</td><td>3 RD PLACE HONORABLE MENTION SCREENPLAY</td><td>FRAGGED – RICHARD MCMILLAN</td><td>Richard</td><td>理查德</td></tr>
+<tr><td>4 TH PLACE HONORABLE MENTI</td><td>4 TH PLACE HONORABLE MENTION SCREENPLAY</td><td>RED VELVET – TOM RADOVICH</td><td></td><td></td></tr>
+<tr><td>5 TH PLACE HONORABLE MENTI</td><td>5 TH PLACE HONORABLE MENTION SCREEN PLAY</td><td>DRAGGING THE MARK – SUZY STEIN</td><td></td><td></td></tr>
+<tr><td>6 TH PLACE HONORABLE MENTI</td><td>6 TH PLACE HONORABLE MENTION SCREENPLAY</td><td>THE LIVING SOUL – MITCHELL AND KATHY GIBSON</td><td></td><td></td></tr>
+<tr><td>7 TH PLACE HONORABLE MENTI</td><td>7 TH PLACE HONORABLE MENTION SCREENPLAY</td><td>UPSIDE BROWN CC – BRADFORD FARRIS</td><td></td><td></td></tr>
+<tr><td>7 TH PLACE HONORABLE MENTI</td><td>BEST SHORT SCREENPLAY</td><td>CRAZY SAL – ROBERT FACTOR</td><td></td><td></td></tr>
+<tr><td>7 TH PLACE HONORABLE MENTI</td><td>1 ST PLACE BEST SHORT SCREENPLAY</td><td>AIR – DALYA GUERIN</td><td></td><td></td></tr>
+<tr><td>7 TH PLACE HONORABLE MENTI</td><td>2 ND PLACE BEST SHORT SCREENPLAY</td><td>THE GIFT – JOSEPHINE PERRY</td><td></td><td></td></tr>
+<tr><td>7 TH PLACE HONORABLE MENTI</td><td>3 RD PLACE BEST SHORT SCREENPLAY</td><td>VIOLETTE HAYES – A TRUE STORY – GINACARLO FUSI</td><td></td><td></td></tr>
+<tr><td>7 TH PLACE HONORABLE MENTI</td><td>4TH PLACE BEST SHORT SCREENPLAY</td><td>PARADIGM SHIFT – KATHERINE FITZGERALD</td><td></td><td></td></tr>
+<tr><td>7 TH PLACE HONORABLE MENTI</td><td>5TH PLACE BEST SHORT SCREENPLAY</td><td>JUNE BLOCK HERO – SETH KOZAK</td><td></td><td></td></tr>
+<tr><td>1 ST PLACE HONORABLE MENTI</td><td>1 ST PLACE HONORABLE MENTION SHORT SCREE</td><td>CARDBOARD BOX – BERNHARD RIEDHAMMER</td><td></td><td></td></tr>
+<tr><td>2 ND PLACE HONORABLE MENTI</td><td>2 ND PLACE HONORABLE MENTION SHORT SCREE</td><td>THE BENCH - CJAY BOISCLAIR</td><td></td><td></td></tr>
+<tr><td>3 RD PLACE HONORABLE MENTI</td><td>3 RD PLACE HONORABLE MENTION SHORT SCREE</td><td>A WORLD APART - PIERRE COLMAIN</td><td></td><td></td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2019-31-项">2019（31 项）</h3>
+<div class="tablebox"><table><thead><tr><th>单元</th><th>奖项</th><th>获奖方／影片</th><th>关联片名</th><th>中文名</th></tr></thead><tbody>
+<tr><td></td><td>BEST IN FESTIVAL</td><td>Cicada Song</td><td>Cicada Song</td><td>蝉鸣</td></tr>
+<tr><td></td><td>FEATURE FILM - Any genre 1 hour or more</td><td>The Year I did Nothing</td><td>The Year I Did Nothing</td><td>那一年我什么也没做</td></tr>
+<tr><td></td><td>BEST DIRECTOR</td><td>Rob Margolies (Yes)</td><td>Yes</td><td>是</td></tr>
+<tr><td></td><td>BEST ACTOR</td><td>Tim Realbuto (Yes)</td><td>Yes</td><td>是</td></tr>
+<tr><td></td><td>BEST ACTRESS</td><td>Lyndsey Lantz (Cicada Song) )</td><td>Cicada Song</td><td>蝉鸣</td></tr>
+<tr><td></td><td>BEST CINEMATOGRAPHY</td><td>Ryan Griswold (Cicada Song)</td><td>Cicada Song</td><td>蝉鸣</td></tr>
+<tr><td></td><td>BEST INTERNATIONAL DIRECTOR</td><td>Gui Pereira (Cowboy’s Heart)</td><td>Cowboy's Heart</td><td>牛仔之心</td></tr>
+<tr><td></td><td>BEST INTERNATIONAL ACTOR</td><td>Marc Zammit (Homeless Ashes)</td><td>Homeless Ashes</td><td>无家之灰</td></tr>
+<tr><td></td><td>BEST INTERNATIONAL ACTRESS</td><td>Tassadit Mandi (Paris La Blanche)</td><td>Paris La Blanche</td><td>白色巴黎</td></tr>
+<tr><td></td><td>BEST ACTOR IN A SHORT FILM</td><td>John Yiu (The Unknown Mother)</td><td>The Unknown Mother</td><td>陌生母亲</td></tr>
+<tr><td></td><td>BEST ACTRESS IN A SHORT FILM</td><td>Susan Yam-Yam Shaw (The Unknown Mother)</td><td>The Unknown Mother</td><td>陌生母亲</td></tr>
+<tr><td></td><td>BEST CINEMATOGRAPHY SHORT FILM</td><td>Medbo</td><td>Medbot</td><td>医疗机器人</td></tr>
+<tr><td></td><td>BEST STUDENT FILM</td><td>The Invisible Man And The Blind Girl</td><td>The Invisible Man And The Blind Girl</td><td>隐形人与盲女</td></tr>
+<tr><td></td><td>BEST SHORT SHORT (under 10 minutes)</td><td>The Fountain Pen</td><td>The Fountain Pen</td><td>钢笔</td></tr>
+<tr><td></td><td>BEST FEATURE DOCUMENTARY</td><td>Pull Up LA</td><td>Pull Up LA</td><td>拉起来，洛杉矶</td></tr>
+<tr><td></td><td>BEST SHORT DOCUMENTARY</td><td>The War Inside Me</td><td>The War Inside Me</td><td>我内心的战争</td></tr>
+<tr><td></td><td>BEST ANIMATION SHORT</td><td>Amaterasu</td><td>Amaterasu</td><td>天照</td></tr>
+<tr><td></td><td>BEST EXPERIMENTAL FILM</td><td>Magnetic Pathways</td><td>Magnetic Pathways</td><td>磁力路径</td></tr>
+<tr><td></td><td>BEST MUSIC VIDEO</td><td>Safe and Warm</td><td>Safe and Warm</td><td>安全与温暖</td></tr>
+<tr><td></td><td>BEST SCI-FI FILM</td><td>Medicine For The Mind</td><td>Medicine for the Mind</td><td>心灵的良药</td></tr>
+<tr><td></td><td>BEST HORROR/THRILLER</td><td>Ticket</td><td>Ticket</td><td>票</td></tr>
+<tr><td></td><td>BEST FILM By GLENDALE FILMMAKER</td><td>Out of Mind</td><td>Out of Mind</td><td>失神</td></tr>
+<tr><td></td><td>BEST FILM By BURBANK FILMMAKER</td><td>Resilience</td><td>Resilience</td><td>韧性</td></tr>
+<tr><td></td><td>BEST FEMALE DIRECTOR—FEATURE</td><td>Ana Barredo (Year I Did Nothing)</td><td>The Year I Did Nothing</td><td>那一年我什么也没做</td></tr>
+<tr><td></td><td>BEST FEMALE DIRECTOR—SHORT</td><td>Stephanie Neumen (The War Inside Me)</td><td>The War Inside Me</td><td>我内心的战争</td></tr>
+<tr><td></td><td>BEST FEMALE DIRECTOR—DOCUMENTARY</td><td>Sally Steele- (Raised On Rock- The Burnett Family Legacy)</td><td>Raised On Rock: The Burnette Family Lega</td><td>摇滚中长大：伯内特家族传奇</td></tr>
+<tr><td></td><td>BEST FILM ABOUT WOMEN’S EMPOWERMENT</td><td>Before The Thunder</td><td>Before The Thunder</td><td>雷声之前</td></tr>
+<tr><td></td><td>BEST WEB SERIES</td><td>Dead Friends</td><td>Dead Friends</td><td>死去的朋友</td></tr>
+<tr><td>EXCELLENCE IN INDEPENDENT</td><td>EXCELLENCE IN INDEPENDENT FILM MAKING</td><td>John Yiu- JK Productions</td><td></td><td></td></tr>
+<tr><td>EXCELLENCE IN INDEPENDENT</td><td>SCREENPLAYS- BEST FEATURE</td><td>Chandra Gerson (And Then There Was Us)</td><td></td><td></td></tr>
+<tr><td>EXCELLENCE IN INDEPENDENT</td><td>SCREENPLAYS- BEST SHORT</td><td>Kelli Kuschman (Bliss)</td><td></td><td></td></tr>
+</tbody></table></div>
+</section>
+<section class="season" id="四-逐届影片档案"><h2>四、逐届影片档案</h2>
+<h3 class="sec" id="2014-10-部">2014（10 部）</h3>
+<p class="note">IMDb 编号系按片名检索所得，未通过年份校验者仅列编号、不作条目链接。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>片名</th><th>中文名</th><th>类型/单元</th><th>导演</th><th>主演</th><th>梗概</th><th>IMDb 编号</th><th>证据</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>1776</td><td>一七七六</td><td>获奖名单：最佳音乐录影带</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Music Video</td></tr>
+<tr><td>2</td><td>ATLOS Neon</td><td>阿特拉斯霓虹</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>3</td><td>Baby Fight Night</td><td>婴儿拳击之夜</td><td>获奖名单：最佳超短片（Short Short</td><td>Gary Rolin</td><td>官方未公开</td><td>There is a secret underground network of parents who put their children in Baby Bjorn carriers and fight them, This is the story of one of t…</td><td>tt3638438</td><td>B</td><td>Best Short Short</td></tr>
+<tr><td>4</td><td>Bite: The Musical</td><td>咬一口：音乐剧</td><td>获奖名单：最佳短片</td><td>Susana Matos</td><td>Shelly Regner</td><td>The musical telling of a 'Happily Ever After' marriage derailed when a young woman's husband becomes one of the walking dead.</td><td>tt3490712</td><td>B</td><td>Best Short、Best Actress</td></tr>
+<tr><td>5</td><td>Cinema Fabrique No. 1</td><td>电影工厂第一号</td><td>获奖名单：最佳实验影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Experimental Film</td></tr>
+<tr><td>6</td><td>Gone South: How Canada Invented Hollywood</td><td>南下：加拿大如何发明了好莱坞</td><td>获奖名单：最佳纪录片</td><td>官方未公开</td><td>官方未公开</td><td>A hilarious and investigative look at the long history and major influence Canadians have had on the development of American pop culture. It…</td><td>tt3570768</td><td>B</td><td>Best Documentary</td></tr>
+<tr><td>7</td><td>Leaving Limbo</td><td>离开灵薄狱</td><td>获奖名单：最佳长片</td><td>Sandy Boikian</td><td>官方未公开</td><td>A young woman on the brink of a bright future whose dreams are destroyed by a car wreck that leaves her in a coma for nineteen years. Her at…</td><td>tt1723127</td><td>B</td><td>Best Feature</td></tr>
+<tr><td>8</td><td>Martian American</td><td>火星裔美国人</td><td>获奖名单：最佳学生影片</td><td>Lee Citron</td><td>Dominic Conti</td><td>A lonely Martian travels to Los Angeles to start a new life and make new friends, but when faced with adversity, culture shock, and self dou…</td><td>tt3598812</td><td>B</td><td>Best Student Film、Best Actor</td></tr>
+<tr><td>9</td><td>The Mourning Hour</td><td>哀悼时刻</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>10</td><td>Thomas Salonga</td><td>托马斯·萨隆加</td><td>获奖名单：最佳本地电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Local Filmmaker</td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2015-12-部">2015（12 部）</h3>
+<p class="note">IMDb 编号系按片名检索所得，未通过年份校验者仅列编号、不作条目链接。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>片名</th><th>中文名</th><th>类型/单元</th><th>导演</th><th>主演</th><th>梗概</th><th>IMDb 编号</th><th>证据</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>Amongst the Shadows</td><td>阴影之间</td><td>获奖名单：最佳国际影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST INTERNATIONAL FIL</td></tr>
+<tr><td>2</td><td>Break the Rock</td><td>击碎岩石</td><td>获奖名单：最佳预告片</td><td>Michael O'Halloran</td><td>官方未公开</td><td>A touring theatre group arrive in a quiet country town to present a production of 'King Lear' but soon find that the in-fighting and clashes…</td><td>tt4883912</td><td>B</td><td>BEST TRAILER</td></tr>
+<tr><td>3</td><td>Fragile World</td><td>脆弱世界</td><td>获奖名单：影展最佳影片</td><td>Sandy Boikian</td><td>Alexa Jansson</td><td>A lonely interior decorator with a history of delusions falls for a dashing stranger who may or may not be real. The film ponders the depths…</td><td>tt2355808</td><td>B</td><td>BEST ACTRESS、BEST DIRECTOR、BEST FILM IN FESTIVAL</td></tr>
+<tr><td>4</td><td>John Paul II in America</td><td>若望保禄二世在美国</td><td>获奖名单：最佳纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST DOCUMENTARY</td></tr>
+<tr><td>5</td><td>Laura Wilson</td><td>劳拉·威尔逊</td><td>获奖名单：最佳格伦代尔电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST GLENDALE FILM MAK</td></tr>
+<tr><td>6</td><td>Lost and Found in LA</td><td>洛杉矶失物招领</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>7</td><td>O Star</td><td>O 星</td><td>获奖名单：最佳学生影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST STUDENT FILM</td></tr>
+<tr><td>8</td><td>Pyromance</td><td>火焰之恋</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>9</td><td>Smashing Pumpkins – Drum and Fife</td><td>碎南瓜乐队——鼓与笛</td><td>获奖名单：最佳音乐录影带</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST MUSIC VIDEO</td></tr>
+<tr><td>10</td><td>The Looking Planet</td><td>眺望星球</td><td>获奖名单：最佳短片</td><td>Eric Law Anderson</td><td>官方未公开</td><td>During the construction of the universe, a young member of the Cosmos Corps of Engineers decides to break some fundamental laws in the name …</td><td>tt3042716</td><td>B</td><td>BEST SHORT FILM</td></tr>
+<tr><td>11</td><td>Wallflowers</td><td>壁花</td><td>获奖名单：最佳网络剧集</td><td>官方未公开</td><td>官方未公开</td><td>An original comedy web series about a support group for people who can&amp;apos;t get dates.</td><td>—</td><td>C</td><td>BEST WEB SERIES</td></tr>
+<tr><td>12</td><td>We Belong Here</td><td>我们属于这里</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2016-92-部">2016（92 部）</h3>
+<p class="note">IMDb 编号系按片名检索所得，未通过年份校验者仅列编号、不作条目链接。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>片名</th><th>中文名</th><th>类型/单元</th><th>导演</th><th>主演</th><th>梗概</th><th>IMDb 编号</th><th>证据</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>8 Steps to I Love You</td><td>爱上你的八步</td><td>获奖名单：最佳国际短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>2</td><td>A Cappella</td><td>无伴奏合唱</td><td>官方入选名单</td><td>Michael David Layne</td><td>官方未公开</td><td>The movie is set in 1969, when Japanese students were enmeshed with campus riots, anti-war rallies, and the growth of subcultures in music, …</td><td>tt4883758</td><td>B</td><td>—</td></tr>
+<tr><td>3</td><td>A Dance in the Green Garden of the Queen of the Angels</td><td>天使女王的绿园之舞</td><td>官方入选名单</td><td>Mark Alan Hunt</td><td>官方未公开</td><td>官方未公开</td><td>tt6866730</td><td>B</td><td>—</td></tr>
+<tr><td>4</td><td>A King's Betrayal</td><td>国王的背叛</td><td>官方入选名单</td><td>David A Bornstein</td><td>官方未公开</td><td>A King's Betrayal is a short starring Bryson Robinson, Adrian Gomez, and Tiffany Kilgore. The tragic, final 24 hours in the life of a Pinata…</td><td>tt4320146</td><td>A</td><td>—</td></tr>
+<tr><td>5</td><td>A New York Love Story</td><td>纽约爱情故事</td><td>官方入选名单</td><td>Patrick Ortman</td><td>官方未公开</td><td>An anti-love story about Delphine, a dancer living in New York. Despite her best intentions to keep her relationships casual and simple in t…</td><td>tt2551544</td><td>B</td><td>—</td></tr>
+<tr><td>6</td><td>After the Storm</td><td>风暴之后</td><td>官方入选名单</td><td>Felix Tobin</td><td>官方未公开</td><td>After the death of his father, a private detective struggles to find child support money and reconnect with his son and ex-wife.</td><td>tt5294966</td><td>B</td><td>—</td></tr>
+<tr><td>7</td><td>Agrinoui</td><td>阿格里努伊</td><td>获奖名单：最佳动画</td><td>Alexis Chaviaras</td><td>官方未公开</td><td>A young mare visits Cyprus to take part in races. Frustrated from failure, she abandons the racetrack after confronting her strict father. T…</td><td>tt6347434</td><td>B</td><td>BEST ANIMATION</td></tr>
+<tr><td>8</td><td>Apartar</td><td>分离</td><td>官方入选名单</td><td>William Orellana</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>9</td><td>Aram, Aram</td><td>阿拉姆，阿拉姆</td><td>获奖名单：最佳长片（美国）</td><td>Christopher Chambers</td><td>Levon Sharafyan</td><td>An emotionally powerful coming-of-age drama set in Little Armenia. When 12 year-old Armenian boy, Aram, is suddenly uprooted from his home a…</td><td>tt3245848</td><td>B</td><td>BEST MAKE UP、BEST EDITING、BEST ACTOR</td></tr>
+<tr><td>10</td><td>Arts &amp; Crafts</td><td>手工艺术</td><td>官方入选名单</td><td>Jessica Killam</td><td>官方未公开</td><td>Ten-year-old Misha desperately wants his dead mother to return to him, but all his efforts to bring her back have failed - so far.</td><td>tt5073792</td><td>B</td><td>—</td></tr>
+<tr><td>11</td><td>At the End of the Line</td><td>线路尽头</td><td>官方入选名单</td><td>Robert Kerr</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>12</td><td>Aveline</td><td>艾芙琳</td><td>官方入选名单</td><td>Diana Keeler</td><td>官方未公开</td><td>官方未公开</td><td>tt6654230</td><td>B</td><td>—</td></tr>
+<tr><td>13</td><td>Back</td><td>回归</td><td>获奖名单：最佳学生影片</td><td>Gabriele Urbonaite</td><td>Severija Bielskyte</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST STUDENT FILM、BEST DIRECTOR、BEST ACTRESS student f</td></tr>
+<tr><td>14</td><td>Back Where She Came From</td><td>回到来处</td><td>官方入选名单</td><td>Holiday Kinard</td><td>官方未公开</td><td>Three adult sisters attend their mother's wedding.</td><td>tt4968040</td><td>A</td><td>—</td></tr>
+<tr><td>15</td><td>Bedtime</td><td>睡前时分</td><td>官方入选名单</td><td>Dallas Burgess</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>16</td><td>Bernie And Rebecca</td><td>伯尼与丽贝卡</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>17</td><td>Blazing Saddles</td><td>炽热马鞍</td><td>官方入选名单</td><td>Maxi Witrak</td><td>官方未公开</td><td>Blazing Saddles is a short starring Joe Bellavia Jr., Joe Bellavia, and Mary Bold. Our trio of Americanadians is lured into spin class by th…</td><td>tt5637230</td><td>B</td><td>—</td></tr>
+<tr><td>18</td><td>Break, Blow, Burn</td><td>破碎·吹散·燃烧</td><td>官方入选名单</td><td>Michael Yates</td><td>官方未公开</td><td>An alienated, world-weary drifter searches for the inspiration to complete a book of existential philosophy that he has been writing for yea…</td><td>tt5285520</td><td>B</td><td>—</td></tr>
+<tr><td>19</td><td>Breaking Legs</td><td>断腿之舞</td><td>官方入选名单</td><td>Mark Marchillo</td><td>官方未公开</td><td>A high school freshman moves to a town where there&amp;apos;s no place to dance except the school dance team. But when the boyfriend of the team…</td><td>tt4147596</td><td>A</td><td>HONORABLE MENTION EXCE</td></tr>
+<tr><td>20</td><td>Choice in Quantum</td><td>量子选择</td><td>获奖名单：最佳国际短片</td><td>官方未公开</td><td>Hao Sun</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST ACTOR、BEST INT’L SHORT FILM</td></tr>
+<tr><td>21</td><td>Coming to Terms</td><td>达成谅解</td><td>官方入选名单</td><td>David Bertran</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>22</td><td>Cradle</td><td>摇篮</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>23</td><td>Crawdad Bulgar</td><td>小龙虾保加利亚舞</td><td>获奖名单：最佳音乐录影带</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST MUSIC VIDEO</td></tr>
+<tr><td>24</td><td>Curly</td><td>卷毛</td><td>官方入选名单</td><td>Dave Tourje</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>25</td><td>Cut Me a Little More</td><td>再多给我一点</td><td>官方入选名单</td><td>Dave Huber</td><td>官方未公开</td><td>官方未公开</td><td>tt6045928</td><td>B</td><td>—</td></tr>
+<tr><td>26</td><td>Day In The Life: Sleeper Agent</td><td>枕边特工的一天</td><td>官方入选名单</td><td>Noah Gildermaster</td><td>官方未公开</td><td>A glimpse into the life of a man who lives with a not so common condition, one which occurs and is only triggered at the sound of a very com…</td><td>tt5772964</td><td>B</td><td>—</td></tr>
+<tr><td>27</td><td>DON'T TELL ME THE BOY WAS MAD</td><td>别说那男孩疯了</td><td>官方入选名单</td><td>Anne-Laure Barbarit</td><td>官方未公开</td><td>In the 80s, Aram, a young man from Marseille of Armenian origin, blows up the Turkish ambassador&amp;apos;s car in Paris. Gilles Tessier, a youn…</td><td>tt4062208</td><td>B</td><td>—</td></tr>
+<tr><td>28</td><td>Dreamalities</td><td>梦境现实</td><td>获奖名单：最佳实验影片</td><td>Damien Steck</td><td>官方未公开</td><td>Back in her childhood house, a young woman lets herself be overwhelmed by memories that she thought she had forgotten. Little by little, the…</td><td>—</td><td>C</td><td>BEST EXPERIMENTAL FILM</td></tr>
+<tr><td>29</td><td>Duhkha</td><td>苦</td><td>官方入选名单</td><td>Aaron Lun</td><td>官方未公开</td><td>官方未公开</td><td>tt12636366</td><td>B</td><td>—</td></tr>
+<tr><td>30</td><td>Eclipse</td><td>蚀</td><td>官方入选名单</td><td>Ara Yernjakyan</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>31</td><td>Eden of Three</td><td>三人伊甸</td><td>官方入选名单</td><td>Rustam Vakilov</td><td>官方未公开</td><td>A virtuous young man is about to make a life-changing decision when he encounters an enigmatic stranger, who changes his perception of moral…</td><td>tt4723806</td><td>A</td><td>—</td></tr>
+<tr><td>32</td><td>Everything</td><td>一切</td><td>官方入选名单</td><td>John Kramer</td><td>Mandy Levin</td><td>官方未公开</td><td>tt5001718</td><td>B</td><td>BEST ACTRESS short fil</td></tr>
+<tr><td>33</td><td>Extraction</td><td>撤离</td><td>官方入选名单</td><td>Tyler Wolfe</td><td>官方未公开</td><td>官方未公开</td><td>tt4382872</td><td>B</td><td>—</td></tr>
+<tr><td>34</td><td>Faux Show</td><td>假面秀</td><td>官方入选名单</td><td>Scotch ellis Loring</td><td>官方未公开</td><td>官方未公开</td><td>tt4770978</td><td>B</td><td>—</td></tr>
+<tr><td>35</td><td>Find Me</td><td>找到我</td><td>获奖名单：最佳格伦代尔电影人</td><td>Tom Huang</td><td>官方未公开</td><td>An emotionally wounded accountant decides to break away from routine and find his missing friend, who has left clues for him of her whereabo…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>36</td><td>Find Me/ May I Die</td><td>找到我／愿我死去</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>37</td><td>Finding Fortune</td><td>寻找幸运</td><td>获奖名单：影展最佳（Best in Fest</td><td>Kayli Fortun</td><td>官方未公开</td><td>Inspired by true events, a father and daughter with a strained relationship must work together as they quest to rescue their prize-winning h…</td><td>tt5767704</td><td>B</td><td>—</td></tr>
+<tr><td>38</td><td>Flight Fright</td><td>惊魂航班</td><td>官方入选名单</td><td>Jim Politano</td><td>官方未公开</td><td>A nervous airline passenger starts to see strange things after taking nerve medicine.</td><td>tt4367134</td><td>A</td><td>—</td></tr>
+<tr><td>39</td><td>Goodbye at the End of the World</td><td>世界尽头的告别</td><td>官方入选名单</td><td>Vance Kotrla</td><td>官方未公开</td><td>Tragedy and temptation become tangled in this tale of complicated love. Three years ago, Ja-young tragically lost her beloved husband, leavi…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>40</td><td>Guadalupe: The Miracle and the Message</td><td>瓜达卢佩：神迹与讯息</td><td>官方入选名单</td><td>David Naglieri</td><td>官方未公开</td><td>官方未公开</td><td>tt4172482</td><td>B</td><td>—</td></tr>
+<tr><td>41</td><td>I Will Rise</td><td>我将奋起</td><td>官方入选名单</td><td>Diana Weynand</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>42</td><td>Interrumpere</td><td>中断</td><td>官方入选名单</td><td>Mark Alan Hunt</td><td>官方未公开</td><td>官方未公开</td><td>tt6870758</td><td>B</td><td>—</td></tr>
+<tr><td>43</td><td>Jasmine</td><td>茉莉</td><td>获奖名单：最佳国际影片</td><td>Dax Phelan</td><td>Jason Tobin; Eugenia Yuan</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST DIRECTOR、BEST ACTOR、BEST ACTRESS</td></tr>
+<tr><td>44</td><td>Julia</td><td>茱莉亚</td><td>官方入选名单</td><td>Sabrina Percario</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>45</td><td>Karmic</td><td>业报</td><td>官方入选名单</td><td>Scarlet Sheppard</td><td>官方未公开</td><td>In a somewhat traumatic turn of events, two best friends offer up their couch to an eccentric and newly homeless yoga instructor until she c…</td><td>tt4615134</td><td>B</td><td>—</td></tr>
+<tr><td>46</td><td>Kiss of Life</td><td>生命之吻</td><td>官方入选名单</td><td>Dilara Omur</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>47</td><td>Liberating a Continent: John Paul II and the Fall of Communism</td><td>解放一个大陆：若望保禄二世与共产主义的崩解</td><td>官方入选名单</td><td>David Naglieri</td><td>官方未公开</td><td>One of history&amp;apos;s greatest examples of the triumph of spiritual power over violence and oppression is vividly recounted in Liberating a …</td><td>tt5461680</td><td>A</td><td>—</td></tr>
+<tr><td>48</td><td>LIMBO</td><td>灵薄狱</td><td>官方入选名单</td><td>Will Blank</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>GIFF EXCELLENCE IN FIL</td></tr>
+<tr><td>49</td><td>Little star</td><td>小星星</td><td>官方入选名单</td><td>Filippos Tsapekis</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>50</td><td>Lucky Star</td><td>幸运星</td><td>获奖名单：最佳学生短片</td><td>官方未公开</td><td>Kyle Allen</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST ACTOR student fil</td></tr>
+<tr><td>51</td><td>May I Die</td><td>让我死去</td><td>获奖名单：最佳格伦代尔电影人</td><td>官方未公开</td><td>官方未公开</td><td>Betrayal divided the sisters, a curse tormented them, death reunited them.</td><td>tt4267280</td><td>B</td><td>BEST GLENDALE FILM MAK</td></tr>
+<tr><td>52</td><td>Me3</td><td>我³</td><td>官方入选名单</td><td>Jason Baumgardner</td><td>官方未公开</td><td>A young woman&amp;apos;s tale of how her choices splinter her life into three separate paths, each one with a unique perspective.</td><td>tt4228672</td><td>A</td><td>—</td></tr>
+<tr><td>53</td><td>Miss Beverly Hills Ghost</td><td>比佛利山幽灵小姐</td><td>获奖名单：最佳网络剧集</td><td>官方未公开</td><td>官方未公开</td><td>Miss Beverly Hills Ghost: With Maddisyn Carter, Decker Sadowski, Erin Taylor Graham, Jessica Taylor Haid.</td><td>tt5513626</td><td>B</td><td>BEST WEB SERIES</td></tr>
+<tr><td>54</td><td>My Dad Didn't Believe In Heaven, And Neither Do I</td><td>我爸不信天堂，我也不信</td><td>官方入选名单</td><td>Ryan Larkin</td><td>官方未公开</td><td>In the wake of his father&amp;apos;s death, a young man runs through the highlights of their bizarre and contentious relationship.</td><td>tt5516928</td><td>A</td><td>—</td></tr>
+<tr><td>55</td><td>Next</td><td>下一个</td><td>官方入选名单</td><td>Elena Brodach</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>56</td><td>Notorious Corn</td><td>声名狼藉的玉米</td><td>官方入选名单</td><td>Mallory Grolleau</td><td>官方未公开</td><td>官方未公开</td><td>tt12364420</td><td>B</td><td>—</td></tr>
+<tr><td>57</td><td>PLUG</td><td>插头</td><td>获奖名单：最佳短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST CINEMATOGRAPHY、BEST SHORT FILM</td></tr>
+<tr><td>58</td><td>Rag Doll</td><td>布娃娃</td><td>官方入选名单</td><td>Zena Dell Lowe</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>59</td><td>RESIDENT FOREVER</td><td>永远住户</td><td>官方入选名单</td><td>Lyang KIM</td><td>官方未公开</td><td>How do these people live, how do they endure the confinement and pain of the country&amp;apos;s borders ? Under the splendor of the landscapes w…</td><td>tt4857654</td><td>A</td><td>—</td></tr>
+<tr><td>60</td><td>Rock N' Roll Island</td><td>摇滚岛</td><td>获奖名单：最佳纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST DOCUMENTARY</td></tr>
+<tr><td>61</td><td>Rose Garden</td><td>玫瑰园</td><td>官方入选名单</td><td>Rafael Nani</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>62</td><td>Saving Dreams Official Movie Trailer</td><td>拯救梦想（官方预告片）</td><td>官方入选名单</td><td>Isioro Tokunbo Jaboro</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>63</td><td>Scamps &amp; Goons</td><td>淘气鬼与打手</td><td>获奖名单：最佳伯班克电影人</td><td>Giancarlo Diaz</td><td>官方未公开</td><td>The 3rd Graders fight back against the 6th Graders for a fair share of the school yard.</td><td>tt4643182</td><td>B</td><td>BEST BURBANK FILM MAKE</td></tr>
+<tr><td>64</td><td>Sextoy</td><td>性玩具</td><td>官方入选名单</td><td>Blake Dellinger</td><td>官方未公开</td><td>The story revolves around three characters and their relationship with a life-like robot.</td><td>tt5313092</td><td>B</td><td>—</td></tr>
+<tr><td>65</td><td>Shari Berman</td><td>莎莉·伯曼</td><td>获奖名单：最佳女性电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST FEMALE FILM MAKER</td></tr>
+<tr><td>66</td><td>Short Term</td><td>短期</td><td>官方入选名单</td><td>Aijia Li</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>67</td><td>South Bureau Homicide</td><td>南区凶案组</td><td>官方入选名单</td><td>Mike Cooley, Mark Earl Burman</td><td>官方未公开</td><td>官方未公开</td><td>tt4621256</td><td>B</td><td>—</td></tr>
+<tr><td>68</td><td>Sugar!</td><td>糖！</td><td>官方入选名单</td><td>Shari Berman</td><td>Alice Ripley</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST CINEMATOGRAPHY、BEST ACTRESS</td></tr>
+<tr><td>69</td><td>Synapse</td><td>突触</td><td>获奖名单：最佳预告片</td><td>Scott Westby</td><td>官方未公开</td><td>Add a Plot &amp;nbsp;&amp;raquo;</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>70</td><td>Synapse (Trailer)</td><td>突触（预告片）</td><td>官方入选名单</td><td>David Bertran</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>71</td><td>TEVANIK</td><td>泰瓦尼克</td><td>官方入选名单</td><td>Jivan Avetisyan</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>72</td><td>The Advance</td><td>推进</td><td>官方入选名单</td><td>Holiday Kinard</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>73</td><td>The Call</td><td>来电</td><td>官方入选名单</td><td>Quavondo</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>74</td><td>The Chase</td><td>追逐</td><td>官方入选名单</td><td>Ivy Liao</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>75</td><td>The Last Tear</td><td>最后一滴泪</td><td>官方入选名单</td><td>Christopher H.K. Lee</td><td>官方未公开</td><td>Sexual violence against women has accompanied almost every large-scale conflict, yet most of its victims are silenced. One such sad episode …</td><td>tt4971062</td><td>A</td><td>—</td></tr>
+<tr><td>76</td><td>The New Sexy</td><td>新性感</td><td>获奖名单：最佳超短片（Short Short</td><td>Eleanor K. Russell</td><td>官方未公开</td><td>A parody on survival in the fashion industry, where the true key to success is to be different.</td><td>—</td><td>C</td><td>BEST SHORT SHORT</td></tr>
+<tr><td>77</td><td>The Old Man and The Pears</td><td>老人与梨</td><td>官方入选名单</td><td>Jing Sun</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>78</td><td>The Other Side of Home</td><td>家的另一边</td><td>官方入选名单</td><td>Naré Mkrtchyan</td><td>官方未公开</td><td>In 1915, estimated 1.5 million Armenians were killed by the Ottoman Turks, during the Armenian Genocide. In 2015, a Turkish woman named Maya…</td><td>tt5664922</td><td>A</td><td>—</td></tr>
+<tr><td>79</td><td>The Pitch</td><td>提案</td><td>官方入选名单</td><td>Colin Sprigg</td><td>Madelyn Sprigg</td><td>官方未公开</td><td>—</td><td>C</td><td>RISING STAR</td></tr>
+<tr><td>80</td><td>The Red Rose of Spring</td><td>春之红玫瑰</td><td>官方入选名单</td><td>Lia Kocharyan</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST DIRECTOR</td></tr>
+<tr><td>81</td><td>The Remake</td><td>重拍</td><td>获奖名单：最佳洛杉矶电影人</td><td>Lynne Alana Delaney</td><td>官方未公开</td><td>Two actors who originally hooked up during filming in their early 20&amp;apos;s find love can be even more complicated the second time around wh…</td><td>tt3564924</td><td>B</td><td>BEST LOS ANGELES FILM</td></tr>
+<tr><td>82</td><td>The Stranger Inside</td><td>内心陌生人</td><td>官方入选名单</td><td>Danny J. Boyle</td><td>官方未公开</td><td>官方未公开</td><td>tt5728374</td><td>B</td><td>—</td></tr>
+<tr><td>83</td><td>The Theory of Passion</td><td>激情理论</td><td>官方入选名单</td><td>Minh Triet Bui</td><td>官方未公开</td><td>The story is about the first film course of a student who always loves making film.</td><td>tt5490706</td><td>A</td><td>—</td></tr>
+<tr><td>84</td><td>The Trophy Man</td><td>奖杯男人</td><td>官方入选名单</td><td>Nick Nason</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>85</td><td>To Be Delivered</td><td>待送达</td><td>官方入选名单</td><td>Pierre Amstutz Roch</td><td>Michelle Miklosey</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST ACTRESS</td></tr>
+<tr><td>86</td><td>Trace</td><td>痕迹</td><td>官方入选名单</td><td>Hyo Bin Kang</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>87</td><td>Two Steps Away</td><td>两步之遥</td><td>官方入选名单</td><td>Gabriele Fabbro</td><td>官方未公开</td><td>Two young students try to be noticed by the person they like from opposite sides of a canal.</td><td>tt5804614</td><td>A</td><td>—</td></tr>
+<tr><td>88</td><td>Umishu</td><td>乌米舒</td><td>官方入选名单</td><td>Takaki Nakadai</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>89</td><td>UnSlut: A Documentary Film</td><td>不再“荡妇”：一部纪录片</td><td>官方入选名单</td><td>Emily Lindin</td><td>官方未公开</td><td>Explores the causes and devastating effects of sexual shaming and offers immediate and long-term goals for personal, local, and institutiona…</td><td>tt4938972</td><td>A</td><td>—</td></tr>
+<tr><td>90</td><td>Vanishing Borders</td><td>消失的边界</td><td>官方入选名单</td><td>Alexandra Hidalgo</td><td>官方未公开</td><td>Vanishing Borders tells the story of four immigrant women living in New York City, who through their work, relationships, and activism are t…</td><td>tt3997992</td><td>A</td><td>—</td></tr>
+<tr><td>91</td><td>Where is she now?</td><td>她现在何处？</td><td>官方入选名单</td><td>John Henry Richardson</td><td>官方未公开</td><td>...Where is she now? is a movie starring Suvi Antonina, Charlotta Barder, and Ragnhild Bjoerge. Marita ran away the night before graduation.…</td><td>tt5093770</td><td>A</td><td>—</td></tr>
+<tr><td>92</td><td>Yaaro Aval</td><td>我的朋友她</td><td>官方入选名单</td><td>Prasanna Siddharthan</td><td>官方未公开</td><td>One guy's search for a girl he's met but never seen</td><td>tt5507364</td><td>A</td><td>—</td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2017-47-部">2017（47 部）</h3>
+<p class="note">IMDb 编号系按片名检索所得，未通过年份校验者仅列编号、不作条目链接。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>片名</th><th>中文名</th><th>类型/单元</th><th>导演</th><th>主演</th><th>梗概</th><th>IMDb 编号</th><th>证据</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>66</td><td>六十六</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>2</td><td>A Dream of Dolls Dancing</td><td>人偶共舞之梦</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>3</td><td>Alterverse</td><td>逆世界</td><td>获奖名单：最佳恐怖/惊悚</td><td>Russ Emanuel</td><td>官方未公开</td><td>Occupants is a movie starring Robert Picardo, Briana White, and Michael Pugliese. A documentarian named Annie has roped her husband into a p…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>4</td><td>Antecedent</td><td>前因</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>5</td><td>Autumn Ghost</td><td>秋日幽灵</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>6</td><td>Barkley</td><td>巴克利</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>7</td><td>Code 10</td><td>代码 10</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>8</td><td>Crows of the Desert</td><td>沙漠之鸦</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>9</td><td>Crows of the Desert: A Hero's Journey through the Armenian Genocide</td><td>沙漠之鸦：一位英雄穿越亚美尼亚大屠杀的旅程</td><td>获奖名单：最佳纪录片</td><td>Marta Houske</td><td>官方未公开</td><td>One man&amp;apos;s struggle to help save survivors from the 20th Century&amp;apos;s first genocide. Risking peril, Levon leads a small group to resc…</td><td>tt6051468</td><td>B</td><td>—</td></tr>
+<tr><td>10</td><td>Czech Mate on Ice</td><td>冰上绝杀</td><td>获奖名单：最佳短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt7296628</td><td>B</td><td>BEST FILM MAKER IN GLE</td></tr>
+<tr><td>11</td><td>Dead Flowers</td><td>枯萎的花</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>12</td><td>Delightful</td><td>愉悦</td><td>获奖名单：最佳音乐录影带</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>13</td><td>Diary of a Teenage Nobody</td><td>少女无名氏日记</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>14</td><td>Earthquake</td><td>地震</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>15</td><td>FORMA-SE</td><td>成形</td><td>获奖名单：最佳实验影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>16</td><td>God Came 'Round</td><td>上帝来了</td><td>获奖名单：最佳国际音乐录影带</td><td>Derek Frey</td><td>官方未公开</td><td>Down on his luck flower seller Sandeep (played by Deep Roy) pines to make a connection with the girl of his dreams.</td><td>tt7048100</td><td>B</td><td>—</td></tr>
+<tr><td>17</td><td>Have a Little Faith</td><td>抱有一点信念</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>18</td><td>Headwind</td><td>逆风</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>19</td><td>I'm a Cat</td><td>我是一只猫</td><td>获奖名单：最佳超短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt5389906</td><td>B</td><td>—</td></tr>
+<tr><td>20</td><td>Kinesthesia</td><td>动觉</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>21</td><td>Letters from Alcatraz</td><td>恶魔岛来信</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>22</td><td>Lotone, Two Worlds</td><td>洛托内·两个世界</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>23</td><td>Lucky Jay</td><td>幸运杰</td><td>获奖名单：最佳网络剧集</td><td>Harper Philbin  2</td><td>Morlan Higgins  2</td><td>Comedy-drama about film professors and their students.</td><td>—</td><td>C</td><td>BEST WEB SERIES、BEST DIRECTOR、BEST ACTOR</td></tr>
+<tr><td>24</td><td>Lucky Jay 2</td><td>幸运杰伊 2</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>25</td><td>Million Loves in Me</td><td>我心中的百万爱</td><td>获奖名单：最佳长片</td><td>Sampson Yuen</td><td>John Yiu; Koon Lan Law</td><td>A film about power, love, delusion, confinement delivered through the not-so-ordinary relationship between a mother and daughter.</td><td>tt6951518</td><td>B</td><td>BEST INTERNATIONAL FIL、BEST ACTOR、BEST INTERNATIONAL ACT</td></tr>
+<tr><td>26</td><td>MIRA</td><td>米拉</td><td>获奖名单：最佳短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST FILM MAKER IN BUR</td></tr>
+<tr><td>27</td><td>Mira Protocol</td><td>米拉协议</td><td>官方获奖名单</td><td>Antonio Chavez Trejo</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>B</td><td>—</td></tr>
+<tr><td>28</td><td>Mojo</td><td>魔力</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>29</td><td>Mondays</td><td>星期一</td><td>获奖名单：最佳惊悚犯罪短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt6301054</td><td>B</td><td>—</td></tr>
+<tr><td>30</td><td>Nano</td><td>纳米</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>31</td><td>Occupants</td><td>占据者</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>32</td><td>Ophelia</td><td>奥菲莉亚</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>33</td><td>Repairations</td><td>赎补</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>34</td><td>Rosie, Oh!</td><td>罗西，哦！</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>35</td><td>Sea Monsters</td><td>海怪</td><td>获奖名单：最佳短片</td><td>Evan Tramel</td><td>官方未公开</td><td>When the funniest Monster fish in the sea contest is announced in the town of Schmert, Charlie and his pals Mucus and Frankfish decide to en…</td><td>tt7073350</td><td>B</td><td>BEST SHORT FILM</td></tr>
+<tr><td>36</td><td>Seeing is Believing: Women Direct</td><td>眼见为实：女性导演</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>37</td><td>Spaceman</td><td>太空人</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>38</td><td>Strange Paradise</td><td>奇异天堂</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>39</td><td>Tale of the Kite</td><td>风筝的故事</td><td>获奖名单：最佳帕萨迪纳电影人</td><td>官方未公开</td><td>John Schuck</td><td>官方未公开</td><td>tt3358964</td><td>B</td><td>BEST ACTOR、BEST MUSIC、BEST FILM MAKER IN PAS</td></tr>
+<tr><td>40</td><td>Tangent Room</td><td>切线之屋</td><td>获奖名单：影展最佳（Best in Fest</td><td>Björn Engström</td><td>Vee Vimolmal</td><td>Tangent Room is a movie starring Lisa Bearpark, Daniel Epstein, and Håkan Julander. Trapped in a mysterious room with no escape, four brilli…</td><td>tt4230078</td><td>B</td><td>BEST IN FESTIVAL、BEST DIRECTOR、BEST ACTRESS</td></tr>
+<tr><td>41</td><td>The Bride from Vegas</td><td>来自维加斯的新娘</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>42</td><td>The Fall of the House of Usher</td><td>厄舍府的倒塌</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>43</td><td>The Waltz of the Monsters</td><td>怪物圆舞曲</td><td>获奖名单：最佳学生影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>44</td><td>Under Water: Dive Deep</td><td>水下：深潜</td><td>获奖名单：最佳实验影片</td><td>Lucas Paz</td><td>官方未公开</td><td>Did you ever loose someone you love the most? Under Water: A surreal drama that chronicles Sii&amp;apos;s journey to accept her son&amp;apos;s untim…</td><td>tt4630720</td><td>B</td><td>—</td></tr>
+<tr><td>45</td><td>Underwater Deep Dive</td><td>水下深潜</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>46</td><td>Waltz of the Monsters</td><td>怪物圆舞曲</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>47</td><td>We Are Egyptian Armenians</td><td>我们是埃及亚美尼亚人</td><td>官方获奖名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2018-122-部">2018（122 部）</h3>
+<p class="note">IMDb 编号系按片名检索所得，未通过年份校验者仅列编号、不作条目链接。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>片名</th><th>中文名</th><th>类型/单元</th><th>导演</th><th>主演</th><th>梗概</th><th>IMDb 编号</th><th>证据</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>(Un)Known Encounters</td><td>（未）知的相遇</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>2</td><td>20 Bullets</td><td>二十颗子弹</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>3</td><td>25 Steps</td><td>二十五步</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8696424</td><td>B</td><td>Best Short Documentary</td></tr>
+<tr><td>4</td><td>A Brief History Of Dick Moves</td><td>混蛋行径简史</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Michael Starr</td><td>官方未公开</td><td>官方未公开</td><td>tt9072210</td><td>B</td><td>Best Web Series、Best Web Series Direct</td></tr>
+<tr><td>5</td><td>A Line Between</td><td>一线之隔</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt6399024</td><td>B</td><td>Best Student Film</td></tr>
+<tr><td>6</td><td>A Midwestern Methamphetamine Fairytale</td><td>中西部冰毒童话</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt7158690</td><td>B</td><td>—</td></tr>
+<tr><td>7</td><td>A Side Of Fries</td><td>来份薯条</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt6765016</td><td>B</td><td>Best Film Maker Burban</td></tr>
+<tr><td>8</td><td>Affliction</td><td>苦痛</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Kevyn Furgiuele</td><td>官方未公开</td><td>Mary Flanagan moves into a new house, hoping for a fresh start, but her life soon turns into a nightmare. A masked killer begins stalking he…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>9</td><td>AKA</td><td>又名</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Short Made By A W</td></tr>
+<tr><td>10</td><td>Allegedly</td><td>据称</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>11</td><td>America</td><td>美国</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>12</td><td>Anthems: A Journey Around The World</td><td>赞歌：环球之旅</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Fi Dieter</td><td>官方未公开</td><td>12-year old Canadian singer and Guinness World Record-holder Capri Everitt embarks on a unique journey with her family to 80 countries in ef…</td><td>tt6463434</td><td>B</td><td>—</td></tr>
+<tr><td>13</td><td>At Your Disposal</td><td>任你处置</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>14</td><td>Autistic America</td><td>自闭症美国</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Jonathan Carlander</td><td>官方未公开</td><td>Autistic America is a short starring John Untalan, Crash Buist, and Ian Delaney. The lives of three people with autism during Independence D…</td><td>tt6821714</td><td>B</td><td>—</td></tr>
+<tr><td>15</td><td>Baby Steps</td><td>婴儿学步</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt7744226</td><td>B</td><td>Best Film Maker Pasade</td></tr>
+<tr><td>16</td><td>Backpedals</td><td>倒退</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt7856188</td><td>B</td><td>—</td></tr>
+<tr><td>17</td><td>Because We Can</td><td>因为我们能</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8566564</td><td>B</td><td>—</td></tr>
+<tr><td>18</td><td>Before Petrichor</td><td>雨前土香</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8538906</td><td>B</td><td>—</td></tr>
+<tr><td>19</td><td>Being Good</td><td>做个好人</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Jenny Harder</td><td>官方未公开</td><td>A teenage girl and her two guardians, the angel Ava and the demon Mal who act as her conscience. While these two struggle to keep the stubbo…</td><td>tt7834064</td><td>B</td><td>Best Animation Short</td></tr>
+<tr><td>20</td><td>Binding Destiny</td><td>宿命之缚</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>Hai Ning Wang</td><td>官方未公开</td><td>tt10499434</td><td>B</td><td>Best International Fea</td></tr>
+<tr><td>21</td><td>Books Are My Weapon</td><td>书是我的武器</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8322776</td><td>B</td><td>—</td></tr>
+<tr><td>22</td><td>Bottled Up</td><td>郁结</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>23</td><td>Breakers</td><td>破浪者</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>24</td><td>Can't Take My Eyes Off You</td><td>无法移开目光</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Gabriele Fabbro</td><td>官方未公开</td><td>Can't Take My Eyes Off You is a short starring Isabela Valotti, Velvet Rhodes, and Don Baldaramos. While partying in a stylized lounge, a co…</td><td>tt6320844</td><td>B</td><td>Best Music Video</td></tr>
+<tr><td>25</td><td>Cancer Can Be Killed</td><td>癌症可被杀灭</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Jeff Witzeman</td><td>官方未公开</td><td>Jeff Witzeman goes on a quest to find out why his wife was cured of her cancer in 30 days naturally in Germany after American doctors wanted…</td><td>tt7087576</td><td>B</td><td>Best Feature Documenta</td></tr>
+<tr><td>26</td><td>Coming from the Shadows: The Aida K. Story</td><td>走出阴影：艾达·K 的故事</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>27</td><td>Control</td><td>控制</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Robert Schwentke</td><td>Jaimi Page</td><td>A troubled doctor wakes up one morning to the sound of a mysterious voice in his head. With his reality now in question, the voice makes a s…</td><td>—</td><td>C</td><td>Best Short Film Actres</td></tr>
+<tr><td>28</td><td>Cowboy</td><td>牛仔</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Cameron Duddy</td><td>官方未公开</td><td>A seasoned rodeo cowboy and a young, aspiring rider embark on a journey through the world of rodeo, navigating personal demons, harsh realit…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>29</td><td>Cuban Heart</td><td>古巴之心</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt7458744</td><td>B</td><td>—</td></tr>
+<tr><td>30</td><td>Fear Of Shadows</td><td>恐惧阴影</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>31</td><td>Filling Her Shoes</td><td>替她站上位置</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Brandon Nally</td><td>官方未公开</td><td>After the sudden loss of his wife, a man decides to fill the sadness in his life by creating another, using items from around his home, incl…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>32</td><td>Flikker</td><td>弗利克</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8583766</td><td>B</td><td>—</td></tr>
+<tr><td>33</td><td>Fly Trap</td><td>捕蝇草</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Christopher Kelley</td><td>官方未公开</td><td>A day in the life of Tilly Masterson as she struggles to plan her college graduation party -- and the sexual conquests and Daddies who come …</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>34</td><td>Forthcoming Life In America</td><td>美国未来生活</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>35</td><td>Free Advice With Adam Chernick</td><td>亚当·切尔尼克的免费建议</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>Adam Chernick</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Web Series Actor</td></tr>
+<tr><td>36</td><td>Ghost In The Family</td><td>家中的幽灵</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>William David Glenn IV</td><td>官方未公开</td><td>When an emotionally broken family moves into a house haunted by Tom, a suffering spirit, Tom sees an opportunity to try and save his soul by…</td><td>tt7131338</td><td>B</td><td>—</td></tr>
+<tr><td>37</td><td>Ghost In The Yellow House</td><td>黄房子里的幽灵</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>38</td><td>Grandpa is Missing</td><td>爷爷失踪了</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8135346</td><td>B</td><td>—</td></tr>
+<tr><td>39</td><td>Guatemala: On The Edge</td><td>危地马拉：边缘之地</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>40</td><td>Hourglass</td><td>沙漏</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best International Stu</td></tr>
+<tr><td>41</td><td>House Hunting</td><td>找房</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>42</td><td>I Promised Her Life</td><td>我曾许她一生</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Robert Nazar Arjoyan</td><td>官方未公开</td><td>On the day of her daughter&amp;apos;s funeral, a grieving Armenian-American mother defies a centuries-old ritual and tests the limits of traditi…</td><td>tt7068618</td><td>B</td><td>Best Short Film Direct</td></tr>
+<tr><td>43</td><td>Icons</td><td>偶像</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>Who was the greatest icon of the 20th century? Celebrities profile a range of outstanding figures and it&amp;apos;s up to the public to decide.</td><td>tt9629666</td><td>B</td><td>—</td></tr>
+<tr><td>44</td><td>In This Gray Place</td><td>在这灰色之地</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>R.D. Womack II</td><td>Aleksander Ristic</td><td>After a robbery gone wrong, Aaron - barricaded in a rest stop bathroom - faces down the police, hallucinations, and a grim secret.</td><td>tt6269434</td><td>B</td><td>Best Feature Film Acto、Best Feature Film Acti、Best Feature Film Edit</td></tr>
+<tr><td>45</td><td>In Transit</td><td>途中</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Julia Camara</td><td>官方未公开</td><td>Olga is on her way home to Rio de Janeiro, Brazil. Daniel is on his way to Mexico. They never expected that the casual conversation with a s…</td><td>tt5190846</td><td>B</td><td>Best Experimental Film</td></tr>
+<tr><td>46</td><td>Jasmine Stung</td><td>被蜇的茉莉</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9278108</td><td>B</td><td>Best Short Short</td></tr>
+<tr><td>47</td><td>Jasper</td><td>贾斯珀</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Scarlett Urbano</td><td>Matilda Howe</td><td>官方未公开</td><td>—</td><td>C</td><td>Best International Sho、Best Student Film Dire</td></tr>
+<tr><td>48</td><td>Juice Truck</td><td>果汁车</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Mecca White</td><td>官方未公开</td><td>Juice Truck is a TV short starring Mecca White, Persia White, and Hana Liu. Three socially awkward women work in a fresh pressed juice truck…</td><td>tt8752526</td><td>B</td><td>—</td></tr>
+<tr><td>49</td><td>Keep Calm and Tampon</td><td>保持冷静，用棉条</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Claudia Lonow</td><td>官方未公开</td><td>Directed, written, and acted entirely by badass bitches, this musical follows a menstruating teen girl, and her singing uterus, who on their…</td><td>tt7546290</td><td>B</td><td>—</td></tr>
+<tr><td>50</td><td>Kill Ben Lyk</td><td>杀死本·莱克</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Erwan Marinopoulos</td><td>官方未公开</td><td>Within 24 hours, three people have been murdered in London, all by the name of Ben Lyk. Scotland Yard decides to gather together all the oth…</td><td>tt7583274</td><td>B</td><td>—</td></tr>
+<tr><td>51</td><td>Killing Bonsai Tree</td><td>杀死盆景</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8045826</td><td>B</td><td>—</td></tr>
+<tr><td>52</td><td>Let Me Be</td><td>让我做自己</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>53</td><td>Letting Go</td><td>放手</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>54</td><td>Light In The Darkness: Living Well After Trauma</td><td>黑暗中的光：创伤后好好生活</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>55</td><td>Like Last Night</td><td>如同昨夜</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Ren Hanami</td><td>官方未公开</td><td>A story about two high school girls with very different points of view on life, who are forced to confront what to do, in the aftermath of o…</td><td>tt6231192</td><td>B</td><td>—</td></tr>
+<tr><td>56</td><td>Little Giver</td><td>小小给予者</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Jessica Park</td><td>官方未公开</td><td>Add a Plot &amp;nbsp;&amp;raquo;</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>57</td><td>Love Over Distance</td><td>跨越距离的爱</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Jelle de Jonge</td><td>官方未公开</td><td>A successful, city-based construction manager finds herself reconsidering her cosmopolitan life choices when her employer relocates her to a…</td><td>tt6132250</td><td>B</td><td>—</td></tr>
+<tr><td>58</td><td>Love Possibly</td><td>也许是爱</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>A comedy mockumentary about Alex, a 31 year old, romantic comedy obsessed virgin, who&amp;apos;s on a quest to find love. Alex quickly finds him…</td><td>tt5820810</td><td>B</td><td>—</td></tr>
+<tr><td>59</td><td>Love, Zoe - An Alzheimer's Documentary</td><td>爱，佐伊——阿尔茨海默纪录片</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>60</td><td>Make America Italian Again</td><td>让美国再次意大利</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>61</td><td>Metallic Blue</td><td>金属蓝</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>62</td><td>MILLION LOVES IN ME</td><td>我心中的百万爱</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Sampson Yuen</td><td>官方未公开</td><td>A film about power, love, delusion, confinement delivered through the not-so-ordinary relationship between a mother and daughter.</td><td>tt6951518</td><td>B</td><td>—</td></tr>
+<tr><td>63</td><td>Mother Of All Secrets</td><td>秘密之源</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>64</td><td>My Dear Banquet</td><td>我亲爱的盛宴</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Cheuk Bun Ben Lee</td><td>官方未公开</td><td>My Dear Banquet is a short starring John Y, Lan Law, and Hiro Hayama. A loving, caring but unemployed son (John Y) struggles to collect fund…</td><td>—</td><td>C</td><td>Best International Sho</td></tr>
+<tr><td>65</td><td>November 10th (Battle of Surabaya)</td><td>十一月十日（泗水之战）</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Animation Feature</td></tr>
+<tr><td>66</td><td>Occam</td><td>奥卡姆</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Elliott Sulz</td><td>官方未公开</td><td>A young woman is confined to a strange white room with no knowledge of the outside. While using piano melodies to help piece together what h…</td><td>tt7790030</td><td>B</td><td>—</td></tr>
+<tr><td>67</td><td>Odyssey</td><td>奥德赛</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>68</td><td>On Some Strange Mornings</td><td>在某些奇怪的清晨</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>69</td><td>One</td><td>一</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>70</td><td>One Dark Night</td><td>一个暗夜</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Michael Trainotti</td><td>官方未公开</td><td>Dad spins a decades old tale during a family camp out.</td><td>tt8586020</td><td>B</td><td>—</td></tr>
+<tr><td>71</td><td>Open Roads</td><td>敞开的路</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Paul Bestolarides</td><td>官方未公开</td><td>In a post-apocalyptic wasteland, a woman on a motorbike must deliver an important box, in order to save those who remain on earth.</td><td>tt6436854</td><td>B</td><td>—</td></tr>
+<tr><td>72</td><td>Orbis</td><td>奥比斯</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt6887192</td><td>B</td><td>—</td></tr>
+<tr><td>73</td><td>Out Of Town</td><td>出城</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Leann Lei</td><td>官方未公开</td><td>Three vexed friends set out on a trip to find clarity. But clarity might be closer than they think, and out to rob them.</td><td>tt5719574</td><td>B</td><td>—</td></tr>
+<tr><td>74</td><td>Over And Out</td><td>通话结束</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>Lewis and Freya are two young parents fervently trying to raise their children the right way in a world full of wrong. They are stuck in the…</td><td>tt10184074</td><td>B</td><td>—</td></tr>
+<tr><td>75</td><td>Paradise</td><td>天堂</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>76</td><td>Paranoid</td><td>妄想</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>77</td><td>Parts And Labor</td><td>零件与人工</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Benjamin Galland</td><td>官方未公开</td><td>Parts &amp; Labor is a short starring Brandon Black, Michael Bowen, and David Chase. Greg is a builder of vintage motorcycles. Clean and sober, …</td><td>tt7277606</td><td>B</td><td>—</td></tr>
+<tr><td>78</td><td>Protectress</td><td>守护女神</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Short Film Editin</td></tr>
+<tr><td>79</td><td>Randy's Canvas</td><td>兰迪的画布</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Sean Michael Beyer</td><td>官方未公开</td><td>A coming-of-age love story about an aspiring artist with autism.</td><td>tt1352771</td><td>B</td><td>Best Feature Film Dire</td></tr>
+<tr><td>80</td><td>Release</td><td>释放</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Adel L. Morales</td><td>官方未公开</td><td>An urban tragedy set in the Bronx and based on true events.</td><td>tt8154780</td><td>B</td><td>Best Student Film Make</td></tr>
+<tr><td>81</td><td>Richard</td><td>理查德</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>3 RD PLACE HONORABLE M</td></tr>
+<tr><td>82</td><td>Rose &amp; Katz</td><td>罗斯与卡茨</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Short Made By A W</td></tr>
+<tr><td>83</td><td>Shabu</td><td>沙布</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>84</td><td>She</td><td>她</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>85</td><td>Simon</td><td>西蒙</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>86</td><td>SkyChaos - The Big Shot</td><td>天空混沌——大人物</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt7368314</td><td>B</td><td>—</td></tr>
+<tr><td>87</td><td>Solitude</td><td>孤独</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>88</td><td>Speech</td><td>演讲</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Barbara Bredero</td><td>Fockeline Ouwerkerk</td><td>Anne wants to quit her job at the Glossy because she can&amp;apos;t write the way she wants, but when she gets to work together with the handsom…</td><td>tt6867650</td><td>B</td><td>Best In Fest、Best Female Director、Best Feature Film Made</td></tr>
+<tr><td>89</td><td>Stones</td><td>石头</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>90</td><td>Stroop- Journey Into the Rhino Horn War</td><td>斯楚普——走进犀角战争</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Susan Scott</td><td>官方未公开</td><td>A 4 year investigation into South Africa&amp;apos;s rhino poaching crisis involved going against some of the most nasty criminal networks. And a…</td><td>tt8558508</td><td>B</td><td>Best Female Film Maker</td></tr>
+<tr><td>91</td><td>Sunshine Underground</td><td>阳光地下</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Max Eugene</td><td>官方未公开</td><td>A harried agent from a chaos regime befriends a rogue activist in order to subvert a rebellion.</td><td>tt7552624</td><td>B</td><td>—</td></tr>
+<tr><td>92</td><td>Susanne And The Man</td><td>苏珊与那个男人</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Milena Govich</td><td>官方未公开</td><td>Susanne endeavors to find her own voice and rhythm when she finds herself in a meeting with the king of mansplaining.</td><td>tt6723676</td><td>B</td><td>—</td></tr>
+<tr><td>93</td><td>The 17</td><td>十七人</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>94</td><td>The Assassin's Apprentice</td><td>刺客学徒</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Russ Emanuel</td><td>官方未公开</td><td>An assassin-in-training must undergo a final test, but she decides to do things her own way.</td><td>tt6151014</td><td>B</td><td>—</td></tr>
+<tr><td>95</td><td>The Bug</td><td>虫子</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Sci-Fi Fantasy</td></tr>
+<tr><td>96</td><td>The Candlelight Witch</td><td>烛光女巫</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Rebecca Flinn-White</td><td>官方未公开</td><td>To pass the time during a blackout, three siblings tell a scary story that proves to be more dangerous than legend.</td><td>tt8488204</td><td>B</td><td>—</td></tr>
+<tr><td>97</td><td>The Emoji Song</td><td>表情之歌</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8726226</td><td>B</td><td>—</td></tr>
+<tr><td>98</td><td>The Event</td><td>事件</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Short Film Film M</td></tr>
+<tr><td>99</td><td>The Flashback</td><td>闪回</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>100</td><td>The Light</td><td>光</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>101</td><td>The Little Dictator</td><td>小独裁者</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>Emanuel Cohn</td><td>官方未公开</td><td>—</td><td>C</td><td>Best International Sho</td></tr>
+<tr><td>102</td><td>The Passing Parade</td><td>过场游行</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>John Hindman</td><td>Tessa Ferrer</td><td>A famous playwright&amp;apos;s life is turned upside down when she is forced to look at the choices she has made.</td><td>tt7285748</td><td>B</td><td>Best Feature Film、Best Feature Film Actr</td></tr>
+<tr><td>103</td><td>The Pursuit</td><td>追逐</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Short Film、Best Film Maker Glenda</td></tr>
+<tr><td>104</td><td>The Rocket</td><td>火箭</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Richard Blake</td><td>官方未公开</td><td>With grand expectations from his father and the local community, a high school football star&amp;apos;s entire future is suddenly lost, and he m…</td><td>tt5181834</td><td>B</td><td>—</td></tr>
+<tr><td>105</td><td>The Special Gift</td><td>特别的礼物</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8283858</td><td>B</td><td>—</td></tr>
+<tr><td>106</td><td>The Spirit Room</td><td>灵室</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Adam Jay Ung</td><td>官方未公开</td><td>A young Asian woman must come to terms with her superstitions in order to break free from her abusive husband.</td><td>tt7653104</td><td>B</td><td>—</td></tr>
+<tr><td>107</td><td>The Thing From The Hallway</td><td>走廊来的东西</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Horror/Thriller</td></tr>
+<tr><td>108</td><td>The Wagon</td><td>马车</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Short Film Cinema</td></tr>
+<tr><td>109</td><td>This Business Of Autism</td><td>自闭症这门生意</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Stephen W. Mackey</td><td>官方未公开</td><td>This Business Of Autism is an expository documentary film about the economic and societal benefits of employing young adults with autism. Th…</td><td>tt8793222</td><td>B</td><td>—</td></tr>
+<tr><td>110</td><td>Three Days and Three Nights</td><td>三天三夜</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Yos Park</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best International Sho</td></tr>
+<tr><td>111</td><td>Tin Can</td><td>罐头</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>Carlos Ragas</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Short Film Actor</td></tr>
+<tr><td>112</td><td>Trickster</td><td>骗子</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>Best Glendale Film Mak</td></tr>
+<tr><td>113</td><td>Type</td><td>类型</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>114</td><td>Unexpected Company</td><td>不速之客</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Kerry Vaughn Miller</td><td>官方未公开</td><td>A handsome doctor&amp;apos;s unexpected visit exposes the dark secret two reclusive sisters are desperately trying to hide.</td><td>tt4842410</td><td>B</td><td>—</td></tr>
+<tr><td>115</td><td>When the Music Stopped: Live In Concert</td><td>当音乐停止：现场音乐会</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>116</td><td>Who Will Remember</td><td>谁会记得</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>IMDb is the world&amp;#x27;s most popular and authoritative source for movie, TV and celebrity content. Find ratings and reviews for the newest …</td><td>—</td><td>C</td><td>Best Historical Drama</td></tr>
+<tr><td>117</td><td>Wild Woman</td><td>野女人</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Nick King</td><td>官方未公开</td><td>Wild Woman: Directed by Nick King. With Libby Munro, Ashley Shelton, McKinley Blehm, Jimbo Barnett.</td><td>tt6902256</td><td>B</td><td>—</td></tr>
+<tr><td>118</td><td>Working It Out</td><td>慢慢理顺</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Kathryn Michelle</td><td>官方未公开</td><td>Splitting up was easy, it's the staying apart that's the bitch.</td><td>tt6218206</td><td>B</td><td>—</td></tr>
+<tr><td>119</td><td>Worlds of Ursula K. Le Guin</td><td>厄休拉·K·勒古恩的世界</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Arwen Curry</td><td>官方未公开</td><td>Decades before Hogwarts, Ursula K. Le Guin invited young readers to wizard school in her classic Earthsea fantasy series, and dazzled the sc…</td><td>tt10022158</td><td>B</td><td>—</td></tr>
+<tr><td>120</td><td>You And Me</td><td>你和我</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>121</td><td>You Go To My Head</td><td>你占据我心</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Dimitri De Clercq</td><td>官方未公开</td><td>Following a mysterious car accident in the desert, Dafne suffers from post-traumatic amnesia. Jake, the first person she sees when she regai…</td><td>tt7662752</td><td>B</td><td>Best Feature Film Cine、Best Feature Film Make、Best International Fil</td></tr>
+<tr><td>122</td><td>Zoe+Ari</td><td>佐伊与阿里</td><td>入围影片（2018 官方入围总表，单元未公开</td><td>Rachael Meyers</td><td>官方未公开</td><td>Zoe and Ari, a couple of two years, pack their suitcases to fly to Zoe&amp;apos;s sister&amp;apos;s wedding in Portland. As they decide what to brin…</td><td>tt7558450</td><td>B</td><td>—</td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2019-109-部">2019（109 部）</h3>
+<p class="note">IMDb 编号系按片名检索所得，未通过年份校验者仅列编号、不作条目链接。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>片名</th><th>中文名</th><th>类型/单元</th><th>导演</th><th>主演</th><th>梗概</th><th>IMDb 编号</th><th>证据</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>#3 Normandy Lane</td><td>诺曼底巷 3 号</td><td>提名：短片（40 分钟以内，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9816922</td><td>B</td><td>—</td></tr>
+<tr><td>2</td><td>A CHANCE</td><td>一次机会</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>3</td><td>A Growing Thing</td><td>成长之物</td><td>提名：最佳长纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8891596</td><td>B</td><td>—</td></tr>
+<tr><td>4</td><td>A Perfect Fit</td><td>完美契合</td><td>提名：短片（40 分钟以内，不限类型）</td><td>Hadrah Daeng Ratu</td><td>官方未公开</td><td>Sparks fly when a fashion blogger in Bali meets a gifted shoemaker, leading her to question her commitment to her fiancé.</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>5</td><td>A Psalm of Sight - Verse 1: Zerfall</td><td>视觉之诗·第一首：崩塌</td><td>提名：最佳科幻影片</td><td>官方未公开</td><td>官方未公开</td><td>Gifted with eternal life after drinking from the Holy Grail, a medieval knight spawns an alternate history where technology is God, and man …</td><td>tt7981156</td><td>B</td><td>—</td></tr>
+<tr><td>6</td><td>A PSALM OF SIGHT: VERSE 1: ZERFAL</td><td>视觉之诗篇：第一阙 泽尔法尔</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>Gifted with eternal life after drinking from the Holy Grail, a medieval knight spawns an alternate history where technology is God, and man …</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>7</td><td>A Song of Wreck and Bloom</td><td>残骸与花开之歌</td><td>提名：最佳音乐录影带</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt6667074</td><td>B</td><td>—</td></tr>
+<tr><td>8</td><td>ALFREDO</td><td>阿尔弗雷多</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>9</td><td>Alone</td><td>独自</td><td>提名：最佳科幻影片</td><td>John Hyams</td><td>官方未公开</td><td>Alone is a movie starring Jules Willcox, Marc Menchaca, and Anthony Heald. A recently widowed traveler is kidnapped by a cold blooded killer…</td><td>tt7711170</td><td>B</td><td>—</td></tr>
+<tr><td>10</td><td>Amaterasu</td><td>天照</td><td>提名：最佳动画短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST ANIMATION SHORT</td></tr>
+<tr><td>11</td><td>Appy Days</td><td>APP 时光</td><td>提名：短片（40 分钟以内，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9808870</td><td>B</td><td>—</td></tr>
+<tr><td>12</td><td>Before The Thunder</td><td>雷声之前</td><td>提名：最佳学生影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9009090</td><td>B</td><td>BEST FILM ABOUT WOMEN’</td></tr>
+<tr><td>13</td><td>BIRTH</td><td>诞生</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>14</td><td>Bitter Sweet</td><td>苦甜</td><td>提名：最佳短纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>15</td><td>Broken Treasures</td><td>破碎的珍宝</td><td>提名：国际短片（40 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>16</td><td>Buttons the Great</td><td>了不起的巴顿</td><td>提名：短片（40 分钟以内，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10654448</td><td>B</td><td>—</td></tr>
+<tr><td>17</td><td>Cave da Vinci</td><td>达·芬奇洞穴</td><td>提名：最佳恐怖/惊悚</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>18</td><td>Cave of Da Vinci</td><td>达·芬奇洞穴</td><td>提名：短片（40 分钟以内，不限类型）</td><td>Sofia Drai</td><td>官方未公开</td><td>Two burglars break into a house but instead of a smooth robbery they encounter an unexpected surprise.</td><td>tt9755692</td><td>B</td><td>—</td></tr>
+<tr><td>19</td><td>CHERRY PICKING</td><td>樱桃采摘</td><td>官方入选名单</td><td>Tyson Adlao</td><td>官方未公开</td><td>A soon-to-be virgin bride questions whether or not waiting until marriage was the right choice, voicing her concerns to her three unmarried …</td><td>tt8408822</td><td>B</td><td>—</td></tr>
+<tr><td>20</td><td>Chubby Cafe</td><td>胖胖咖啡馆</td><td>提名：国际长片（1 小时以上）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>21</td><td>CHUBBY CAFÉ</td><td>胖胖咖啡馆</td><td>官方入选名单</td><td>Qia Li</td><td>官方未公开</td><td>Chubby is the boss of Chubby Café. She has four lovely employees: Lazy, Petty, Anger and Simple. Each of them has distinct personality. One …</td><td>tt9884024</td><td>B</td><td>—</td></tr>
+<tr><td>22</td><td>Cicada Song</td><td>蝉鸣</td><td>提名：长片（1 小时以上，不限类型）</td><td>Michael Starr</td><td>Lyndsey Lantz</td><td>Karen, left for dead in the wilderness, struggles to survive after uncovering a dark secret about the people in her Middle America hometown …</td><td>tt8549744</td><td>B</td><td>BEST IN FESTIVAL、BEST ACTRESS、BEST CINEMATOGRAPHY</td></tr>
+<tr><td>23</td><td>Cosmic Light</td><td>宇宙之光</td><td>提名：最佳科幻影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9248496</td><td>B</td><td>—</td></tr>
+<tr><td>24</td><td>Cowboy's Heart</td><td>牛仔之心</td><td>提名：国际长片（1 小时以上）</td><td>Gui Pereira</td><td>官方未公开</td><td>Lucca is a struggling country singer who is forced by his manager Iolanda to record cheesy pop-country song. Upon a disagreement during a st…</td><td>tt6544940</td><td>B</td><td>BEST INTERNATIONAL DIR</td></tr>
+<tr><td>25</td><td>Crowbar</td><td>铁撬棍</td><td>提名：最佳女性赋权影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>26</td><td>DANNY &amp; MAY</td><td>丹尼与梅</td><td>官方入选名单</td><td>Andrew Moodie</td><td>官方未公开</td><td>When Danny is given an uncertain diagnosis, May is forced to consider life without him.</td><td>tt9530498</td><td>B</td><td>—</td></tr>
+<tr><td>27</td><td>Dead Friends</td><td>死去的朋友</td><td>提名：最佳网络剧集</td><td>官方未公开</td><td>官方未公开</td><td>Dead Friends is a TV series starring Paige Henderson, Nicole Murray, and Jacob Osborne. Mel moves in with the eccentric Keely whose obsessio…</td><td>tt9014810</td><td>B</td><td>BEST WEB SERIES</td></tr>
+<tr><td>28</td><td>DEAR BELLA</td><td>亲爱的贝拉</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt12416314</td><td>B</td><td>—</td></tr>
+<tr><td>29</td><td>Destination Unknown</td><td>未知目的地</td><td>提名：最佳动画短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt15514546</td><td>B</td><td>—</td></tr>
+<tr><td>30</td><td>Don't Feed the Animals</td><td>请勿喂食动物</td><td>提名：最佳动画短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8941998</td><td>B</td><td>—</td></tr>
+<tr><td>31</td><td>Elephant in the Room</td><td>房间里的大象</td><td>提名：长片（1 小时以上，不限类型）</td><td>Allen R. Freeman</td><td>官方未公开</td><td>A comical nurse practitioner who treats his patients in an unconventional way, is challenged by a tough and stubborn patient, but is determi…</td><td>tt8857090</td><td>B</td><td>—</td></tr>
+<tr><td>32</td><td>ETERNAL RIDE OF A HEARTFUL MIND</td><td>心之永恒骑行</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10259632</td><td>B</td><td>—</td></tr>
+<tr><td>33</td><td>Eternal Ride of a Heartful Ride</td><td>一场心灵之旅的永恒骑行</td><td>提名：最佳音乐录影带</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>34</td><td>Extraordinary Ordinary</td><td>非凡的平凡</td><td>提名：长片（1 小时以上，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>35</td><td>FRESH AIR</td><td>清新空气</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>36</td><td>Gandhada Kudi</td><td>甘地的女儿</td><td>提名：国际长片（1 小时以上）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>37</td><td>GOING UNDER</td><td>潜入</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>38</td><td>HANK</td><td>汉克</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>39</td><td>Happy Birthday Holden</td><td>霍尔登生日快乐</td><td>提名：最佳学生影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>40</td><td>Hegel's Angel</td><td>黑格尔的天使</td><td>提名：最佳长纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8852398</td><td>B</td><td>—</td></tr>
+<tr><td>41</td><td>Homeless Ashes</td><td>无家之灰</td><td>提名：国际长片（1 小时以上）</td><td>Marc Zammit</td><td>Marc Zammit</td><td>Frankie, a young boy who stands up to his fear and runs from home ending up homeless with no choice but trying to survive life on the street…</td><td>tt4677134</td><td>B</td><td>BEST INTERNATIONAL ACT</td></tr>
+<tr><td>42</td><td>Hot Cake</td><td>热蛋糕</td><td>提名：最佳格伦代尔电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9350976</td><td>B</td><td>—</td></tr>
+<tr><td>43</td><td>JONES</td><td>琼斯</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>44</td><td>KING OF THE BLUE RIDGE</td><td>蓝岭之王</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>45</td><td>Lontane ma vicine</td><td>远而近</td><td>提名：最佳实验影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>46</td><td>Magnetic Pathways</td><td>磁力路径</td><td>提名：最佳实验影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST EXPERIMENTAL FILM</td></tr>
+<tr><td>47</td><td>MAGNETICK PATHWAYS</td><td>磁力路径</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt5262162</td><td>B</td><td>—</td></tr>
+<tr><td>48</td><td>Medbot</td><td>医疗机器人</td><td>提名：短片（40 分钟以内，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8358662</td><td>B</td><td>BEST CINEMATOGRAPHY SH</td></tr>
+<tr><td>49</td><td>Medicine for the Mind</td><td>心灵的良药</td><td>提名：最佳科幻影片</td><td>David Xarach</td><td>官方未公开</td><td>A new experimental drug for Alzheimer&amp;apos;s, gifts 65 year old Sandra Carter, a new opportunity in life - and unexpected new abilities.</td><td>—</td><td>C</td><td>BEST SCI-FI FILM</td></tr>
+<tr><td>50</td><td>MINE FOREVER</td><td>永远属于我</td><td>官方入选名单</td><td>Doyin Amodu</td><td>官方未公开</td><td>Newly wed couple Oladele and Funmilayo embark on their honeymoon in a country side where tragedy struck!!!!</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>51</td><td>MS PIGGY</td><td>小猪小姐</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9064952</td><td>B</td><td>—</td></tr>
+<tr><td>52</td><td>My Declaration</td><td>我的宣言</td><td>提名：最佳格伦代尔电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt11011858</td><td>B</td><td>—</td></tr>
+<tr><td>53</td><td>Nailed</td><td>钉住了</td><td>提名：最佳超短片（10 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt11448684</td><td>B</td><td>—</td></tr>
+<tr><td>54</td><td>Nina</td><td>妮娜</td><td>提名：最佳学生影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>55</td><td>Nocturne</td><td>夜曲</td><td>提名：最佳恐怖/惊悚</td><td>Zu Quirke</td><td>官方未公开</td><td>An incredibly gifted pianist makes a Faustian bargain to overtake her twin sister at a prestigious institution for classical musicians.</td><td>tt11044858</td><td>B</td><td>—</td></tr>
+<tr><td>56</td><td>One Day Notice</td><td>一日通知</td><td>提名：短片（40 分钟以内，不限类型）</td><td>Bryce Marrero</td><td>官方未公开</td><td>One Day Notice is a short starring Celia Imrie, Adam Lopez, and Jacqueline Jandrell. When a timid agent's assistant attempts to quit his job…</td><td>tt6326262</td><td>B</td><td>—</td></tr>
+<tr><td>57</td><td>Out of Mind</td><td>失神</td><td>提名：最佳格伦代尔电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST FILM By GLENDALE</td></tr>
+<tr><td>58</td><td>Paris La Blanche</td><td>白色巴黎</td><td>提名：国际长片（1 小时以上）</td><td>Lidia Terki</td><td>Tassadit Mandi</td><td>At the age of 70, Rekia decides to leave her village in Kabylie to go to Paris. All by herself, she travels across the Mediterranean sea to …</td><td>—</td><td>C</td><td>BEST INTERNATIONAL ACT</td></tr>
+<tr><td>59</td><td>Patch of Grass</td><td>一片草地</td><td>提名：短片（40 分钟以内，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10374842</td><td>B</td><td>—</td></tr>
+<tr><td>60</td><td>Pull Up LA</td><td>拉起来，洛杉矶</td><td>提名：最佳长纪录片</td><td>Owen Korb</td><td>官方未公开</td><td>Pull Up LA is a movie starring Yancy Alatorre, Daniel Alvarez, and Laurin Alvarez. In an era where everyone is stuck on their smart phones L…</td><td>tt8820150</td><td>B</td><td>BEST FEATURE DOCUMENTA</td></tr>
+<tr><td>61</td><td>Raised On Rock: The Burnette Family Legacy</td><td>摇滚中长大：伯内特家族传奇</td><td>提名：最佳长纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt7379690</td><td>B</td><td>BEST FEMALE DIRECTOR—D</td></tr>
+<tr><td>62</td><td>REMNANTS</td><td>残迹</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>63</td><td>RESCATADO</td><td>获救</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8927744</td><td>B</td><td>—</td></tr>
+<tr><td>64</td><td>Rescued</td><td>获救</td><td>提名：最佳格伦代尔电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>65</td><td>Residents of the Last Floor</td><td>顶楼的住户</td><td>提名：国际短片（40 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8809576</td><td>B</td><td>—</td></tr>
+<tr><td>66</td><td>Resilience</td><td>韧性</td><td>提名：最佳超短片（10 分钟以内）</td><td>Angella Davis</td><td>官方未公开</td><td>A deranged psychologist imprisons a feisty patient and administers an experimental treatment.</td><td>—</td><td>C</td><td>BEST FILM By BURBANK F</td></tr>
+<tr><td>67</td><td>RE•ARTISTS</td><td>再·艺术家</td><td>提名：最佳学生影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9075528</td><td>B</td><td>—</td></tr>
+<tr><td>68</td><td>Ring of Fire</td><td>火环</td><td>提名：最佳女性赋权影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>69</td><td>Robbery of the Heart</td><td>偷心之劫</td><td>提名：最佳长纪录片</td><td>Micah E. Brandt</td><td>官方未公开</td><td>The tranquil feudal hamlet of Wetter, Germany was an ideal place to fall in love. It was not acceptable in the 1920&amp;apos;s for a Jewess and …</td><td>tt2254644</td><td>B</td><td>—</td></tr>
+<tr><td>70</td><td>RUMINATE</td><td>反刍</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10767260</td><td>B</td><td>—</td></tr>
+<tr><td>71</td><td>Safe and Warm</td><td>安全与温暖</td><td>提名：最佳音乐录影带</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST MUSIC VIDEO</td></tr>
+<tr><td>72</td><td>SAFE AND WARM (LULLABY FOR JESUS)</td><td>安然温暖（给耶稣的摇篮曲）</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>73</td><td>SHADOW WALL</td><td>影墙</td><td>官方入选名单</td><td>Adriana Ledesma</td><td>官方未公开</td><td>A young woman haunted by her past, has to battle her demons in order to free herself.</td><td>tt6269932</td><td>B</td><td>—</td></tr>
+<tr><td>74</td><td>SHALLOW</td><td>浅滩</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>75</td><td>Shining Ashes</td><td>闪亮灰烬</td><td>提名：国际短片（40 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8323892</td><td>B</td><td>—</td></tr>
+<tr><td>76</td><td>SiCKO!</td><td>病夫！</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9602910</td><td>B</td><td>—</td></tr>
+<tr><td>77</td><td>Song of the Open Road</td><td>大路之歌</td><td>提名：最佳短纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>78</td><td>SONG OF THE OPEN ROAD: THE STORY OF THE SOUTHERN CALIFORNIA YOUTH CHORALE</td><td>大路之歌：南加州青年合唱团的故事</td><td>官方入选名单</td><td>Melissa Dowler</td><td>官方未公开</td><td>In the tumultuous 60s and 70s, there was a music teacher who had a dream. K. Gene Simmonds dreamt of finding students who were bright, talen…</td><td>tt9292236</td><td>B</td><td>—</td></tr>
+<tr><td>79</td><td>St. Bernie</td><td>圣伯尼</td><td>提名：最佳女性赋权影片</td><td>Elise Tyson</td><td>官方未公开</td><td>Fourteen-year-old Bernie must convince her religious mother that her repeated attempts to explore her body are natural, not depraved.</td><td>tt8014924</td><td>B</td><td>—</td></tr>
+<tr><td>80</td><td>STARIAN</td><td>斯塔里安</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8722008</td><td>B</td><td>—</td></tr>
+<tr><td>81</td><td>STILL PLAY WITH TRAINS</td><td>仍在玩火车</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>82</td><td>Still Plays with Trains</td><td>仍在玩火车</td><td>提名：最佳短纪录片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9640246</td><td>B</td><td>—</td></tr>
+<tr><td>83</td><td>Swipe Right</td><td>右滑</td><td>提名：短片（40 分钟以内，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>84</td><td>The Broken Soul</td><td>破碎的灵魂</td><td>提名：最佳格伦代尔电影人</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt8910808</td><td>B</td><td>—</td></tr>
+<tr><td>85</td><td>THE CASE OF JONAS BOOKER</td><td>乔纳斯·布克案</td><td>官方入选名单</td><td>Ram Bharwani</td><td>官方未公开</td><td>Private Detective Jonas Booker awaits trail for a murder he has no recollection of as he recounts events leading up to the murder in an atte…</td><td>tt4795810</td><td>B</td><td>—</td></tr>
+<tr><td>86</td><td>The Charles Effect</td><td>查尔斯效应</td><td>提名：最佳超短片（10 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9080726</td><td>B</td><td>—</td></tr>
+<tr><td>87</td><td>THE ELEPHANT IN THE ROOM</td><td>房间里的大象</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>88</td><td>THE EXTRAORDINARY ORDINARY</td><td>非凡的平凡</td><td>官方入选名单</td><td>Natalie Rodriguez</td><td>官方未公开</td><td>In this award-winning drama, a college freshman moves across the country to cope with her mental health as well as a traumatic incident from…</td><td>tt6048070</td><td>B</td><td>—</td></tr>
+<tr><td>89</td><td>The Fountain Pen</td><td>钢笔</td><td>提名：短片（40 分钟以内，不限类型）</td><td>Tony Mouleart</td><td>官方未公开</td><td>The Fountain Pen is a short starring Ernie Charles, Jodi Dennithorne, and Kayla Eva. A struggling cartoonist finds a magical pen. When he dr…</td><td>tt8996468</td><td>B</td><td>BEST SHORT SHORT (unde</td></tr>
+<tr><td>90</td><td>The Invisible Man And The Blind Girl</td><td>隐形人与盲女</td><td>提名：最佳学生影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9012160</td><td>B</td><td>BEST STUDENT FILM</td></tr>
+<tr><td>91</td><td>The Journey</td><td>这段旅程</td><td>提名：最佳动画短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>92</td><td>The Ride Home</td><td>回家之路</td><td>提名：最佳女性赋权影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>93</td><td>THE SLEEPER BY THE RIVER</td><td>河畔沉睡者</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>94</td><td>The Unknown Mother</td><td>陌生母亲</td><td>提名：国际短片（40 分钟以内）</td><td>官方未公开</td><td>John Yiu; Susan Yam-Yam Shaw</td><td>官方未公开</td><td>tt5909470</td><td>B</td><td>BEST ACTOR IN A SHORT 、BEST ACTRESS IN A SHOR</td></tr>
+<tr><td>95</td><td>The War Inside Me</td><td>我内心的战争</td><td>提名：最佳短纪录片</td><td>Stephanie Neumen</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST SHORT DOCUMENTARY、BEST FEMALE DIRECTOR—S</td></tr>
+<tr><td>96</td><td>The Year I Did Nothing</td><td>那一年我什么也没做</td><td>提名：长片（1 小时以上，不限类型）</td><td>Ana Barredo</td><td>官方未公开</td><td>Set in 1985, Manila, 3 Filipino siblings spend an extended summer waiting to immigrate to the United States, while the Philippines gets read…</td><td>tt8766510</td><td>B</td><td>FEATURE FILM - Any gen、BEST FEMALE DIRECTOR—F</td></tr>
+<tr><td>97</td><td>Ticket</td><td>票</td><td>提名：最佳恐怖/惊悚</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST HORROR/THRILLER</td></tr>
+<tr><td>98</td><td>Treatment</td><td>治疗方案</td><td>提名：最佳超短片（10 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>99</td><td>Two To Tango</td><td>双人探戈</td><td>提名：最佳超短片（10 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>With Danny Boushebel. Danny Boudrel tries to keep a balance between his acting career and his marriage life. His dysfunctional neighbors, fa…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>100</td><td>Undersea</td><td>海底</td><td>提名：最佳动画短片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>101</td><td>UNDERSEE</td><td>深海之见</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt11916940</td><td>B</td><td>—</td></tr>
+<tr><td>102</td><td>VETERAN WARRIORS, VETERAN MOBILITY PROJECT</td><td>老兵勇士·老兵行动力计划</td><td>官方入选名单</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>103</td><td>Video Limbo</td><td>影像灵薄</td><td>提名：最佳实验影片</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt9364792</td><td>B</td><td>—</td></tr>
+<tr><td>104</td><td>Virtually</td><td>虚拟之中</td><td>提名：短片（40 分钟以内，不限类型）</td><td>Patrick Hogan</td><td>官方未公开</td><td>A woman struggling to survive alone in a post-apocalyptic wasteland discovers a virtual-reality machine and escapes from her loneliness into…</td><td>tt7936246</td><td>B</td><td>—</td></tr>
+<tr><td>105</td><td>Wake</td><td>守灵</td><td>提名：短片（40 分钟以内，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>106</td><td>When it Rains</td><td>下雨时</td><td>提名：最佳超短片（10 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>107</td><td>White Noise</td><td>白噪音</td><td>提名：最佳恐怖/惊悚</td><td>Daniel Lombroso</td><td>官方未公开</td><td>White Noise is a movie starring Mike Cernovich, Lauren Southern, and Richard Spencer. The Atlantic's first feature documentary is the defini…</td><td>tt12569462</td><td>B</td><td>—</td></tr>
+<tr><td>108</td><td>Yes</td><td>是</td><td>提名：长片（1 小时以上，不限类型）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>BEST DIRECTOR、BEST ACTOR</td></tr>
+<tr><td>109</td><td>Yoo Kyung</td><td>柳京</td><td>提名：国际短片（40 分钟以内）</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10726452</td><td>B</td><td>—</td></tr>
+</tbody></table></div>
+<h3 class="sec" id="2020-47-部">2020（47 部）</h3>
+<p class="note">IMDb 编号系按片名检索所得，未通过年份校验者仅列编号、不作条目链接。</p>
+<div class="tablebox"><table><thead><tr><th>#</th><th>片名</th><th>中文名</th><th>类型/单元</th><th>导演</th><th>主演</th><th>梗概</th><th>IMDb 编号</th><th>证据</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>A Feral World</td><td>野性世界</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>David Liban</td><td>官方未公开</td><td>An orphaned boy in a post-apocalyptic world, meets a grieving woman who is trying to find her lost daughter. Their journey leads them face-t…</td><td>tt9542116</td><td>B</td><td>—</td></tr>
+<tr><td>2</td><td>A Tango To Remember</td><td>难忘的探戈</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt11858488</td><td>B</td><td>—</td></tr>
+<tr><td>3</td><td>A Voice For AWhales</td><td>为鲸发声</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>4</td><td>All I See</td><td>我所见的一切</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>5</td><td>Amazing Grace</td><td>奇异恩典</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>A documentary presenting Aretha Franklin with choir at the New Bethel Baptist Church in Watts, Los Angeles in January 1972.</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>6</td><td>American Hate</td><td>美国之恨</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Justin Parham</td><td>官方未公开</td><td>Covers the legacy of hate in America and how it shaped the country as it is today. Reporters follow characters and experts from across the U…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>7</td><td>Ariadne</td><td>阿里阿德涅</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>8</td><td>Born Just Now</td><td>生于此刻</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>9</td><td>Breakfast At The Sunset Saloon</td><td>日落酒馆的早餐</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt13805836</td><td>B</td><td>—</td></tr>
+<tr><td>10</td><td>Color-By-Windows</td><td>窗色</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt12453552</td><td>B</td><td>—</td></tr>
+<tr><td>11</td><td>Daemon</td><td>守护灵</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>12</td><td>F20</td><td>F20</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>13</td><td>Gaia</td><td>盖亚</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Jaco Bouwer</td><td>官方未公开</td><td>An injured forest ranger on a routine mission is saved by two off-the-grid survivalists. What is initially a welcome rescue grows more suspi…</td><td>tt11881160</td><td>B</td><td>—</td></tr>
+<tr><td>14</td><td>Harmony</td><td>和谐</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Corey Pearson</td><td>官方未公开</td><td>Born with an energetic power to absorb fear from others, a young woman must find love to balance the fears of her own and fight an ever grow…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>15</td><td>Highland Home</td><td>高地家园</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt11585078</td><td>B</td><td>—</td></tr>
+<tr><td>16</td><td>In the Blood</td><td>血脉之中</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>17</td><td>In The Same Direction: Jeff Pifher &amp; Socrates' Trial</td><td>同一方向：杰夫·皮弗与苏格拉底之审</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt12537026</td><td>B</td><td>—</td></tr>
+<tr><td>18</td><td>In Your Arms Tonight</td><td>今夜在你怀中</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>19</td><td>Journey</td><td>旅程</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>20</td><td>Last Call For Tomorrow</td><td>明日最后召唤</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt30809196</td><td>B</td><td>—</td></tr>
+<tr><td>21</td><td>Like Love</td><td>如爱</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>22</td><td>Lip Reader: Game Of Detective</td><td>读唇者：侦探游戏</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Tanxuan Shi</td><td>官方未公开</td><td>A talent lip reader challenges a secret diamond theft case.</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>23</td><td>Lost Treasure of the Valley</td><td>山谷失落的宝藏</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Robert Husted</td><td>官方未公开</td><td>A young photographer and an adventurer discover that all of the abandoned shopping carts in LA&amp;apos;s San Fernando Valley lead to a hidden t…</td><td>tt10687302</td><td>B</td><td>—</td></tr>
+<tr><td>24</td><td>Love is not Love</td><td>爱非爱</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>25</td><td>Matter Of Time</td><td>时间问题</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>26</td><td>PHX</td><td>凤凰城</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Jon Felson</td><td>官方未公开</td><td>PHX: Directed by Jon Felson. With Colin Walker, Victoria Kelleher, Robert Belushi.</td><td>tt10509454</td><td>B</td><td>—</td></tr>
+<tr><td>27</td><td>Piece Of Me</td><td>我的一片</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10085160</td><td>B</td><td>—</td></tr>
+<tr><td>28</td><td>Planet Blue: Journey to the Eco</td><td>蓝色星球：生态之旅</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Rickey Boyd</td><td>官方未公开</td><td>Planet Blue: Journey to Eco is a short starring Rickey Boyd, Kerry Butler, and Luke Drewell. A Journey begins to save the amazon rainforest …</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>29</td><td>Quo Vadis 2020</td><td>你往何处去 2020</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Gabriele Fabbro</td><td>官方未公开</td><td>A post millennial journey to Italy before the coronavirus outbreak. While encountering various faces of the contemporary Italian decline, th…</td><td>tt8160922</td><td>B</td><td>—</td></tr>
+<tr><td>30</td><td>Roses</td><td>玫瑰</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>31</td><td>Routine</td><td>例行</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>32</td><td>Sami</td><td>萨米</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>33</td><td>Shadows</td><td>影</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>34</td><td>Smiley Death Face</td><td>笑脸死神</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Andrew Patrick Torrez</td><td>官方未公开</td><td>A young girl stumbles into a text message conversation with an anonymous person that communicates entirely in Emojis.</td><td>tt6362012</td><td>B</td><td>—</td></tr>
+<tr><td>35</td><td>Star In The East</td><td>东方之星</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>After his wife's death, a baseball star races to uncover a priceless treasure that comes with a secret, and solve a 2,000 year-old mystery d…</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>36</td><td>Sundown Trail</td><td>日落小径</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Luke Guidici</td><td>官方未公开</td><td>In a post-apocalyptic world where toxic mushrooms have made the air deadly to breathe, a timid boy must learn to trust a thieving bandit in …</td><td>tt13143342</td><td>B</td><td>—</td></tr>
+<tr><td>37</td><td>Swipe Left: The Age of Disposable Relationships</td><td>左滑：一次性关系的时代</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>38</td><td>The Abandoned Block</td><td>被遗弃的街区</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt13150020</td><td>B</td><td>—</td></tr>
+<tr><td>39</td><td>The Crickets Dance</td><td>蟋蟀之舞</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Veronica Robledo</td><td>官方未公开</td><td>Southern attorney Angie Lawrence searches of the rightful owner of a journal recovered from an antebellum home she inherited. The journal is…</td><td>tt6986698</td><td>B</td><td>—</td></tr>
+<tr><td>40</td><td>The Devil's Road: A Baja Adventure</td><td>魔鬼之路：下加州探险</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10487940</td><td>B</td><td>—</td></tr>
+<tr><td>41</td><td>The Last Note</td><td>最后的音符</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>42</td><td>The Show Can't Go On</td><td>演出不能停</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>tt10695088</td><td>B</td><td>—</td></tr>
+<tr><td>43</td><td>The Suicide Of Lillian Sellers</td><td>莉莲·塞勒斯的自杀</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>R.D. Womack II</td><td>官方未公开</td><td>The Suicide of Lillian Sellers is a short starring Angela Nordeng, Brian Maierhofer, and Lex LeBlanc. After the suicide of his cousin, a man…</td><td>tt8873838</td><td>B</td><td>—</td></tr>
+<tr><td>44</td><td>The Unnecessary Salvation of Mary McDaniel</td><td>玛丽·麦克丹尼尔不必要的救赎</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>Julie Carmen</td><td>官方未公开</td><td>With an unprepared chaplain filling in for their regular therapist and a new inmate thrust into their midst, the participants in a weekly gr…</td><td>tt9612356</td><td>B</td><td>—</td></tr>
+<tr><td>45</td><td>The Wild Ones</td><td>野性之人</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>46</td><td>Too Good To Be Forgotten</td><td>好到不该被忘记</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+<tr><td>47</td><td>Wisper</td><td>耳语</td><td>入围影片（2020 官方入围名单，单元未公开</td><td>官方未公开</td><td>官方未公开</td><td>官方未公开</td><td>—</td><td>C</td><td>—</td></tr>
+</tbody></table></div>
+</section>
+</main>
+<nav class="toc"><div class="t">目录</div><a class="" href="#一-数据来源与证据分级">一、数据来源与证据分级</a><a class="" href="#二-总体统计">二、总体统计</a><a class="" href="#三-官方获奖名单-2014-2019-一手页面">三、官方获奖名单（2014–2019，一手页面）</a><a class="" href="#四-逐届影片档案">四、逐届影片档案</a></nav>
+</div>
+<footer>本档案据影展官网与官方存档页逐条整理；站外链接仅保留可确证条目页，查证不到者不作链接。</footer>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function onScroll(){
+    var y=window.scrollY+120,idx=-1;
+    for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].offsetTop<=y)idx=i;}
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body></html>

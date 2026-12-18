@@ -1,0 +1,1562 @@
+{
+ "y2016_mgn": [
+  {
+   "film": "30 Seats Sugar!",
+   "cat": "Feature Film",
+   "dur": "1:21:00",
+   "block": "Block ON1: 8pm - 10pm Crawdad Bulgar Music Video 0:04:43"
+  },
+  {
+   "film": "30 Seats The Pitch",
+   "cat": "Student Film",
+   "dur": "0:23:00",
+   "block": "Block A1: 6pm - 8pm Scamps & Goons Short Film 0:19:49"
+  },
+  {
+   "film": "Rose Garden",
+   "cat": "Student Film",
+   "dur": "0:13:15",
+   "block": "Block A1: 6pm - 8pm Scamps & Goons Short Film 0:19:49"
+  },
+  {
+   "film": "Two Steps Away",
+   "cat": "Student Film",
+   "dur": "0:08:05",
+   "block": "Block A1: 6pm - 8pm Scamps & Goons Short Film 0:19:49"
+  },
+  {
+   "film": "The Old Man and The Pears",
+   "cat": "Animation",
+   "dur": "0:05:01",
+   "block": "Block A1: 6pm - 8pm Scamps & Goons Short Film 0:19:49"
+  },
+  {
+   "film": "The Adventures of Lucy",
+   "cat": "Student Film",
+   "dur": "0:15:00",
+   "block": "Block A1: 6pm - 8pm Scamps & Goons Short Film 0:19:49"
+  },
+  {
+   "film": "30 seats A New York Love Story",
+   "cat": "Short Film",
+   "dur": "0:06:00",
+   "block": "Block A2: 8pm-10pm The Book of Living & Dying Student Film 0:12:35"
+  },
+  {
+   "film": "Blazing Saddles",
+   "cat": "Short Film",
+   "dur": "0:11:32",
+   "block": "Block A2: 8pm-10pm The Book of Living & Dying Student Film 0:12:35"
+  },
+  {
+   "film": "Julia",
+   "cat": "Student Film",
+   "dur": "0:09:22",
+   "block": "Block A2: 8pm-10pm The Book of Living & Dying Student Film 0:12:35"
+  },
+  {
+   "film": "LA Secret Spots: Newcomb's Ranch",
+   "cat": "Documentary",
+   "dur": "0:10:45",
+   "block": "Block A2: 8pm-10pm The Book of Living & Dying Student Film 0:12:35"
+  },
+  {
+   "film": "Curly Documentary 0:49:37Curly",
+   "cat": "Documentary",
+   "dur": "0:49:37",
+   "block": "Block A2: 8pm-10pm The Book of Living & Dying Student Film 0:12:35"
+  },
+  {
+   "film": "My Dad Didn't Believe In Heaven",
+   "cat": "Short Film",
+   "dur": "0:10:00",
+   "block": "Block A2: 8pm-10pm The Book of Living & Dying Student Film 0:12:35"
+  },
+  {
+   "film": "30 Seats Arts & Crafts",
+   "cat": "Short Film",
+   "dur": "0:05:28",
+   "block": "Block A3: 10pm-12am Rag Doll Short Film 0:09:16"
+  },
+  {
+   "film": "May I Die",
+   "cat": "Short Film",
+   "dur": "0:14:45",
+   "block": "Block A3: 10pm-12am Rag Doll Short Film 0:09:16"
+  },
+  {
+   "film": "Cut Me a Little More",
+   "cat": "Short Film",
+   "dur": "0:13:03",
+   "block": "Block A3: 10pm-12am Rag Doll Short Film 0:09:16"
+  },
+  {
+   "film": "Oct 23rd",
+   "cat": "Short Film",
+   "dur": "0:10:00",
+   "block": "Block A3: 10pm-12am Rag Doll Short Film 0:09:16"
+  },
+  {
+   "film": "Bloody Donny's Fingers",
+   "cat": "Student Film",
+   "dur": "0:18:00",
+   "block": "Block A3: 10pm-12am Rag Doll Short Film 0:09:16"
+  },
+  {
+   "film": "Bloody Luck",
+   "cat": "Short Film",
+   "dur": "0:13:01",
+   "block": "Block A3: 10pm-12am Rag Doll Short Film 0:09:16"
+  },
+  {
+   "film": "Dreamalities Experimental",
+   "cat": "",
+   "dur": "0:19:30",
+   "block": "Block A3: 10pm-12am Rag Doll Short Film 0:09:16"
+  },
+  {
+   "film": "30 Seats Vintage Glorious Glendale",
+   "cat": "Documentary",
+   "dur": "1:59:01",
+   "block": "Block B1A: 7:00pm - 9:30pm Thomas Salonga Showcase Short Shorts 0:30:00"
+  },
+  {
+   "film": "100 Seats LIMBO",
+   "cat": "Short Film",
+   "dur": "0:08:20",
+   "block": "Block X1: 8pm-10pm The Remake Feature Film 1:36:55"
+  },
+  {
+   "film": "30 Seats Coming to Terms Student Film Short",
+   "cat": "",
+   "dur": "0:12:07",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "Echo",
+   "cat": "Short Film",
+   "dur": "0:12:38",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "The OCD Student Film Short",
+   "cat": "",
+   "dur": "0:14:09",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "Apartar Student Film Short",
+   "cat": "",
+   "dur": "0:14:11",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "The Advance Student Film Short",
+   "cat": "",
+   "dur": "0:04:58",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "Crawdad Bulgar Music Video 0:04:43Crawdad Bulgar",
+   "cat": "Music Video",
+   "dur": "0:04:43",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "That's Opportunity Knocking",
+   "cat": "Short Film",
+   "dur": "0:22:01",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "Oprima Numero Dos",
+   "cat": "Short Film",
+   "dur": "0:03:30",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "Goodbye at the End of the World",
+   "cat": "Music Video",
+   "dur": "0:04:22",
+   "block": "Block B3: 10pm-12am Coming to Terms Trailer Student Film 0:01:17"
+  },
+  {
+   "film": "100 Seats UnSlut: A Documentary Film",
+   "cat": "Documentary",
+   "dur": "0:38:08",
+   "block": "Block X2: 2pm - 4pm Guadalupe: The Miracle and the MessageDocumentary 0:58:30"
+  },
+  {
+   "film": "30 Seats Cradle Short Film 0:11:0030 Seats Cradle",
+   "cat": "Short Film",
+   "dur": "0:11:00",
+   "block": "Block C4: 10pm - 12am Flight Fright Short Film 0:06:55"
+  },
+  {
+   "film": "KEOMA / BLACK",
+   "cat": "Music Video",
+   "dur": "0:04:30",
+   "block": "Block C4: 10pm - 12am Flight Fright Short Film 0:06:55"
+  },
+  {
+   "film": "Yaaro Aval International",
+   "cat": "Short Film",
+   "dur": "0:24:55",
+   "block": "Block C4: 10pm - 12am Flight Fright Short Film 0:06:55"
+  },
+  {
+   "film": "Sex Toy",
+   "cat": "Short Film",
+   "dur": "0:08:12",
+   "block": "Block C4: 10pm - 12am Flight Fright Short Film 0:06:55"
+  },
+  {
+   "film": "Day In The Life: Sleeper Agent",
+   "cat": "Short Shorts",
+   "dur": "0:05:54",
+   "block": "Block C4: 10pm - 12am Flight Fright Short Film 0:06:55"
+  },
+  {
+   "film": "Havresc: Stand On Courage",
+   "cat": "Documentary",
+   "dur": "0:35:00",
+   "block": "Block C4: 10pm - 12am Flight Fright Short Film 0:06:55"
+  },
+  {
+   "film": "30 Seats Duhkha",
+   "cat": "Animation",
+   "dur": "0:03:45",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "Agrinoui",
+   "cat": "Animation",
+   "dur": "0:19:40",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "Notorious Corn",
+   "cat": "Animation",
+   "dur": "0:01:15",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "Trace",
+   "cat": "Animation",
+   "dur": "0:04:08",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "The Sweetwater Seas in 100 Words",
+   "cat": "Short Shorts",
+   "dur": "0:02:07",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "8 Steps to I Love You International",
+   "cat": "Short Film",
+   "dur": "0:07:39",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "Lucky Star",
+   "cat": "Student Film",
+   "dur": "0:18:22",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "Eclipse",
+   "cat": "Short Film",
+   "dur": "0:13:31",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "A Dance in the Green Garden",
+   "cat": "Short Shorts",
+   "dur": "0:07:55",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "Interrumpere",
+   "cat": "Short Shorts",
+   "dur": "0:04:53",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "The Red Rose of Spring International",
+   "cat": "Short Film",
+   "dur": "0:11:08",
+   "block": "Block D1: 2pm - 4pm The Trophy Man Animation 0:03:09"
+  },
+  {
+   "film": "100 Seats A Capella",
+   "cat": "Web Series",
+   "dur": "0:06:32",
+   "block": "Block X5: 5pm - 7pm"
+  },
+  {
+   "film": "Breaking Legs",
+   "cat": "Feature Film",
+   "dur": "1:38:00",
+   "block": "Block X5: 5pm - 7pm"
+  },
+  {
+   "film": "30 Seats At the End of the Line",
+   "cat": "Music Video",
+   "dur": "0:05:00",
+   "block": "Block D2: 4pm - 6pm After the Storm Experimental 0:06:45Block D2: 4pm - 6pm After the Storm Experimental 0:06:45"
+  },
+  {
+   "film": "Vanishing Borders",
+   "cat": "Documentary",
+   "dur": "1:30:40",
+   "block": "Block D2: 4pm - 6pm After the Storm Experimental 0:06:45Block D2: 4pm - 6pm After the Storm Experimental 0:06:45"
+  },
+  {
+   "film": "30 Seats Choice In Quantum",
+   "cat": "Short Film",
+   "dur": "0:17:05",
+   "block": "Block D3: 6pm - 8pm Umishu Short Film 0:15:00"
+  },
+  {
+   "film": "Cold",
+   "cat": "Short Film",
+   "dur": "0:10:54",
+   "block": "Block D3: 6pm - 8pm Umishu Short Film 0:15:00"
+  },
+  {
+   "film": "Anniversary",
+   "cat": "Short Film",
+   "dur": "0:05:55",
+   "block": "Block D3: 6pm - 8pm Umishu Short Film 0:15:00"
+  },
+  {
+   "film": "Back",
+   "cat": "Short Film",
+   "dur": "0:19:00",
+   "block": "Block D3: 6pm - 8pm Umishu Short Film 0:15:00"
+  },
+  {
+   "film": "Theory of Passion",
+   "cat": "Short Short",
+   "dur": "0:06:00",
+   "block": "Block D3: 6pm - 8pm Umishu Short Film 0:15:00"
+  },
+  {
+   "film": "The Redeemers",
+   "cat": "Short Film",
+   "dur": "0:20:00",
+   "block": "Block D3: 6pm - 8pm Umishu Short Film 0:15:00"
+  },
+  {
+   "film": "30 Seats The Call",
+   "cat": "Short Film",
+   "dur": "0:20:00",
+   "block": "Block D5: 10pm - 12am Jasmine Feature Film 1:20:00"
+  },
+  {
+   "film": "30 Seats South Bureau Homicide",
+   "cat": "Documentary",
+   "dur": "1:18:00",
+   "block": "Block E2: 8pm - 10pm To Be Delivered Short Film 0:16:44"
+  },
+  {
+   "film": "30 Seats Saving Dreams International",
+   "cat": "Feature Film",
+   "dur": "1:34:00",
+   "block": "Block E3: 10pm - 12am Saving Dreams Official Movie Trailer Trailer 0:02:08"
+  },
+  {
+   "film": "30 Seats Blue Apples",
+   "cat": "Short Shorts",
+   "dur": "0:06:34",
+   "block": "Block F1: 6pm - 8pm A King's Betrayal Short Film 0:08:27"
+  },
+  {
+   "film": "Tevanik International Feature Film1:21:00Tevanik International",
+   "cat": "Feature Film",
+   "dur": "1:21:00",
+   "block": "Block F1: 6pm - 8pm A King's Betrayal Short Film 0:08:27"
+  },
+  {
+   "film": "30 Seats Our Last Stand",
+   "cat": "Documentary",
+   "dur": "0:58:00",
+   "block": "Block F2: 8pm - 10pm The Other Side of Home Documentary 0:40:00"
+  },
+  {
+   "film": "30 Seats Break, Blow, Burn Experimental Film",
+   "cat": "",
+   "dur": "1:17:51",
+   "block": "Block F3: 10pm - 12am Little Star Short Film 0:18:36"
+  },
+  {
+   "film": "30 Seats Lunch Time!",
+   "cat": "Short Film",
+   "dur": "0:12:01",
+   "block": "Block G2: 2pm - 4pm Thank You Rebbe Short Film 0:13:57"
+  },
+  {
+   "film": "I Will Rise",
+   "cat": "Music Video",
+   "dur": "0:04:30",
+   "block": "Block G2: 2pm - 4pm Thank You Rebbe Short Film 0:13:57"
+  },
+  {
+   "film": "The Last Tear",
+   "cat": "Documentary",
+   "dur": "0:53:00",
+   "block": "Block G2: 2pm - 4pm Thank You Rebbe Short Film 0:13:57"
+  },
+  {
+   "film": "Me3",
+   "cat": "Short Film",
+   "dur": "0:16:56",
+   "block": "Block G2: 2pm - 4pm Thank You Rebbe Short Film 0:13:57"
+  },
+  {
+   "film": "30 Seats The New Sexy",
+   "cat": "Short Shorts",
+   "dur": "0:06:59",
+   "block": "Block G3: 4pm - 6pm"
+  },
+  {
+   "film": "The Chase",
+   "cat": "Short Shorts",
+   "dur": "0:05:15",
+   "block": "Block G3: 4pm - 6pm"
+  },
+  {
+   "film": "Choice In Quantum",
+   "cat": "Short Film",
+   "dur": "0:17:05",
+   "block": "Block G3: 4pm - 6pm"
+  },
+  {
+   "film": "PLUG",
+   "cat": "Short Film",
+   "dur": "0:16:21",
+   "block": "Block G3: 4pm - 6pm"
+  },
+  {
+   "film": "Finding Fortune",
+   "cat": "Feature Film",
+   "dur": "0:47:22",
+   "block": "Block G3: 4pm - 6pm"
+  }
+ ],
+ "y2016_pacific": [
+  {
+   "film": "Rock N' Roll Island",
+   "cat": "Documentary",
+   "dur": "0:31:59",
+   "block": "Block P2: 5:30pm - 7:30pm Guadalupe: The Miracle and the Message Documentary 0:58:30"
+  },
+  {
+   "film": "Miss Beverly Hills Ghost Episodes 1-6",
+   "cat": "Web Series",
+   "dur": "0:30:00",
+   "block": "Block P3: 7:30pm - 9:30pm Faux Show Web Series 0:49:00"
+  },
+  {
+   "film": "The New Sexy",
+   "cat": "Short Shorts",
+   "dur": "0:06:59",
+   "block": "Block P3: 7:30pm - 9:30pm Faux Show Web Series 0:49:00"
+  },
+  {
+   "film": "Eden of Three",
+   "cat": "Short Film",
+   "dur": "0:14:44",
+   "block": "Block P3: 7:30pm - 9:30pm Faux Show Web Series 0:49:00"
+  },
+  {
+   "film": "Index Funds: The 12-Step Recovery Program for Active Investors",
+   "cat": "Documentary",
+   "dur": "1:12:00",
+   "block": "Block P5: 3pm - 5pm Seeking Valentina Short Film 0:20:29"
+  },
+  {
+   "film": "Aveline",
+   "cat": "Short Shorts",
+   "dur": "0:02:19",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "Bernie and Rebecca",
+   "cat": "Short Film",
+   "dur": "0:14:55",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "Back Where She Came From",
+   "cat": "Short Film",
+   "dur": "0:09:49",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "Short Term",
+   "cat": "Student Film",
+   "dur": "0:17:04",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "PLUG",
+   "cat": "Short Film",
+   "dur": "0:16:21",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "Stuck In Time",
+   "cat": "Short Shorts",
+   "dur": "0:05:39",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "To Be Delivered",
+   "cat": "Short Film",
+   "dur": "0:16:44",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "Through the Rocky Southwest",
+   "cat": "Student Film",
+   "dur": "0:05:05",
+   "block": "Block P6: 5:30pm - 7:30pm"
+  },
+  {
+   "film": "The Remake",
+   "cat": "Feature Film",
+   "dur": "1:36:55",
+   "block": "Block P7: 7:30pm - 9:30pm Extraction Short Short 0:06:46"
+  },
+  {
+   "film": "Synapse Trailer",
+   "cat": "",
+   "dur": "0:01:46",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "Next",
+   "cat": "Short Film",
+   "dur": "0:06:28",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "Karmic",
+   "cat": "Short Film",
+   "dur": "0:10:30",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "Bedtime",
+   "cat": "Short Shorts",
+   "dur": "0:03:13",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "Cradle",
+   "cat": "Short Film",
+   "dur": "0:11:00",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "Essential Tremors",
+   "cat": "Short Film",
+   "dur": "0:11:00",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "The Call",
+   "cat": "Short Film",
+   "dur": "0:20:00",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "Dreamalities Experimental",
+   "cat": "",
+   "dur": "0:19:30",
+   "block": "Block P8: 10pm - 12am Nevus Student Film 0:08:40"
+  },
+  {
+   "film": "Everything",
+   "cat": "Short Film",
+   "dur": "0:15:54",
+   "block": "Block P11: 4pm - 6pm Find Me Feature Film 1:22:51"
+  }
+ ],
+ "y2017_pacific": [
+  {
+   "film": "Crows Of The Desert - A Hero's Journey through the Armenian Genocide",
+   "cat": "Documentary",
+   "dur": "1:00:00",
+   "block": "Block PT1: 6pm - 8pm"
+  },
+  {
+   "film": "Q&A - Crows of the Desert",
+   "cat": "",
+   "dur": "0:30:00",
+   "block": "Block PT1: 6pm - 8pm"
+  },
+  {
+   "film": "Uncanny Valley",
+   "cat": "Animation",
+   "dur": "0:01:30",
+   "block": "Block PT2: 8pm-10pm"
+  },
+  {
+   "film": "Letters from Alcatraz Drama, Period",
+   "cat": "",
+   "dur": "0:19:36",
+   "block": "Block PT2: 8pm-10pm"
+  },
+  {
+   "film": "Repairations! Musical, Drama",
+   "cat": "",
+   "dur": "0:14:07",
+   "block": "Block PT2: 8pm-10pm"
+  },
+  {
+   "film": "Waterfall",
+   "cat": "International",
+   "dur": "0:04:09",
+   "block": "Block PT2: 8pm-10pm"
+  },
+  {
+   "film": "Kinesthesia Drama, Romance",
+   "cat": "",
+   "dur": "0:17:54",
+   "block": "Block PT2: 8pm-10pm"
+  },
+  {
+   "film": "Tale of the Kite Family, Drama, Sci-Fi, Fantasy",
+   "cat": "",
+   "dur": "0:29:55",
+   "block": "Block PT2: 8pm-10pm"
+  },
+  {
+   "film": "Spaceman Comedy, Drama",
+   "cat": "",
+   "dur": "0:18:43",
+   "block": "Block PT2: 8pm-10pm"
+  },
+  {
+   "film": "Sci-Fi Thriller Nano Drama, Thriller, Sci-Fi, Crime, Film-Noir",
+   "cat": "",
+   "dur": "0:16:05",
+   "block": "Block PT3: 10pm-12am"
+  },
+  {
+   "film": "Occupants Sci-Fi, Horror, Thriller, Found Footage",
+   "cat": "",
+   "dur": "1:20:35",
+   "block": "Block PT3: 10pm-12am"
+  },
+  {
+   "film": "Million Loves in Me Million Loves in Me Feature, Comedy, Drama",
+   "cat": "",
+   "dur": "1:49:24",
+   "block": "Block PT4: 6pm - 8pm"
+  },
+  {
+   "film": "Bride from Vegas Q&A - Bride From Vegas",
+   "cat": "",
+   "dur": "0:25:00",
+   "block": "Block PT5: 8pm-10pm The Bride From Vegas Feature, Comedy/Romance 1:20:00"
+  },
+  {
+   "film": "Creak Horror",
+   "cat": "",
+   "dur": "0:07:22",
+   "block": "Block PT6: 10pm-12am"
+  },
+  {
+   "film": "The Humble Assessment Experimental Film",
+   "cat": "",
+   "dur": "0:41:50",
+   "block": "Block PT6: 10pm-12am"
+  },
+  {
+   "film": "Rosie, Oh Drama, Women, Thriller, Student",
+   "cat": "",
+   "dur": "0:08:32",
+   "block": "Block PT6: 10pm-12am"
+  },
+  {
+   "film": "Answer Me Horror, Thriller, Mystery",
+   "cat": "",
+   "dur": "0:13:02",
+   "block": "Block PT6: 10pm-12am"
+  },
+  {
+   "film": "Trying to F***: A Modern Day Romance Comedy, Musical",
+   "cat": "",
+   "dur": "0:15:00",
+   "block": "Block PT6: 10pm-12am"
+  },
+  {
+   "film": "Q & A",
+   "cat": "",
+   "dur": "0:20:00",
+   "block": "Block PT6: 10pm-12am"
+  },
+  {
+   "film": "Mustard Quest",
+   "cat": "Animation",
+   "dur": "0:02:03",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "Anima Dea",
+   "cat": "Student Film",
+   "dur": "0:03:27",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "A Winter's Jazz Fantasy",
+   "cat": "Music Video",
+   "dur": "0:05:23",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "Giselle Dance, Short, Music, Narrative",
+   "cat": "",
+   "dur": "0:20:00",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "Sparkle Drama, African American, Student",
+   "cat": "",
+   "dur": "0:08:17",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "Epiphany Now! Television, Web / New Media",
+   "cat": "",
+   "dur": "0:09:25",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "Ophelia",
+   "cat": "Music Video",
+   "dur": "0:04:14",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:18:00",
+   "block": "Block PT7: 6pm - 7:10pm"
+  },
+  {
+   "film": "Czech Mate on Ice Drama",
+   "cat": "",
+   "dur": "0:21:28",
+   "block": "Block PT7a: 7:20pm - 7:50pm"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:08:00",
+   "block": "Block PT7a: 7:20pm - 7:50pm"
+  },
+  {
+   "film": "Paula and Jeff Delightful",
+   "cat": "Music Video",
+   "dur": "0:04:44",
+   "block": "Block PT8: 8pm-10pm"
+  },
+  {
+   "film": "Paula and Jeff Comedy, Drama, Romance",
+   "cat": "",
+   "dur": "1:33:16",
+   "block": "Block PT8: 8pm-10pm"
+  },
+  {
+   "film": "Q&A - Paula and Jeff",
+   "cat": "",
+   "dur": "0:15:00",
+   "block": "Block PT8: 8pm-10pm"
+  },
+  {
+   "film": "Drama with Edge Vicious Drama",
+   "cat": "",
+   "dur": "0:19:45",
+   "block": "Block PT9: 10pm-12am"
+  },
+  {
+   "film": "The Man with an Axe Drama",
+   "cat": "",
+   "dur": "0:24:58",
+   "block": "Block PT9: 10pm-12am"
+  },
+  {
+   "film": "His/Hers Comedy, Drama",
+   "cat": "",
+   "dur": "0:11:55",
+   "block": "Block PT9: 10pm-12am"
+  },
+  {
+   "film": "The King in the Ring Drama",
+   "cat": "",
+   "dur": "0:10:38",
+   "block": "Block PT9: 10pm-12am"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:25:00",
+   "block": "Block PT9: 10pm-12am"
+  },
+  {
+   "film": "We Are Egyptian Armenians",
+   "cat": "Documentary",
+   "dur": "1:28:52",
+   "block": "Block PT10: 6pm - 8pm"
+  },
+  {
+   "film": "Surreal and Cerebral Dark Block Antecedent Short, Thriller",
+   "cat": "",
+   "dur": "0:03:34",
+   "block": "Block PT11: 8pm-10pm"
+  },
+  {
+   "film": "Id Short, Drama, Crime",
+   "cat": "",
+   "dur": "0:18:19",
+   "block": "Block PT11: 8pm-10pm"
+  },
+  {
+   "film": "New Mexico Whiptail Short, Sci-fi, Drama",
+   "cat": "",
+   "dur": "0:04:09",
+   "block": "Block PT11: 8pm-10pm"
+  },
+  {
+   "film": "Amercon Short, Sci-Fi",
+   "cat": "",
+   "dur": "0:12:20",
+   "block": "Block PT11: 8pm-10pm"
+  },
+  {
+   "film": "Under Water: Dive Deep Short, Drama",
+   "cat": "",
+   "dur": "0:17:00",
+   "block": "Block PT11: 8pm-10pm"
+  },
+  {
+   "film": "The Theatrapist Short, Drama, Thriller",
+   "cat": "",
+   "dur": "0:18:04",
+   "block": "Block PT11: 8pm-10pm"
+  },
+  {
+   "film": "Q&A by Blake",
+   "cat": "",
+   "dur": "0:30:00",
+   "block": "Block PT11: 8pm-10pm"
+  },
+  {
+   "film": "Horror Block Autumn Ghost Trailer, Horror",
+   "cat": "",
+   "dur": "0:04:04",
+   "block": "Block PT12: 10pm-12am"
+  },
+  {
+   "film": "Emily Short, Horror",
+   "cat": "",
+   "dur": "0:12:00",
+   "block": "Block PT12: 10pm-12am"
+  },
+  {
+   "film": "Complexion Short, Horror",
+   "cat": "",
+   "dur": "0:12:00",
+   "block": "Block PT12: 10pm-12am"
+  },
+  {
+   "film": "The Fall of the House of Usher Short, Horror",
+   "cat": "",
+   "dur": "1:02:00",
+   "block": "Block PT12: 10pm-12am"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:20:00",
+   "block": "Block PT12: 10pm-12am"
+  },
+  {
+   "film": "Family Friendly Drama God Came 'Round",
+   "cat": "Music Video",
+   "dur": "0:05:00",
+   "block": "Block PT13: 6pm - 8pm"
+  },
+  {
+   "film": "Sheep, Goats & Cows Comedy, Drama",
+   "cat": "",
+   "dur": "0:10:06",
+   "block": "Block PT13: 6pm - 8pm"
+  },
+  {
+   "film": "Aero: Origins Animation, Webseries",
+   "cat": "",
+   "dur": "0:23:04",
+   "block": "Block PT13: 6pm - 8pm"
+  },
+  {
+   "film": "More Milk Drama, Disability Culture, Youth/Teen, Children",
+   "cat": "",
+   "dur": "0:12:00",
+   "block": "Block PT13: 6pm - 8pm"
+  },
+  {
+   "film": "Sorry, Thank you Drama, Family, Comedy",
+   "cat": "",
+   "dur": "0:10:35",
+   "block": "Block PT13: 6pm - 8pm"
+  },
+  {
+   "film": "Bridging Color",
+   "cat": "",
+   "dur": "0:23:41",
+   "block": "Block PT13: 6pm - 8pm"
+  },
+  {
+   "film": "MOJO Mojo Feature, Comedy, Experimental",
+   "cat": "",
+   "dur": "1:48:47",
+   "block": "Block PT14: 8pm-10pm"
+  },
+  {
+   "film": "Sci-Fi Thriller MIRA Protocol Short, Sci-fi, Thriller",
+   "cat": "",
+   "dur": "0:23:05",
+   "block": "Block PT15: 10pm-12am"
+  },
+  {
+   "film": "Tangent Room Feature, Sci-fi, Expiramental",
+   "cat": "",
+   "dur": "1:06:00",
+   "block": "Block PT15: 10pm-12am"
+  },
+  {
+   "film": "Q&A - Tangent Room/MIRA",
+   "cat": "",
+   "dur": "0:25:00",
+   "block": "Block PT15: 10pm-12am"
+  },
+  {
+   "film": "Family Drama, Growing Up Girl Code Comedy, Drama",
+   "cat": "",
+   "dur": "0:09:45",
+   "block": "Block PT16: 4pm - 6pm"
+  },
+  {
+   "film": "Born To Be Loved",
+   "cat": "",
+   "dur": "0:03:58",
+   "block": "Block PT16: 4pm - 6pm"
+  },
+  {
+   "film": "It's gonna be okay",
+   "cat": "",
+   "dur": "0:04:25",
+   "block": "Block PT16: 4pm - 6pm"
+  },
+  {
+   "film": "Waking David Drama, Family",
+   "cat": "",
+   "dur": "1:29:00",
+   "block": "Block PT16: 4pm - 6pm"
+  },
+  {
+   "film": "Drama The Cello Player Drama, Period",
+   "cat": "",
+   "dur": "0:19:51",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "Becoming Lucy Drama",
+   "cat": "",
+   "dur": "0:13:45",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "The Good Memory Drama",
+   "cat": "",
+   "dur": "0:07:00",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "The Cassette Drama",
+   "cat": "",
+   "dur": "0:05:00",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "Two Worlds Romance",
+   "cat": "",
+   "dur": "0:12:03",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "What Ana Knew Comedy, Family",
+   "cat": "",
+   "dur": "0:13:15",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "The Lesson Drama",
+   "cat": "",
+   "dur": "0:07:32",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:25:00",
+   "block": "Block PT17: 6pm-8pm"
+  },
+  {
+   "film": "Chitty Chitty Bailey Chang Web / New Media",
+   "cat": "",
+   "dur": "0:19:57",
+   "block": "Block UA1: 2pm - 4pm"
+  },
+  {
+   "film": "The Agent Web / New Media",
+   "cat": "",
+   "dur": "0:25:47",
+   "block": "Block UA1: 2pm - 4pm"
+  },
+  {
+   "film": "Hungry Drama",
+   "cat": "",
+   "dur": "0:20:00",
+   "block": "Block UA1: 2pm - 4pm"
+  },
+  {
+   "film": "The Parallel Project Sci-Fi, Comedy, ACtion, Romance",
+   "cat": "",
+   "dur": "0:22:00",
+   "block": "Block UA1: 2pm - 4pm"
+  },
+  {
+   "film": "Crows Of The Desert - A Hero's Journey through the Armenian Genocide",
+   "cat": "Documentary",
+   "dur": "1:00:00",
+   "block": "Block UA2: 4pm - 6pm"
+  },
+  {
+   "film": "Q&A - Crows of the Desert",
+   "cat": "",
+   "dur": "0:30:00",
+   "block": "Block UA2: 4pm - 6pm"
+  },
+  {
+   "film": "Muscle Memory",
+   "cat": "",
+   "dur": "0:01:20",
+   "block": "Block UA3: 6pm - 8pm"
+  },
+  {
+   "film": "Mourning Dove Short, Drama",
+   "cat": "",
+   "dur": "0:11:49",
+   "block": "Block UA3: 6pm - 8pm"
+  },
+  {
+   "film": "A Dream of Dolls Dancing",
+   "cat": "",
+   "dur": "0:03:29",
+   "block": "Block UA3: 6pm - 8pm"
+  },
+  {
+   "film": "Lucky Jay 2",
+   "cat": "",
+   "dur": "1:20:00",
+   "block": "Block UA3: 6pm - 8pm"
+  },
+  {
+   "film": "I'm a Cat Short, Comedy",
+   "cat": "",
+   "dur": "0:06:49",
+   "block": "Block UA4: 8pm-10pm"
+  },
+  {
+   "film": "Church Short, Comedy",
+   "cat": "",
+   "dur": "0:12:51",
+   "block": "Block UA4: 8pm-10pm"
+  },
+  {
+   "film": "Roti Short, Comedy, Drama",
+   "cat": "",
+   "dur": "0:05:11",
+   "block": "Block UA4: 8pm-10pm"
+  },
+  {
+   "film": "Strange Paradise Short, Comedy, Romance",
+   "cat": "",
+   "dur": "0:18:30",
+   "block": "Block UA4: 8pm-10pm"
+  },
+  {
+   "film": "Illusion Short, Sci-Fi/Drama",
+   "cat": "",
+   "dur": "0:05:53",
+   "block": "Block UA4: 8pm-10pm"
+  },
+  {
+   "film": "This Modern Man is Beat Drama, Thriller",
+   "cat": "",
+   "dur": "0:17:12",
+   "block": "Block UA4: 8pm-10pm"
+  },
+  {
+   "film": "Like Father Drama",
+   "cat": "",
+   "dur": "0:12:34",
+   "block": "Block UA4: 8pm-10pm"
+  },
+  {
+   "film": "Czech Mate on Ice Drama",
+   "cat": "",
+   "dur": "0:21:28",
+   "block": "Block UA5: 10pm-10:30pm"
+  },
+  {
+   "film": "Yolis Drama",
+   "cat": "",
+   "dur": "0:10:00",
+   "block": "Block UA5A:10:30pm - 12am El Amor Music Video 0:04:40"
+  },
+  {
+   "film": "Crashing Drama, Romance",
+   "cat": "",
+   "dur": "0:15:45",
+   "block": "Block UA5A:10:30pm - 12am El Amor Music Video 0:04:40"
+  },
+  {
+   "film": "Plaything Drama, Asian, Asian American, Women, Musical, Mature/Adult",
+   "cat": "",
+   "dur": "0:23:49",
+   "block": "Block UA5A:10:30pm - 12am El Amor Music Video 0:04:40"
+  },
+  {
+   "film": "Headwind Drama",
+   "cat": "",
+   "dur": "0:22:00",
+   "block": "Block UA5A:10:30pm - 12am El Amor Music Video 0:04:40"
+  },
+  {
+   "film": "Sea Monsters Short, Sci-fi, Adventure",
+   "cat": "",
+   "dur": "0:17:11",
+   "block": "Block UA5A:10:30pm - 12am El Amor Music Video 0:04:40"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:15:00",
+   "block": "Block UA5A:10:30pm - 12am El Amor Music Video 0:04:40"
+  },
+  {
+   "film": "From Asia with Love Before Christmas Short",
+   "cat": "",
+   "dur": "0:14:57",
+   "block": "Block UA6A: 12pm-2pm"
+  },
+  {
+   "film": "Dong-Hwa Feature",
+   "cat": "",
+   "dur": "1:24:00",
+   "block": "Block UA6A: 12pm-2pm"
+  },
+  {
+   "film": "Johanne",
+   "cat": "Animation",
+   "dur": "0:03:41",
+   "block": "Block UA6: 2pm-4pm"
+  },
+  {
+   "film": "Glorious Victory",
+   "cat": "Animation",
+   "dur": "0:02:05",
+   "block": "Block UA6: 2pm-4pm"
+  },
+  {
+   "film": "Barkley",
+   "cat": "Animation",
+   "dur": "1:28:00",
+   "block": "Block UA6: 2pm-4pm"
+  },
+  {
+   "film": "Tanguito Argentino",
+   "cat": "Animation",
+   "dur": "0:08:00",
+   "block": "Block UA6: 2pm-4pm"
+  },
+  {
+   "film": "Treasure Nest",
+   "cat": "Animation",
+   "dur": "0:05:09",
+   "block": "Block UA6: 2pm-4pm"
+  },
+  {
+   "film": "Born Wrong Drama",
+   "cat": "",
+   "dur": "0:19:06",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "Lost Memories Drama, Series",
+   "cat": "",
+   "dur": "0:35:00",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "The Woman in the Mirror Drama, Biopic, Partial Doc",
+   "cat": "",
+   "dur": "0:14:01",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "The Clinic Drama",
+   "cat": "",
+   "dur": "0:08:26",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "Youth Drama, Teen",
+   "cat": "",
+   "dur": "0:12:27",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "Playing with Death",
+   "cat": "Animation",
+   "dur": "0:02:35",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "Practice Makes Perfect Romance",
+   "cat": "",
+   "dur": "0:02:45",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "Like Me Drama",
+   "cat": "",
+   "dur": "0:08:00",
+   "block": "Block UA7: 4pm-6pm"
+  },
+  {
+   "film": "Martinis at the Smoke House Comedy",
+   "cat": "",
+   "dur": "0:07:16",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "Philosphy 101 Comedy",
+   "cat": "",
+   "dur": "0:11:20",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "Echoes Comedy, Drama",
+   "cat": "",
+   "dur": "0:09:24",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "How Not to Get a Speeding Ticket Comedy",
+   "cat": "",
+   "dur": "0:07:38",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "Link St. Comedy, Drama",
+   "cat": "",
+   "dur": "0:11:02",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "One Minute Time Machine Comedy",
+   "cat": "",
+   "dur": "0:05:40",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "I Love New York Comedy",
+   "cat": "",
+   "dur": "0:10:54",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "Q&A - All Filmmakers Invited",
+   "cat": "",
+   "dur": "0:35:00",
+   "block": "Block UA8: 6pm - 8pm"
+  },
+  {
+   "film": "Prime Cuts I Got You Babe Drama, Period",
+   "cat": "",
+   "dur": "0:26:49",
+   "block": "Block UA9: 8pm-10pm"
+  },
+  {
+   "film": "Waltz of Monsters Comedy, Adventure",
+   "cat": "",
+   "dur": "0:22:14",
+   "block": "Block UA9: 8pm-10pm"
+  },
+  {
+   "film": "Inventory Drama",
+   "cat": "",
+   "dur": "0:06:32",
+   "block": "Block UA9: 8pm-10pm"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:30:00",
+   "block": "Block UA9: 8pm-10pm"
+  },
+  {
+   "film": "Collar Drama, Thriller",
+   "cat": "",
+   "dur": "0:14:40",
+   "block": "Block UA10: 10pm-12am"
+  },
+  {
+   "film": "Lotone Thriller, Sci-Fi",
+   "cat": "",
+   "dur": "0:08:40",
+   "block": "Block UA10: 10pm-12am"
+  },
+  {
+   "film": "Dead Flowers Thriller, Drama",
+   "cat": "",
+   "dur": "0:14:40",
+   "block": "Block UA10: 10pm-12am"
+  },
+  {
+   "film": "Mondays Thriller, Crime",
+   "cat": "",
+   "dur": "0:04:54",
+   "block": "Block UA10: 10pm-12am"
+  },
+  {
+   "film": "Jury Duty Short, Noir, Mystery",
+   "cat": "",
+   "dur": "0:19:00",
+   "block": "Block UA10: 10pm-12am"
+  },
+  {
+   "film": "Near Change Short, Thriller",
+   "cat": "",
+   "dur": "0:09:34",
+   "block": "Block UA10: 10pm-12am"
+  },
+  {
+   "film": "Interior Night Comedy, Drama",
+   "cat": "",
+   "dur": "1:33:00",
+   "block": "Block UA11-A: 12pm - 2pm Lovers Music Video 0:04:19"
+  },
+  {
+   "film": "And Violet Feature, Drama",
+   "cat": "",
+   "dur": "1:34:35",
+   "block": "Block UA11: 2pm - 4pm Diary of a Teenage Nobody Short, Comedy, Drama 0:08:24"
+  },
+  {
+   "film": "Q&A And Violet (If Avail)",
+   "cat": "",
+   "dur": "0:10:00",
+   "block": "Block UA11: 2pm - 4pm Diary of a Teenage Nobody Short, Comedy, Drama 0:08:24"
+  },
+  {
+   "film": "Instant Drama",
+   "cat": "",
+   "dur": "0:06:58",
+   "block": "Block UA12: 4pm-6pm"
+  },
+  {
+   "film": "Earthquake Drama",
+   "cat": "",
+   "dur": "1:41:00",
+   "block": "Block UA12: 4pm-6pm"
+  },
+  {
+   "film": "Screenplay Readings Short Screenplay Reading Contest",
+   "cat": "",
+   "dur": "1:00:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Screenplay Readings Feature Screenplay Reading Contest",
+   "cat": "",
+   "dur": "2:00:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Grace Fury",
+   "cat": "",
+   "dur": "1:10:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Debi Derryberry: Cheery & Fun",
+   "cat": "",
+   "dur": "1:24:54",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Notes on a Violin",
+   "cat": "",
+   "dur": "0:09:36",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Beautifully Scary",
+   "cat": "",
+   "dur": "1:05:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:25:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Gaviota: The End of Southern California",
+   "cat": "",
+   "dur": "0:41:30",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Dedication",
+   "cat": "",
+   "dur": "0:23:31",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Longshot: The Brian Upson Story",
+   "cat": "",
+   "dur": "0:51:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Jetty Cats",
+   "cat": "",
+   "dur": "0:56:35",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Is Anyone Listening- A Podcast Story",
+   "cat": "",
+   "dur": "0:25:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "\"Seeing is Believing: Women Direct\" short film, episodic",
+   "cat": "",
+   "dur": "0:26:47",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "\"Beauty in the Unexpected\"",
+   "cat": "",
+   "dur": "0:19:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Raising the Bar",
+   "cat": "",
+   "dur": "1:18:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Desperately Seeking Paul McCartney",
+   "cat": "",
+   "dur": "1:24:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:25:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Enter Stage 4",
+   "cat": "",
+   "dur": "1:00:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Itchi - My Path",
+   "cat": "",
+   "dur": "1:00:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Panels Screenwriters Journey",
+   "cat": "",
+   "dur": "1:30:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Panels Filmmakers Journey",
+   "cat": "",
+   "dur": "2:00:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Ancient Tomorrow",
+   "cat": "",
+   "dur": "1:25:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Q&A",
+   "cat": "",
+   "dur": "0:15:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Panels Women in Film Panel w/ Laura Friedman",
+   "cat": "",
+   "dur": "2:00:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "VIF",
+   "cat": "",
+   "dur": "1:38:35",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Into the Trenches",
+   "cat": "",
+   "dur": "0:23:16",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "Children of the Genocide",
+   "cat": "",
+   "dur": "1:02:00",
+   "block": "Block Name Category Length"
+  },
+  {
+   "film": "SOS: Salton Sea Walk",
+   "cat": "",
+   "dur": "1:00:52",
+   "block": "Block Name Category Length"
+  }
+ ]
+}

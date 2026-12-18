@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格伦代尔国际电影节 2015（第 2 届）· 按官方类别 · 逐片详情与海报核验</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --line:#e8eaed; --txt:#1f2328; --sub:#6b7280;
+  --green:#00a05a; --blue:#2b6cb0; --chipbg:#f2f4f6;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--txt);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",sans-serif;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+header.hero{
+  background:linear-gradient(135deg,#1f2937,#374151 60%,#4b5563);
+  color:#fff;padding:38px 0 30px;margin-bottom:26px;
+  box-shadow:0 1px 0 rgba(0,0,0,.06);
+}
+header.hero .wrap{padding-bottom:0}
+header.hero h1{font-size:26px;line-height:1.4;margin:0 0 10px;font-weight:700;letter-spacing:.3px}
+header.hero .sub{font-size:14px;color:#d9dee5;margin:2px 0}
+header.hero .badges{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+header.hero .badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:3px 12px;font-size:12.5px;color:#eef2f6;
+}
+.layout{display:grid;grid-template-columns:1fr 232px;gap:26px;align-items:start}
+@media (max-width:1024px){.layout{grid-template-columns:1fr}}
+nav.toc{
+  position:sticky;top:16px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:14px 12px;max-height:calc(100vh - 40px);overflow:auto;
+}
+nav.toc .t{font-size:12.5px;color:var(--sub);letter-spacing:.6px;margin:2px 6px 8px;text-transform:uppercase}
+nav.toc a{display:block;padding:5px 8px;border-radius:7px;font-size:13.5px;color:#374151}
+nav.toc a:hover{background:#f1f3f5;text-decoration:none}
+nav.toc a.sub{padding-left:18px;font-size:12.8px;color:#6b7280}
+nav.toc a.active{background:#eafaef;color:#0b7a45;font-weight:600}
+main{min-width:0}
+section.season{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 18px;margin:0 0 22px}
+section.season>h2{
+  font-size:20px;margin:0 0 6px;padding:0 0 12px;border-bottom:2px solid var(--green);
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+}
+section.season>h2 .cnt{font-size:13px;color:var(--sub);font-weight:400}
+h3.sec{
+  font-size:15.5px;margin:26px 0 12px;padding-left:10px;border-left:4px solid var(--green);
+  color:#111827;font-weight:700;
+}
+h4.sub{font-size:14.5px;margin:20px 0 10px;color:#374151}
+p{font-size:14.6px}
+p.note{background:#f8fafc;border:1px solid var(--line);border-left:4px solid #cbd5e1;border-radius:8px;padding:10px 14px;color:#475569;font-size:13.8px;margin:12px 0}
+dl.fields{border-top:1px solid var(--line);margin:14px 0 10px;padding-top:10px}
+dl.fields div{display:grid;grid-template-columns:96px 1fr;gap:6px;padding:3px 0;font-size:14px;line-height:1.75}
+dl.fields dt{color:var(--sub);font-size:13.4px;letter-spacing:.2px}
+dl.fields dd{margin:0;color:#111827;word-break:break-word}
+article.film{
+  display:grid;grid-template-columns:112px 1fr;gap:18px;padding:18px 0;
+  border-bottom:1px dashed var(--line);
+}
+article.film:last-child{border-bottom:none}
+article.film.noposter{grid-template-columns:1fr}
+article.film.oneline{grid-template-columns:1fr}
+.poster{width:112px}
+.poster.none{display:flex;align-items:center;justify-content:center;width:112px;aspect-ratio:2/3;border:1px dashed #cfd6dd;border-radius:8px;background:#f7f9fb;color:#8a949e;font-size:11px;line-height:1.5;text-align:center}
+.poster.none span{display:block;padding:6px}
+.stills{margin-top:10px}
+.slabel{display:block;font-size:12px;color:#7b8794;margin-bottom:6px}
+.srow{display:flex;gap:8px;flex-wrap:wrap}
+.srow img{width:168px;border-radius:6px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.10);background:#eef1f4}
+.poster img{width:112px;border-radius:8px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#eef1f4;aspect-ratio:2/3;object-fit:cover}
+.film h4.fname{
+  font-size:17px;margin:0 0 2px;font-weight:700;line-height:1.45;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;
+}
+.film h4.fname .idx{
+  display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;padding:0 7px;
+  background:#eafaef;color:#0b7a45;border-radius:6px;font-size:12.5px;font-weight:700;
+}
+.film h4.fname .orig{font-size:14px;color:#4b5563;font-weight:500;font-style:italic}
+.film h4.fname .yr{font-size:13px;color:var(--sub);font-weight:400}
+.film .abstract{font-size:14.3px;color:#374151;margin:8px 0 8px}
+.film .abstract.tight{color:#4b5563}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.6px;padding:4px 11px;border-radius:999px;
+  background:var(--chipbg);border:1px solid var(--line);color:#374151;line-height:1.4;
+}
+.chip:hover{text-decoration:none;background:#e9edf1}
+.chip.imdb{border-color:#f5c518;background:#fff9e0;color:#7a5d00}
+.chip.douban{border-color:#d3e8d3;background:#f2fbf2;color:#0b7a45}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:13.2px;background:var(--card)}
+thead th{
+  background:#2f3742;color:#fff;font-weight:600;text-align:left;white-space:nowrap;
+  padding:9px 11px;border:none;position:sticky;top:0;
+}
+tbody td{padding:8px 11px;border-bottom:1px solid #eef0f2;vertical-align:top;color:#1f2328}
+tbody tr:nth-child(even){background:#fafbfc}
+tbody tr:hover{background:#f4faf6}
+tbody td:first-child{color:var(--sub);white-space:nowrap}
+details.appendix{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0;margin:0 0 18px;overflow:hidden}
+details.appendix>summary{
+  cursor:pointer;padding:18px 24px;font-size:17px;font-weight:700;color:#111827;
+  list-style:none;background:#fbfcfd;border-bottom:1px solid transparent;
+}
+details.appendix[open]>summary{border-bottom:1px solid var(--line)}
+details.appendix>summary::-webkit-details-marker{display:none}
+details.appendix>summary::before{content:"▸";color:var(--green);margin-right:10px;display:inline-block}
+details.appendix[open]>summary::before{content:"▾"}
+details.appendix .body{padding:6px 24px 18px}
+footer{color:var(--sub);font-size:12.6px;text-align:center;padding:30px 0 10px;border-top:1px solid var(--line);margin-top:30px}
+.tagline{font-size:12.6px;color:var(--sub);margin:2px 0 0}
+ul.lst{margin:10px 0 12px;padding-left:22px;font-size:14.2px;color:#1f2328}
+ul.lst li{margin:3px 0}
+code{background:#f1f3f5;border-radius:4px;padding:1px 5px;font-size:13px}
+header.hero .sub .hl{color:#fff;font-weight:600}
+</style>
+</head><body>
+<header class="hero"><div class="wrap">
+<h1>格伦代尔国际电影节 2015（第 2 届）· 按官方类别 · 逐片详情与海报核验</h1>
+<p class="sub">第 2 届 · 官方名单 + 逐片多方检索详情 + 海报逐张核验</p>
+<div class="badges">影片条目 <b>11</b> · 获奖 <b>11</b> · 有剧情详情 <b>9</b> · 有海报 <b>10</b>（OCR 核验 4 / 文件名核验 6） · 剧照 <b>2</b> · 无图 <b>1</b> · 人物荣誉 <b>1</b></div>
+</div></header>
+<div class="wrap">
+<div class="layout">
+<main>
+<ul class="lst"><li>举办信息：Glendale, California, USA 现场放映。官方存档页未逐年载明具体日程与场馆，故此处不拟日期，以官方存档页为准。</li><li>说明：第 2 届。创办人 Velvet Rhodes（2014 创节，2020 年去世；2021 年停办，2022 年起由 Glendale Arts 运营）。该届官方站点（Wix 存档）保留的公开资料为获奖名单（13 项），未公开发布逐片影片指南，故本页在官方名单基础上逐片做多方公开检索补全。</li><li>收录完整性：本页收录官方公开的全部 11 个条目（获奖 11、入围/提名/入选 0）。官方从未公开的入围名单不作推测补全；IMDb 影展页（event/ev0002696）与 OMDb 仅用于交叉核验与详情补全，不作为名单来源。</li><li>多方查询方式（逐片执行）：① 官方存档页（glendaleinternationalfilmfestival.com，Wix 存档）→ ② IMDb 影展页 event/ev0002696/2015 → ③ IMDb 名称联想接口（按片名 + 年份严格同名，年份差 ≤1 才采信）→ ④ OMDb 公开接口（按 IMDb ID / 按片名 + 年份）→ ⑤ Cinemeta（IMDb 元数据镜像，取梗概／导演／主演／片长／类型）→ ⑥ 公开搜索引擎按「片名 + 影展名」定向检索片方官网与影片资料站 → ⑦ 豆瓣站内同名检索（仅作译名与是否公映的旁证，不作剧情来源）。任一环节命中即标注来源，跨年或名称仅相近者一律标为存疑。</li><li>数据分层：<strong>A 官方载录</strong>（片名、奖项、部分导演，来自官方存档页）→ <strong>B 公开条目核证</strong>（IMDb／OMDb 同名同年条目，含梗概、导演、主演、片长）→ <strong>C 公开检索核证</strong>（片方官网、影展档案、影片资料站等公开页面，逐条附链接）。三源皆空者列为「公开渠道未获独立条目资料」，如实标注，不补写任何未经来源支持的剧情或主创。</li><li>分组依据：官方存档页公布的口径（11 个分组）。</li><li>类别顺序：<strong>长片 → 纪录片 → 动画 → 短片 → 超短片 → 剧本 → 其他（音乐录影带／预告片／网络剧集等）</strong>，官方未标类别的一组置末；组内按英文片名 A-Z（忽略 The / A / An 冠词）；获奖标 ⭐。</li><li>详情口径：每部影片的导演／编剧／主演／类型规格／剧情简介均来自<strong>逐片多方检索</strong>——官方存档页（片名、奖项、部分导演）→ OMDb（IMDb 公开数据）→ IMDb / Cinemeta → 同名同年交叉核对。中文简介为英文原始梗概的机器翻译（非官方译名译稿），英文原名一并在"英文梗概"内标注，便于溯源。</li><li>海报口径：每张海报须经 <strong>OCR 图上文字核验</strong>（图上片名与本条目一致）或<strong>官方／公开渠道文件命名核验</strong>后才绑定；无法自证者不配图，标注“未检索到”，不以近似图或他片图片顶替。</li><li>图源标注：文件名以 <strong>net_ / web_ / omdb_ / off_</strong> 开头者为<strong>公开渠道检索到的同名海报</strong>（该届官方未发布逐片海报），鼠标悬停图片可见“公开渠道同名”标注。</li><li>剧照口径：标注“剧照（公开渠道检索）”者为<strong>横版宣传剧照／幕后照</strong>，来自多引擎（Bing／Google）与社媒（Instagram／Facebook）定向检索所得页面的官方分享图，与同片竖版海报分别存放、互不顶替；仅用于辨识画面，不作为海报使用。</li><li>核验等级：A = 官方导演与 IMDb 双向一致；B = IMDb 同名同年精确匹配；C = 仅官方片名／IMDb 标题相近（存疑，已在条目内注明）。</li></ul>
+<section class="season" id="类别概览-按长片-纪录片-动画-短片-超短片-剧本-其他排序"><h2>类别概览（按长片 → 纪录片 → 动画 → 短片 → 超短片 → 剧本 → 其他排序）</h2>
+<div class="tablebox"><table><thead><tr><th>#</th><th>官方分组</th><th>层级</th><th>影片</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>最佳纪录片</td><td>纪录片</td><td>1</td><td>1</td></tr>
+<tr><td>2</td><td>最佳短片</td><td>短片</td><td>1</td><td>1</td></tr>
+<tr><td>3</td><td>最佳剧本</td><td>剧本</td><td>1</td><td>1</td></tr>
+<tr><td>4</td><td>影展最佳影片</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>5</td><td>最佳国际影片</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>6</td><td>最佳学生影片</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>7</td><td>最佳格伦代尔电影人</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>8</td><td>最佳男演员</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>9</td><td>最佳网络剧集</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>10</td><td>最佳音乐录影带</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>11</td><td>最佳预告片</td><td>其他</td><td>1</td><td>1</td></tr>
+<tr><td>—</td><td><strong>合计</strong></td><td>—</td><td>11</td><td>11</td></tr>
+</tbody></table></div>
+</section>
+<section class="season" id="最佳纪录片"><h2>最佳纪录片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_John_Paul_II_in_America_c56527.jpg" alt="若望保禄二世在美国 *John Paul II in America*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">若望保禄二世在美国 <em>John Paul II in America</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>David Naglieri</dd></div>
+<div><dt>类型/规格</dt><dd>纪录片</dd></div>
+<div><dt>官方奖项记录</dt><dd>BEST DOCUMENTARY｜JOHN PAUL II IN AMERICA</dd></div>
+<div><dt>数据来源</dt><dd>OMDb / IMDb 条目 tt4171972（导演、类型、梗概）／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>详情状态</dt><dd>公开检索核证（片方官网／影片资料站／公开报道）</dd></div>
+<div><dt>核证来源</dt><dd>OMDb / IMDb 条目 tt4171972（导演、类型、梗概） — https://www.imdb.com/title/tt4171972/</dd></div>
+</dl>
+<p class="abstract">记述教宗圣若望保禄二世访美行程与其教宗任期留下的深远影响的纪录片。 The papacy of St. John Paul II left an indelible mark on the world.</p>
+</div></article>
+</section>
+<section class="season" id="最佳短片"><h2>最佳短片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_The_Looking_Planet_935f42.jpg" alt="眺望星球 *The Looking Planet*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">眺望星球 <em>The Looking Planet</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Eric Law Anderson</dd></div>
+<div><dt>编剧</dt><dd>Eric Law Anderson</dd></div>
+<div><dt>主演</dt><dd>Samuel Hery, Joe Cappelletti, Cindy Robinson</dd></div>
+<div><dt>类型/规格</dt><dd>Animation, Short, Adventure / 16 min / IMDb 年份 2014</dd></div>
+<div><dt>官方奖项记录</dt><dd>BEST SHORT FILM｜THE LOOKING PLANET</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">在宇宙的建造过程中，宇宙工程兵团的一名年轻成员决定以自我表达的名义打破一些基本法则。 During the construction of the universe, a young member of the Cosmos Corps of Engineers decides to break some fundamental laws in the name of self-expression.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3042716/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳剧本"><h2>最佳剧本</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_Lost_and_Found_in_LA_83724a.jpg" alt="洛杉矶失物招领 *Lost and Found in LA*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">洛杉矶失物招领 <em>Lost and Found in LA</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>官方获奖</dt><dd>⭐ BEST SCREENPLAY</dd></div>
+<div><dt>说明</dt><dd>已依次检索 ① 官方存档页 ② IMDb 影展页 event/ev0002696/2015 ③ IMDb 名称联想（片名 + 年份，年份差 ≤1）④ OMDb 按名／按 ID ⑤ Cinemeta 元数据镜像 ⑥ 公开搜索引擎按「片名 + Glendale International Film Festival」定向检索 ⑦ 豆瓣站内同名检索，<strong>均未获得与该片确证对应的独立条目资料</strong>（同名异片一律不予采信）；官方存档页亦未公开该片剧情梗概。按“查不到即不臆造”原则，本条目只保留可证的官方载录信息，不补写主创与简介。</dd></div>
+<div><dt>数据来源</dt><dd>官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+</dl>
+</div></article>
+</section>
+<section class="season" id="影展最佳影片"><h2>影展最佳影片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_Fragile_World_d25634.jpg" alt="脆弱世界 *Fragile World*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">脆弱世界 <em>Fragile World</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Sandy Boikian</dd></div>
+<div><dt>编剧</dt><dd>Sandy Boikian (screenplay)</dd></div>
+<div><dt>主演</dt><dd>Chloe Russell, Noelle Perris, Benjamin Keepers, Marco Aiello</dd></div>
+<div><dt>类型/规格</dt><dd>Drama / 81 min / IMDb 年份 2014</dd></div>
+<div><dt>官方奖项记录</dt><dd>BEST ACTRESS｜Alexa Jansson FRAGILE WORLD；BEST DIRECTOR｜Sandy Boikian - FRAGILE WORLD；BEST FILM IN FESTIVAL｜FRAGILE WORLD</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">一位孤独的室内设计师，有过妄想症的历史，爱上了一位潇洒的陌生人，这个陌生人可能是真实的，也可能不是真实的。这部电影思考了人类损失的深度、脆弱的框架...... A lonely interior decorator with a history of delusions falls for a dashing stranger who may or may not be real. The film ponders the depths of human loss, the fragile framework of the ...</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt2355808/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳国际影片"><h2>最佳国际影片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_Amongst_the_Shadows_d8bdf2.jpg" alt="阴影之间 *Amongst the Shadows*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">阴影之间 <em>Amongst the Shadows</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Laura Thies</dd></div>
+<div><dt>主演</dt><dd>Josephine Ehlert、Tim Bergmann、Gabriel Raab、Heidrun Gärtner、Lisa Kreuzer</dd></div>
+<div><dt>类型/规格</dt><dd>悬疑 / 惊悚（德国） / 88 分钟</dd></div>
+<div><dt>官方奖项记录</dt><dd>BEST INTERNATIONAL FILM｜AMONGST THE SHADOWS</dd></div>
+<div><dt>别名／并列说明</dt><dd>Schattenwald（德语原名）</dd></div>
+<div><dt>数据来源</dt><dd>Letterboxd 影片页（原名 Schattenwald、导演、剧情梗概）／MovieMeter 影片页（德国 2015、导演、主演、片长、剧情）／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>详情状态</dt><dd>公开检索核证（片方官网／影片资料站／公开报道）</dd></div>
+<div><dt>核证来源</dt><dd>Letterboxd 影片页（原名 Schattenwald、导演、剧情梗概） — https://letterboxd.com/film/amongst-the-shadows/</dd></div>
+<div><dt>核证来源</dt><dd>MovieMeter 影片页（德国 2015、导演、主演、片长、剧情） — https://www.moviemeter.com/film/103573</dd></div>
+</dl>
+<p class="abstract">年轻词曲作者尤莉卡·施泰滕精神耗竭、毫无动力，却仍要赶完手头的项目。为了找一个能安静完成工作的去处，她想起了父亲的乡间老宅。她并不知道这栋房子藏着黑暗的秘密——很快，亡者凯瑟琳开始在梦中找上她。 Young songwriter Julika Stetten feels burned out. Listless and unmotivated, she nevertheless feels compelled to meet the deadlines for the project she is currently working on. In search of a place that offers her the peace and quiet she so desperately needs to complete her work, she remembers her father's country house. But Julika does not know that the house harbors dark secrets — soon the deceased Catherine visits her in her dreams.</p>
+</div></article>
+</section>
+<section class="season" id="最佳学生影片"><h2>最佳学生影片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_O_Star_5b53f5.jpg" alt="O 星 *O Star*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">O 星 <em>O Star</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Dima Otvertchenko</dd></div>
+<div><dt>编剧</dt><dd>Dima Otvertchenko</dd></div>
+<div><dt>主演</dt><dd>Spencer Broschard, Jessi Jae Joplin, Patrick Reilly, David Pevsner</dd></div>
+<div><dt>类型/规格</dt><dd>Short, Adventure, Fantasy / 27 min / IMDb 年份 2014</dd></div>
+<div><dt>官方奖项记录</dt><dd>BEST STUDENT FILM｜O STAR</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">在这部通过 7 首原创歌曲讲述的摇滚音乐视频冒险中，鲁迪和艾娃有 4 天的时间来在世界末日到来之前理清他们破裂的关系。 Rudy &amp; Ava have 4 days to make sense of their broken relationship before the end of the world in this rock music video adventure told through 7 original songs.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3757346/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳格伦代尔电影人"><h2>最佳格伦代尔电影人</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/web_we_belong_here_07afa0.jpg" alt="我们属于这里 *We Belong Here*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">我们属于这里 <em>We Belong Here</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>类型/规格</dt><dd>20 min / IMDb 年份 2018</dd></div>
+<div><dt>年份差异提示（存疑）</dt><dd>IMDb 载录年份为 2018，与本届年份 2015 相差 3 年。同名异年既可能是成片早于参展，也可能是同名异片；本条的梗概与主创<strong>仅作旁证，未采信为确定资料</strong>，请以官方存档页载录为准。</dd></div>
+<div><dt>官方获奖</dt><dd>⭐ BEST GLENDALE FILM MAKER</dd></div>
+<div><dt>数据来源</dt><dd>IMDb 同名条目（年份不同，仅作旁证）／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">一名年轻人头部受伤后，开始经历可怕的噩梦，奇怪的是，这些噩梦与他刚刚遇到的一位老人有关。他必须在发疯之前找出神秘的联系来治愈他的噩梦。 After suffering a head injury, a young man begins to experience horrific nightmares that oddly relate to an elderly man he just met. He must figure out the mysterious connection to cure his nightmares before he goes crazy.</p>
+<div class="stills"><span class="slabel">公开渠道检索剧照（1 张，非海报，仅作剧照参考）</span><div class="srow">
+<img loading="lazy" src="giff_stills/2015/still_we_belong_here_e2a63f.jpg" alt="我们属于这里 *We Belong Here*（2015） ⭐ 剧照">
+</div></div>
+</div></article>
+</section>
+<section class="season" id="最佳男演员"><h2>最佳男演员</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_Pyromance_016d0b.jpg" alt="火焰之恋 *Pyromance*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">火焰之恋 <em>Pyromance</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>John De Menil</dd></div>
+<div><dt>编剧</dt><dd>John Barr, John De Menil</dd></div>
+<div><dt>主演</dt><dd>Brantley Black, Ernie Charles, Josh Harp, Anna Khaja</dd></div>
+<div><dt>类型/规格</dt><dd>Short, Comedy, Drama / 25 min / IMDb 年份 2014</dd></div>
+<div><dt>官方获奖</dt><dd>⭐ BEST ACTOR</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">一名孤独的烟火师在 7 月 4 日烟花表演前夕发现了意想不到的火花，并在个人欲望和职业欲望之间左右为难。 A lonely pyrotechnician finds an unlikely spark on the eve of the 4th of July fireworks show and becomes torn between desires both personal and professional.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3728372/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳网络剧集"><h2>最佳网络剧集</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_Wallflowers_050db5.jpg" alt="壁花 *Wallflowers*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">壁花 <em>Wallflowers</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Bjorn-Erik Aschim</dd></div>
+<div><dt>类型/规格</dt><dd>Animation, Short / 1 min / IMDb 年份 2014</dd></div>
+<div><dt>官方奖项记录</dt><dd>BEST WEB SERIES｜WALLFLOWERS</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C IMDb标题相近(存疑)</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">一部适合所有经历过糟糕夜晚的人的电影。 A film for everyone who has ever been on a shit night out.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt3797516/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="最佳音乐录影带"><h2>最佳音乐录影带</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film noposter">
+<div class="poster none"><span>未检索到<br>可核验海报</span></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">碎南瓜乐队——鼓与笛 <em>Smashing Pumpkins – Drum and Fife</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>官方奖项记录</dt><dd>BEST MUSIC VIDEO｜SMASHING PUMPKINS – DRUM AND FIFE</dd></div>
+<div><dt>说明</dt><dd>已依次检索 ① 官方存档页 ② IMDb 影展页 event/ev0002696/2015 ③ IMDb 名称联想（片名 + 年份，年份差 ≤1）④ OMDb 按名／按 ID ⑤ Cinemeta 元数据镜像 ⑥ 公开搜索引擎按「片名 + Glendale International Film Festival」定向检索 ⑦ 豆瓣站内同名检索，<strong>均未获得与该片确证对应的独立条目资料</strong>（同名异片一律不予采信）；官方存档页亦未公开该片剧情梗概。按“查不到即不臆造”原则，本条目只保留可证的官方载录信息，不补写主创与简介。</dd></div>
+<div><dt>数据来源</dt><dd>官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>C 官方页面载录</dd></div>
+<div><dt>海报核验</dt><dd>检索到的图片无法自证与本人条目一致，按不顶替原则不配图；第六轮（2026-12-02）核查官方 MV 条目 https://imvdb.com/video/smashing-pumpkins-the/drum-fife 与发行新闻页，仅提供视频缩略图与播放器封面，无独立宣传海报原件，故仍不配图。</dd></div>
+</dl>
+<div class="stills"><span class="slabel">公开渠道检索剧照（1 张，非海报，仅作剧照参考）</span><div class="srow">
+<img loading="lazy" src="giff_stills/2015/still_smashing_pumpkins_drum_and_fife_63a81b.jpg" alt="碎南瓜乐队——鼓与笛 *Smashing Pumpkins – Drum and Fife*（2015） ⭐ 剧照">
+</div></div>
+</div></article>
+</section>
+<section class="season" id="最佳预告片"><h2>最佳预告片</h2>
+<p>共 1 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2015/net_Break_the_Rock_9fa73d.jpg" alt="击碎岩石 *Break the Rock*（2015） ⭐"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">击碎岩石 <em>Break the Rock</em>（2015） ⭐</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Michael O'Halloran</dd></div>
+<div><dt>编剧</dt><dd>Adam Harmer, Michael O'Halloran</dd></div>
+<div><dt>主演</dt><dd>Hugh Parker, Ashlee Lollback, Rob Horton</dd></div>
+<div><dt>类型/规格</dt><dd>Short, Adventure, Horror / 5 min</dd></div>
+<div><dt>官方奖项记录</dt><dd>BEST TRAILER｜BREAK THE ROCK</dd></div>
+<div><dt>数据来源</dt><dd>OMDb（IMDb 公开数据）／IMDb / Cinemeta／官方存档页</dd></div>
+<div><dt>核验等级</dt><dd>B IMDb同名同年精确匹配</dd></div>
+<div><dt>详情状态</dt><dd>OMDb／Cinemeta 条目（IMDb 公开数据）</dd></div>
+</dl>
+<p class="abstract">一个巡回演出的大都市剧团抵达一个安静的乡村小镇，为当地人演出《李尔王》。当一个神秘的杀人怪物出现并攻击剧团时，他们很快发现与当地人的内讧和冲突是最不重要的麻烦。当该生物释放出全部力量时，一场生存之战开始了，而剧团却成为了他们无法想象的黑暗力量的猎物。 A touring metropolitan theatre group arrive in a quiet, rural country town to present the locals with a production of 'King Lear'. They soon find that the in-fighting and clashes with the locals are the least of their troubles when a mysterious, homicidal monster emerges and attacks the troupe. A fight for survival begins as the creature unleashes its full power and the troupe become the prey of a dark force unlike anything they could have imagined.</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt4883912/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="附-官方人物荣誉-非影片条目-不计入影片统计"><h2>附：官方人物荣誉（非影片条目，不计入影片统计）</h2>
+<p>官方获奖名单中下列奖项的获奖主体为<strong>电影人个人</strong>而非影片。原始名单把奖项与获奖者并列，容易误当作片名，故单列于此，既不设影片卡片，也不计入本页影片数。</p>
+<ul class="lst"><li><strong>最佳格伦代尔电影人</strong>：Laura Wilson</li><li>处理说明：同上，为人名（电影人个人荣誉），不计入影片统计。</li></ul>
+</section>
+<section class="season" id="附-名称并存与别名说明"><h2>附：名称并存与别名说明</h2>
+<ul class="lst"><li><strong>Amongst the Shadows</strong>：德语原名 Schattenwald</li></ul>
+</section>
+<section class="season" id="附-官方获奖记录中未见于本页影片条目的条目-0-项"><h2>附：官方获奖记录中未见于本页影片条目的条目（0 项）</h2>
+<p>该届官方获奖名单中，下列奖项的获奖主体<strong>未出现在官方公开的入围／入选名单（即本页影片条目）里</strong>，因此本页没有对应的影片卡片，也无从为其检索公开海报与梗概；仅按官方原文如实登记，不作补全、不计入本页影片统计。</p>
+<p>本页无此情况：官方公开的获奖记录均已对应到本页影片条目。</p>
+</section>
+<section class="season" id="附-官方获奖名单汇总-11-项"><h2>附：官方获奖名单汇总（11 项）</h2>
+<p>按官方存档页口径汇总，仅列奖项与获奖影片，供核对（获奖作品已在正文条目标 ⭐）。</p>
+<div class="tablebox"><table><thead><tr><th>官方分组</th><th>影片</th><th>类别</th></tr></thead><tbody>
+<tr><td>最佳纪录片</td><td>John Paul II in America</td><td>获奖</td></tr>
+<tr><td>最佳短片</td><td>The Looking Planet</td><td>获奖</td></tr>
+<tr><td>最佳剧本</td><td>Lost and Found in LA</td><td>获奖</td></tr>
+<tr><td>影展最佳影片</td><td>Fragile World</td><td>获奖</td></tr>
+<tr><td>最佳国际影片</td><td>Amongst the Shadows</td><td>获奖</td></tr>
+<tr><td>最佳学生影片</td><td>O Star</td><td>获奖</td></tr>
+<tr><td>最佳格伦代尔电影人</td><td>We Belong Here</td><td>获奖</td></tr>
+<tr><td>最佳男演员</td><td>Pyromance</td><td>获奖</td></tr>
+<tr><td>最佳网络剧集</td><td>Wallflowers</td><td>获奖</td></tr>
+<tr><td>最佳音乐录影带</td><td>Smashing Pumpkins – Drum and Fife</td><td>获奖</td></tr>
+<tr><td>最佳预告片</td><td>Break the Rock</td><td>获奖</td></tr>
+</tbody></table></div>
+</section>
+</main>
+<nav class="toc"><div class="t">目录</div><a class="" href="#类别概览-按长片-纪录片-动画-短片-超短片-剧本-其他排序">类别概览（按长片 → 纪录片 → 动画 → 短片 → 超短片 → 剧本 → 其他排序）</a><a class="" href="#最佳纪录片">最佳纪录片</a><a class="" href="#最佳短片">最佳短片</a><a class="" href="#最佳剧本">最佳剧本</a><a class="" href="#影展最佳影片">影展最佳影片</a><a class="" href="#最佳国际影片">最佳国际影片</a><a class="" href="#最佳学生影片">最佳学生影片</a><a class="" href="#最佳格伦代尔电影人">最佳格伦代尔电影人</a><a class="" href="#最佳男演员">最佳男演员</a><a class="" href="#最佳网络剧集">最佳网络剧集</a><a class="" href="#最佳音乐录影带">最佳音乐录影带</a><a class="" href="#最佳预告片">最佳预告片</a><a class="" href="#附-官方人物荣誉-非影片条目-不计入影片统计">附：官方人物荣誉（非影片条目，不计入影片统计）</a><a class="" href="#附-名称并存与别名说明">附：名称并存与别名说明</a><a class="" href="#附-官方获奖记录中未见于本页影片条目的条目-0-项">附：官方获奖记录中未见于本页影片条目的条目（0 项）</a><a class="" href="#附-官方获奖名单汇总-11-项">附：官方获奖名单汇总（11 项）</a></nav>
+</div>
+<footer>本档案据影展官网与官方存档页逐条整理；站外链接仅保留可确证条目页，查证不到者不作链接。</footer>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function onScroll(){
+    var y=window.scrollY+120,idx=-1;
+    for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].offsetTop<=y)idx=i;}
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body></html>

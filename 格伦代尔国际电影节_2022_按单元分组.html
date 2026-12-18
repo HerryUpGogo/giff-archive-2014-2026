@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>格伦代尔国际电影节 2022 年（第 8 届） · 按官方竞赛类别</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --line:#e8eaed; --txt:#1f2328; --sub:#6b7280;
+  --green:#00a05a; --blue:#2b6cb0; --chipbg:#f2f4f6;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--txt);
+  font:15px/1.75 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",sans-serif;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+header.hero{
+  background:linear-gradient(135deg,#1f2937,#374151 60%,#4b5563);
+  color:#fff;padding:38px 0 30px;margin-bottom:26px;
+  box-shadow:0 1px 0 rgba(0,0,0,.06);
+}
+header.hero .wrap{padding-bottom:0}
+header.hero h1{font-size:26px;line-height:1.4;margin:0 0 10px;font-weight:700;letter-spacing:.3px}
+header.hero .sub{font-size:14px;color:#d9dee5;margin:2px 0}
+header.hero .badges{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+header.hero .badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:3px 12px;font-size:12.5px;color:#eef2f6;
+}
+.layout{display:grid;grid-template-columns:1fr 232px;gap:26px;align-items:start}
+@media (max-width:1024px){.layout{grid-template-columns:1fr}}
+nav.toc{
+  position:sticky;top:16px;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:14px 12px;max-height:calc(100vh - 40px);overflow:auto;
+}
+nav.toc .t{font-size:12.5px;color:var(--sub);letter-spacing:.6px;margin:2px 6px 8px;text-transform:uppercase}
+nav.toc a{display:block;padding:5px 8px;border-radius:7px;font-size:13.5px;color:#374151}
+nav.toc a:hover{background:#f1f3f5;text-decoration:none}
+nav.toc a.sub{padding-left:18px;font-size:12.8px;color:#6b7280}
+nav.toc a.active{background:#eafaef;color:#0b7a45;font-weight:600}
+main{min-width:0}
+section.season{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 18px;margin:0 0 22px}
+section.season>h2{
+  font-size:20px;margin:0 0 6px;padding:0 0 12px;border-bottom:2px solid var(--green);
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+}
+section.season>h2 .cnt{font-size:13px;color:var(--sub);font-weight:400}
+h3.sec{
+  font-size:15.5px;margin:26px 0 12px;padding-left:10px;border-left:4px solid var(--green);
+  color:#111827;font-weight:700;
+}
+h4.sub{font-size:14.5px;margin:20px 0 10px;color:#374151}
+p{font-size:14.6px}
+p.note{background:#f8fafc;border:1px solid var(--line);border-left:4px solid #cbd5e1;border-radius:8px;padding:10px 14px;color:#475569;font-size:13.8px;margin:12px 0}
+dl.fields{border-top:1px solid var(--line);margin:14px 0 10px;padding-top:10px}
+dl.fields div{display:grid;grid-template-columns:96px 1fr;gap:6px;padding:3px 0;font-size:14px;line-height:1.75}
+dl.fields dt{color:var(--sub);font-size:13.4px;letter-spacing:.2px}
+dl.fields dd{margin:0;color:#111827;word-break:break-word}
+article.film{
+  display:grid;grid-template-columns:112px 1fr;gap:18px;padding:18px 0;
+  border-bottom:1px dashed var(--line);
+}
+article.film:last-child{border-bottom:none}
+article.film.noposter{grid-template-columns:1fr}
+article.film.oneline{grid-template-columns:1fr}
+.poster{width:112px}
+.poster img{width:112px;border-radius:8px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.12);background:#eef1f4;aspect-ratio:2/3;object-fit:cover}
+.film h4.fname{
+  font-size:17px;margin:0 0 2px;font-weight:700;line-height:1.45;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;
+}
+.film h4.fname .idx{
+  display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:22px;padding:0 7px;
+  background:#eafaef;color:#0b7a45;border-radius:6px;font-size:12.5px;font-weight:700;
+}
+.film h4.fname .orig{font-size:14px;color:#4b5563;font-weight:500;font-style:italic}
+.film h4.fname .yr{font-size:13px;color:var(--sub);font-weight:400}
+.film .abstract{font-size:14.3px;color:#374151;margin:8px 0 8px}
+.film .abstract.tight{color:#4b5563}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.6px;padding:4px 11px;border-radius:999px;
+  background:var(--chipbg);border:1px solid var(--line);color:#374151;line-height:1.4;
+}
+.chip:hover{text-decoration:none;background:#e9edf1}
+.chip.imdb{border-color:#f5c518;background:#fff9e0;color:#7a5d00}
+.chip.douban{border-color:#d3e8d3;background:#f2fbf2;color:#0b7a45}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:13.2px;background:var(--card)}
+thead th{
+  background:#2f3742;color:#fff;font-weight:600;text-align:left;white-space:nowrap;
+  padding:9px 11px;border:none;position:sticky;top:0;
+}
+tbody td{padding:8px 11px;border-bottom:1px solid #eef0f2;vertical-align:top;color:#1f2328}
+tbody tr:nth-child(even){background:#fafbfc}
+tbody tr:hover{background:#f4faf6}
+tbody td:first-child{color:var(--sub);white-space:nowrap}
+details.appendix{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0;margin:0 0 18px;overflow:hidden}
+details.appendix>summary{
+  cursor:pointer;padding:18px 24px;font-size:17px;font-weight:700;color:#111827;
+  list-style:none;background:#fbfcfd;border-bottom:1px solid transparent;
+}
+details.appendix[open]>summary{border-bottom:1px solid var(--line)}
+details.appendix>summary::-webkit-details-marker{display:none}
+details.appendix>summary::before{content:"▸";color:var(--green);margin-right:10px;display:inline-block}
+details.appendix[open]>summary::before{content:"▾"}
+details.appendix .body{padding:6px 24px 18px}
+footer{color:var(--sub);font-size:12.6px;text-align:center;padding:30px 0 10px;border-top:1px solid var(--line);margin-top:30px}
+.tagline{font-size:12.6px;color:var(--sub);margin:2px 0 0}
+ul.lst{margin:10px 0 12px;padding-left:22px;font-size:14.2px;color:#1f2328}
+ul.lst li{margin:3px 0}
+code{background:#f1f3f5;border-radius:4px;padding:1px 5px;font-size:13px}
+header.hero .sub .hl{color:#fff;font-weight:600}
+</style>
+</head><body>
+<header class="hero"><div class="wrap">
+<h1>格伦代尔国际电影节 2022 年（第 8 届） · 按官方竞赛类别</h1>
+<p class="sub">格伦代尔国际电影节（GIFF）</p>
+<div class="badges">按官方竞赛类别 · 长片优先 · 组内 A-Z · 海报逐条核验 · 获奖标 ⭐</div>
+</div></header>
+<div class="wrap">
+<div class="layout">
+<main>
+<ul class="lst"><li>举办时间：2022 年 9 月</li><li>地点/形式：Glendale, CA（Laemmle Theatre 等）</li><li>说明：第 8 届。Velvet Rhodes 于 2020 年去世后，2021 年停办；2022 年起由 Glendale Arts（501(c)3）接手运营，恢复线下举办。该届官方提供剧情简介。</li><li>分组依据：官方影片指南公布的<strong>竞赛单元名</strong>（ANIMATED SHORT、FEATURE FILMS 等），即该届官方竞赛类别。</li><li>类别顺序：<strong>长片 → 中片 → 短片 → 超短片 → 剧本</strong>；组内按英文片名 A-Z（忽略 The / A / An 冠词）；获奖标 ⭐。</li><li>海报口径：每张海报均经 <strong>OCR 文字核验</strong>（图上片名与本条目一致）或<strong>官方上传文件命名</strong>核对后绑定；无法自证者不配图。</li><li>图源标注：文件名以 <strong>net_ / web_ / omdb_ / off_</strong> 开头者为<strong>公开渠道检索到的同名海报</strong>（未获官方发布图；鼠标悬停图片可见“公开渠道同名”标注），其余为官方发布图；两类均要求图上文字或官方文件名与本条目片名一致，不一致者不配图。</li></ul>
+<section class="season" id="类别概览-按长片-中片-短片-超短片-剧本排序"><h2>类别概览（按长片 → 中片 → 短片 → 超短片 → 剧本排序）</h2>
+<div class="tablebox"><table><thead><tr><th>#</th><th>官方竞赛类别</th><th>层级</th><th>影片</th><th>获奖</th></tr></thead><tbody>
+<tr><td>1</td><td>长片（FEATURE FILMS）</td><td>长片</td><td>6</td><td>1</td></tr>
+<tr><td>2</td><td>国际长片（INTERNATIONAL FEATURE）</td><td>长片</td><td>4</td><td>0</td></tr>
+<tr><td>3</td><td>纪录片（DOCUMENTARY）</td><td>长片</td><td>10</td><td>0</td></tr>
+<tr><td>4</td><td>剧集（EP）</td><td>中片</td><td>6</td><td>0</td></tr>
+<tr><td>5</td><td>剧情短片（DRAMA SHORT）</td><td>短片</td><td>9</td><td>0</td></tr>
+<tr><td>6</td><td>喜剧短片（COMEDY SHORT）</td><td>短片</td><td>8</td><td>1</td></tr>
+<tr><td>7</td><td>恐怖／惊悚短片（HORROR / THRILLER SHORT）</td><td>短片</td><td>4</td><td>0</td></tr>
+<tr><td>8</td><td>动画短片（ANIMATED SHORT）</td><td>短片</td><td>6</td><td>1</td></tr>
+<tr><td>9</td><td>国际短片（INTERNATIONAL SHORT）</td><td>短片</td><td>6</td><td>0</td></tr>
+<tr><td>10</td><td>短片（SHORT）</td><td>短片</td><td>10</td><td>0</td></tr>
+<tr><td>11</td><td>超短片（SHORT SHORT）</td><td>超短片</td><td>9</td><td>0</td></tr>
+<tr><td>12</td><td>综艺类超短片（VARIETY SHORT SHORT）</td><td>超短片</td><td>4</td><td>1</td></tr>
+<tr><td>—</td><td><strong>合计</strong></td><td>—</td><td>82</td><td>4</td></tr>
+</tbody></table></div>
+</section>
+<section class="season" id="长片-FEATURE-FILMS"><h2>长片（FEATURE FILMS）</h2>
+<p>共 6 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Anxiety_of_Laughing_e962be.jpg" alt="The Anxiety of Laughing"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">笑不出的焦虑</span><span class="orig">The Anxiety of Laughing</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Robin Uriel Russin</dd></div>
+<div><dt>编剧</dt><dd>Andrew Justvig</dd></div>
+<div><dt>制片</dt><dd>Jennifer Price</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">患有脑性瘫痪的年轻人乔伊即将与健全的未婚妻莉亚结婚——尽管她的母亲反对——然而莉亚遭遇一场严重车祸后，两人的人生急转直下。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt15190960/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Famous_1b1c24.jpg" alt="Famous"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">名声</span><span class="orig">Famous</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Martha McGrath</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">音乐人「Famous」努力保持清醒，而他看似完美的哥哥兼制作人「Plain Wayne」则被媒体赞为他的救星。但离开镜头之后，或许是 Plain Wayne 一直在暗中策划 Famous 每一次复吸可卡因，只为把弟弟攥在手中。当 Famous 迎来人生与爱情的新机会，他开始看清哥哥的真相。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt31261128/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Gap_Weekend_d0c46d.jpg" alt="Gap Weekend"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 3. 空窗周末</span><span class="orig">Gap Weekend</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Todd Norwood</dd></div>
+<div><dt>制片</dt><dd>Art Hall</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳长片（Best Feature Film）·Todd Norwood（导演）</dd></div>
+</dl>
+<p class="abstract">一个心碎的男生把自己的「约会宣言」发到网上后，结识了一位古怪的女生。两人假装交往、共度一个周末，一段连结渐渐生长——它可能治愈，也可能把彼此真实生活弄得更复杂。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt10193142/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Italian_for_Travelers_3706a0.jpg" alt="Italian for Travelers"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">旅行者意大利语</span><span class="orig">Italian for Travelers</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Von Kochar</dd></div>
+<div><dt>制片</dt><dd>Von Kochar, Sona Stamboltsyan</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一名被利用于暗杀异见者阴谋的记者，患有一种会重复说出过去听到的词句的障碍。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt16418270/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Love_and_Support_9afe2b.jpg" alt="Love and Support"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">爱与扶持</span><span class="orig">Love and Support</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Joe Furey</dd></div>
+<div><dt>编剧</dt><dd>Joe Furey, Howard S. Berger</dd></div>
+<div><dt>制片</dt><dd>Suzi Tunney</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个爱得近乎疯狂的喜剧故事。马丁·刘易斯的女友刚把他甩了，他的人生也毫无方向——直到他加入一个孤心人互助小组，遇见了拉塞尔。马丁答应帮拉塞尔追回失去的爱人，于是一连串倒霉经历把他引上一条曲折的自我发现之路。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_When_You_are_Gone_95fc70.jpg" alt="When You are Gone"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">当你离去</span><span class="orig">When You are Gone</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Rafael Altamira</dd></div>
+<div><dt>制片</dt><dd>Rafael Altamira, Elizabeth Diaz</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">妻子被绑架并杀害后，成为鳏夫的男人被她的鬼魂缠住，又开始遭到一个不明身份者的勒索。在这部悬疑惊悚片中，他一边与时间赛跑、试图拼起所有线索，一边渐渐失去对现实的把握。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt13501972/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="国际长片-INTERNATIONAL-FEATURE"><h2>国际长片（INTERNATIONAL FEATURE）</h2>
+<p>共 4 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_12_Months_of_KAI_8e7007.jpg" alt="12 Months of KAI"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">与KAI的十二个月</span><span class="orig">12 Months of KAI</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Mutsumi Kameyama</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">在东京做网络导演的京香得到一台私人照护人形机器人 KAI。KAI 渐渐学会了关于主人的种种事情，京香也一步步引导 KAI 拥有「作为物品的更多情感」。两人开始新生活，并结识另一位 PCH 主人 Shin。而京香意外地得到了「本不该被生下来的东西」。面对这场意料之外的「世界的变化」，两人将如何应对？</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Bone_Cage_ac85a5.jpg" alt="Bone Cage"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">骨笼</span><span class="orig">Bone Cage</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Taylor Olson</dd></div>
+<div><dt>制片</dt><dd>Melani Wood</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">杰米（泰勒·奥尔森 饰）在新斯科舍小镇上操作木材加工机，为制浆厂做皆伐作业。每个班次结束后，他都会走过自己造成的破坏，寻找受伤的动物并尽可能救下它们。影片改编自新斯科舍作家凯瑟琳·班克斯的舞台剧，是哈利法克斯演员兼电影人泰勒·奥尔森的首部长片，细腻地挖掘出这样一种悲剧：在乡村社区里、以毁坏自己环境为职业的年轻人，在下了班之后如何对待他们所爱的人。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Laws_of_the_Universe_The_Age_of_Eloh_c23fa2.jpg" alt="The Laws of the Universe - The Age of Elohim"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">宇宙法则：艾洛希姆时代</span><span class="orig">The Laws of the Universe - The Age of Elohim</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Isamu Imakake</dd></div>
+<div><dt>编剧</dt><dd>Sayaka Okawa</dd></div>
+<div><dt>制片</dt><dd>Ryuho Okawa, Kaoru Ota, Hisaaki Takeuchi, Yoichi Utebi</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">故事发生在 1.5 亿年前的地球。那时，各种外星生命在地球之神「艾洛希姆」之下彼此接纳、和睦共处。一天，一颗巨大的陨石高速飞向地球。在陨石撞击地球之前，来自织女星的女战士雅伊泽尔勉力护住地球免于毁灭，也挫败了来自宇宙黑暗面的达哈尔毁灭地球的计划。这场牵动整个宇宙、关乎地球存亡的战斗，结局将会如何？</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt15489976/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Paper_Dream_4aac47.jpg" alt="Paper Dream"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">纸上梦想</span><span class="orig">Paper Dream</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Koichi Izuhara</dd></div>
+<div><dt>制片</dt><dd>Naoya Ootani</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">「梦想可以成为活下去的理由，也可以成为去死的理由。」影片刻画兼职讲师的严酷现实——他们得不到终身教职来继续研究，直击日本学术体系的当代议题：学生贷款偿还、带有歧视的低薪，以及精神上的耗尽。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt2378411/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="纪录片-DOCUMENTARY"><h2>纪录片（DOCUMENTARY）</h2>
+<p>共 10 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_All_God_s_Children_2ef1fa.jpg" alt="All God’s Children"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">上帝所有的孩子</span><span class="orig">All God’s Children</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Robert Lemelson, Chisako Yokoyama Adair</dd></div>
+<div><dt>制片</dt><dd>Ninik Supartini, Annie Tucker</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">印尼有远超五十万名自闭症谱系儿童，他们在社交与沟通上有不同程度的困难。伊德里斯是一个不会说话的自闭症男孩，住在爪哇乡村，努力与村里的人沟通、建立连结。这是他的故事，也是这样一个故事：基层的残障意识运动、当地文化中的包容模式与宗教原则如何联合起来，更好地支持社区里的每一个成员。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_American_Good_Samaritans_58e501.jpg" alt="The American Good Samaritans"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">美国好撒玛利亚人</span><span class="orig">The American Good Samaritans</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Ara Mnatsakanyan</dd></div>
+<div><dt>编剧</dt><dd>Amber Karlins</dd></div>
+<div><dt>制片</dt><dd>Manvel Saribekyan</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">这是一个关于幸存者的故事，关于那些非凡的人——正是因为他们，亚美尼亚、希腊与亚述民族的残余才免于被彻底消灭。他们的使命是拯救人命。影片讲述那些在第一次世界大战期间为基督教民族提供无价援助的美国人文主义者。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt23049984/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Desire_to_Live_3ccc32.jpg" alt="The Desire to Live"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">求生之愿</span><span class="orig">The Desire to Live</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Mariam Avetisyan</dd></div>
+<div><dt>制片</dt><dd>Peter Bahlawanian</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">阿尔察赫原住民的故事——在与阿塞拜疆近来的 44 天战争之后，他们承受了生命与土地上的惨重损失。「活下去的渴望」实际上就是一项权利：在自己的土地上生活，免于战争、种族灭绝与反人类罪行的威胁。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14044472/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film noposter">
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">寻访格伦代尔医生之家</span><span class="orig">Discovering Glendale’s Doctors House</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>海报</dt><dd>官方与公开渠道均未检索到经逐条核验的对应海报（不采用近似图或他片图片替代）</dd></div>
+<div><dt>导演/制片</dt><dd>Russell W Harnden III</dd></div>
+<div><dt>编剧</dt><dd>Peter Rusch</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">《发现格伦代尔的医生之家》带观众以内部视角一瞥美国维多利亚时代。博物馆馆长彼得·鲁施主持这场趣味十足的历史导览，讲述这所宅子的来历，致敬投入复原工程的数千小时志愿工时，并探究其知名早期住户的生活。从界定其风格的建筑外观，到最精细的室内细节，鲁施一个建筑细节也不放过。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt29001013/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Love_Art_Revolution_ba8b7a.jpg" alt="Love Art Revolution"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">爱与艺术的革命</span><span class="orig">Love Art Revolution</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/制片</dt><dd>Felix Semper, Pablo Semper</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">艺术家费利克斯·森珀把他用独特可拉伸纸艺创作的民族英雄何塞·马蒂雕像带到古巴，并在哈瓦那与其他艺术家、歌手合作。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt15209520/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Motherland_e958af.jpg" alt="Motherland"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">故土</span><span class="orig">Motherland</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Vic Gerami</dd></div>
+<div><dt>制片</dt><dd>Vic Gerami, Henrick Vartanian</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">美国历经 106 年，才正式承认 1915 年奥斯曼土耳其人对亚美尼亚人的种族灭绝。2021 年 4 月 24 日，乔·拜登总统成为首位正式承认亚美尼亚种族灭绝、并重申要防止此类暴行再度发生的美国总统。悲剧的是，随着土耳其对亚美尼亚人持续的种族灭绝式攻击与族裔清洗——正如我们近来在阿尔察赫所见——历史正在重演。《祖国》透过亚美尼亚裔美国记者、LGBTQ+ 活动人士维克·杰拉米的视角，讲述这段仍在延续的悲惨篇章。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Open_Field_896c33.jpg" alt="Open Field"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">开阔球场</span><span class="orig">Open Field</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/制片</dt><dd>Kathy Kuras</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">认识四分卫萨米·格里萨费、旧金山 49 人队教练凯蒂·索尔斯，以及其他女子擒抱式橄榄球传奇——她们不顾一切地为了热爱而打球。加上名人堂跑卫弗兰科·哈里斯、三届职业碗球员乔治·基特尔与 49 人队主教练凯尔·沙纳汉的解说，《开放球场》讲述这些女人为追求卓越而在场上倾尽所有、赢得认可与尊重的故事。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Race_Epidemic_20bff8.png" alt="The Race Epidemic"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">种族疫病</span><span class="orig">The Race Epidemic</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Tony Shyu</dd></div>
+<div><dt>制片</dt><dd>Tony Shyu, Ronald Wong</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">荣获华裔美国人电影节最佳纪录片奖，《种族疫情》讲的是新冠疫情引发的另一场爆发——针对亚裔美国人的种族主义疫情。当一场被政治化的疫情席卷全国、总统称其为「中国病毒」，针对亚裔的袭击与仇恨上升并不意外。以某个族裔为一个病毒命名，会引发一场仇恨的疫情吗？还是说，问题藏在美国社会更深的地方？「不知历史者注定重蹈覆辙。」影片细致审视新冠疫情引发的、针对亚裔美国人的排外与种族主义。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14073688/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Rigged_0f27b5.jpg" alt="Rigged"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">暗箱</span><span class="orig">Rigged</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>编剧</dt><dd>Jim Wolfston</dd></div>
+<div><dt>制片</dt><dd>Jim Wolfston, Tracy Tracy MacDonald, Jill Thacker, Matt Zodrow</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">美国近年的高校招生丑闻，并非一个本应清正的体制中的偶发异常，而是揭开了一种美国高等教育文化：财富与影响力始终是主导价值。《操纵》检视这套偏爱财富的过时价值体系如何扩大贫富差距，从而侵蚀美国民主的未来。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Road_to_Julien_a0475e.jpg" alt="Road to Julien"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">10</span><span class="cn">通往朱利安的路</span><span class="orig">Road to Julien</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>制片</dt><dd>Kenzie Woodrow</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">疫情让一位年轻电影人无法见到刚出生的侄子，于是她开始记录自己历时数月、设法安全穿越全国、最终见到婴儿朱利安的尝试。</p>
+</div></article>
+</section>
+<section class="season" id="剧集-EP"><h2>剧集（EP）</h2>
+<p>共 6 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Glory_Injustice_07481f.jpg" alt="Glory &amp; Injustice"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">荣耀与不义</span><span class="orig">Glory &amp; Injustice</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Jamieson Tabb</dd></div>
+<div><dt>编剧</dt><dd>Melissa Jean Martinez-Areffi, Bella Zoe Martinez, AJ Areffi, Sean E Crouch</dd></div>
+<div><dt>制片</dt><dd>Melissa Jean Martinez-Areffi, Bella Zoe Martinez, Max Wong</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一份监护权申请书到来，13 岁的女孩「格洛丽」必须把陷入抑郁的父亲「不义勋爵」从深渊里拉出来，否则他们就将永远失去彼此。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt10643710/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Hold_For_Applause_46c2f8.jpg" alt="Hold For Applause"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">静候掌声</span><span class="orig">Hold For Applause</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Gerald B. Fillmore</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">封控期间，西班牙所有人每晚 8 点都在窗前鼓掌，向医护人员致谢。格雷格也想加入，但他太忙着解决一场国际网恋危机了。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_My_Sunshine_c2ac63.jpg" alt="My Sunshine"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">我心裡的太陽</span><span class="orig">My Sunshine</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>John F Uranday</dd></div>
+<div><dt>制片</dt><dd>John F Uranday, Bobby Cloud</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">妻儿的离世让查尔斯困在中间地带，努力把自己找回来。痛苦牢牢占据着他。</p>
+<div class="chips">
+<a class="chip douban" href="https://movie.douban.com/subject/36219521/" target="_blank" rel="noopener">豆瓣</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Nomad_4761a8.jpg" alt="Nomad"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">游牧者</span><span class="orig">Nomad</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/制片</dt><dd>Jose Infante</dd></div>
+<div><dt>编剧</dt><dd>Jamie Paolinetti</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">1877 年 8 月中旬的一个正午星期一，雷恩坐火车抵达加州纳尼亚镇。本地牧场主山姆注意到雷恩在他这安静的小镇上搅起麻烦，决定当面质问他的用意。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt10084832/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film noposter">
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">（标题待核）</span><span class="orig">One has a human meat addiction but hates ketchup, another has a ketchup addict…（官网此条片名字段为剧情简介文本，标题待核）</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>海报</dt><dd>官方与公开渠道均未检索到经逐条核验的对应海报（不采用近似图或他片图片替代）</dd></div>
+<div><dt>导演/编剧/制片</dt><dd>Pat Campo</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个 AI 机器人和它的主人靠侵入他人电脑、窃取重要电子文件为生。在一次惯常的行动中，他们偶然发现一块存有「EP」的硬盘。但 EP 究竟是什么？（注：官网此条片名字段与上一条重复，属页面串位。）</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Tomboy_13bb77.jpg" alt="Tomboy"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">假小子</span><span class="orig">Tomboy</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Meagan Noel Fulps</dd></div>
+<div><dt>制片</dt><dd>Katie Sponseller</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个年轻的篮球选手在公园的即兴比赛里被人误认成男孩，内心因此陷入矛盾。</p>
+</div></article>
+</section>
+<section class="season" id="剧情短片-DRAMA-SHORT"><h2>剧情短片（DRAMA SHORT）</h2>
+<p>共 9 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Aspirant_37b39e.jpg" alt="The Aspirant"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">求道者</span><span class="orig">The Aspirant</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Adam Orton</dd></div>
+<div><dt>编剧</dt><dd>Michael A. Levine</dd></div>
+<div><dt>制片</dt><dd>Michael A. Levine, Mirette Seireg</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">在未来的世界，一位「长老」——因休眠而衰老缓慢的治疗师兼祭司——在一位才华出众的年轻女子爱上他时，努力克制自己的情感。但随着两人的年龄差距缩小、社会陷入动荡，他们必须决定自己真正想要什么。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_The_Burden_9a5767.jpg" alt="The Burden"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">重負</span><span class="orig">The Burden</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Allan H. Johnson</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">一个孤独的女人。一只神秘的箱子。一段痛苦的旅程。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Fade_321527.jpg" alt="Fade"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">消逝</span><span class="orig">Fade</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Lin Zhou</dd></div>
+<div><dt>制片</dt><dd>Lin Zhou, Ran You</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">肖恩是位老人，世间万事他早已熟悉。他有自己的分析与看法，也预见过许多事情的结果。这一天，他在梦中看见了自己的命数。他以为那是命运的终点，可事情的结果却让他陷入对人生的困惑：这世上还有一些东西他永远无法理解——那就是人的情感与爱。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Fixer_40e297.jpg" alt="The Fixer"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">新闻线索</span><span class="orig">The Fixer</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Michael Schilf</dd></div>
+<div><dt>制片</dt><dd>Michael Schilf, Chase Kuker, Ryan D. Wood</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">《清算人》是一部犯罪动作剧情片：一名被胁迫的黑帮执行者，必须与杀害他妻子的蛇蝎杀手合作，才能救出女儿并摆脱一个虐待狂式的洛杉矶犯罪头目。</p>
+<div class="chips">
+<a class="chip douban" href="https://movie.douban.com/subject/26761184/" target="_blank" rel="noopener">豆瓣</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Grace_322678.jpg" alt="Grace"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">恩典</span><span class="orig">Grace</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Wrya Mahmood</dd></div>
+<div><dt>制片</dt><dd>Wrya Mahmood, Dana Mahmood</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一位残障者在母亲被诊断感染新冠后照料她。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt6163142/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_The_Last_Light_28ab04.jpg" alt="The Last Light"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">最后的光</span><span class="orig">The Last Light</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Dave Craighead</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">德里克在人生中似乎拥有了一切，他自己也清楚这一点。直到死去，他才了解到自己一生造成的影响，以及「活着」真正的意义。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt9845070/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Patisserie_876b77.jpg" alt="The Patisserie"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">甜品店</span><span class="orig">The Patisserie</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Annette Bedrossian, Ani Mikirdichian</dd></div>
+<div><dt>制片</dt><dd>Annette Bedrossian, Ani Mikirdichian, Michael Arter</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">雅各布是纽约的作家，作为大屠杀的第一代幸存者，他一直在寻找理解内心空洞的方式，于是踏上重走父母过往的旅程。与糕点店本地店主们的往来，让他的整个观念为之改变。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_The_Reliever_8a4d4c.jpg" alt="The Reliever"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">替班者</span><span class="orig">The Reliever</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Dexter Hemedez, Allan Ibanez</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个年轻的菲裔美国儿子，在无证父亲于洛杉矶机场被拘留后，被迫去照看一位年老、脾气坏、卧床不起的病人。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt26934495/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Sticky_Pinecones_349c13.jpg" alt="Sticky Pinecones"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">黏手的松果</span><span class="orig">Sticky Pinecones</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Travis Holt Hamilton</dd></div>
+<div><dt>编剧</dt><dd>Michael Coscia</dd></div>
+<div><dt>制片</dt><dd>Travis Holt Hamilton</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">清晨散步时，有人送给他一份礼物——一个微笑和一颗黏手的松果，从此改变了他的一生。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt13947242/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="喜剧短片-COMEDY-SHORT"><h2>喜剧短片（COMEDY SHORT）</h2>
+<p>共 8 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Billy_Kills_the_Internet_d6876d.jpg" alt="Billy Kills the Internet"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">比利消灭互联网</span><span class="orig">Billy Kills the Internet</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Lon Strickland</dd></div>
+<div><dt>编剧</dt><dd>Lon Strickland</dd></div>
+<div><dt>制片</dt><dd>Tom Strickland, Doug Bresler, Carol Walsh</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一种可怕的真菌（互联网）已在全宇宙蔓延，只有比利和他忠实的伙伴们能把它彻底终结。这部刺激的短片以对互联网的坚决拒绝让观众惊叹：奇幻特效、无可挑剔的声音设计，还有 1980 年代风格的音乐。别错过这部笑翻天的科幻奇幻史诗！</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt17504310/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Driverless_ad99ec.jpg" alt="Driverless"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">无人驾驶</span><span class="orig">Driverless</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Charles Pelletier</dd></div>
+<div><dt>制片</dt><dd>Stephen Foster</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">史上第一部没有司机的公路电影。当工人阶级一切好的一面，撞上企业百万富翁一切坏的一面，再加上技术一切出错的地方，必然的产物就是这部狂笑的新喜剧短片——它把美国企业界的轮胎全扎了。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt19872298/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Dr_Penelope_f4c36a.jpg" alt="Dr. Penelope"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">佩内洛普博士</span><span class="orig">Dr. Penelope</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Annika Hylmo</dd></div>
+<div><dt>制片</dt><dd>Annika Hylmo, Tom Rickman, Therese Lentz, Minna Madzunkova</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">心理学学生朱莉娅不情愿地接手母亲的诊所，用母亲工作时使用的木偶「佩内洛普博士」做通灵解读。但朱莉娅发现，佩内洛普博士会接管整场解读。她于是陷入既滑稽又严肃的处境，在其中质疑自己与自己的直觉。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt6786814/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_El_Fred_3560ba.jpg" alt="El Fred"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 4. 弗雷德</span><span class="orig">El Fred</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Adriana Ledesma</dd></div>
+<div><dt>编剧</dt><dd>Lianna Taylor</dd></div>
+<div><dt>制片</dt><dd>Sabrina Percario</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳喜剧短片（Best Comedy Short）·Lianna Taylor、Sabrina Percario（制片）</dd></div>
+</dl>
+<p class="abstract">一个并不那么「想象出来的」童年好友以古怪义警的身份回来，保护一位处境艰难的单亲妈妈和她被欺负的儿子。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_For_Pete_s_Sake_be30da.jpg" alt="For Pete’s Sake"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">看在皮特的份上</span><span class="orig">For Pete’s Sake</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Gerald B. Fillmore</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">吉姆快疯了，他在医院里待了永远那么久。当医生终于拿着检查结果到来，结果出人意料。这是一桩笑还是死的事。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt15157294/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Ghosted_783647.jpg" alt="Ghosted"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">鬼作祟</span><span class="orig">Ghosted</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Tracie Laymon</dd></div>
+<div><dt>制片</dt><dd>Tracie Laymon, Alex Lake</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">一个背负许多过往包袱的女人，爱上了一个被过去纠缠的男人。字面意义上的纠缠。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt15326988/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Ride_Share_b46eba.jpg" alt="Ride Share"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">拼车</span><span class="orig">Ride Share</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Nate Hapke</dd></div>
+<div><dt>编剧</dt><dd>Rosie Grace</dd></div>
+<div><dt>制片</dt><dd>Rosie Grace, Sophia Zach</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">为了更social一点，两个朋友发现自己总是一起拼车往返于朋友的聚会。一路下来，他们随意的友谊开始加深成某种 decidedly 更复杂的东西。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Soundman_2c9f96.jpg" alt="Soundman"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">录音师</span><span class="orig">Soundman</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Debi Bradshaw</dd></div>
+<div><dt>编剧</dt><dd>Elizabeth J. Musgrave</dd></div>
+<div><dt>制片</dt><dd>Frank Forte</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一位胆怯的鸟类学教授花了多年记录一种极罕见的鸟，却在她备受期待的演讲中出现技术故障，在极不耐烦的观众面前情绪崩溃——却也完成了自我发现。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt13286592/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="恐怖-惊悚短片-HORROR-THRILLER-SHORT"><h2>恐怖／惊悚短片（HORROR / THRILLER SHORT）</h2>
+<p>共 4 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Bodies_Will_Tumble_and_Roll_bdfd15.jpg" alt="Bodies Will Tumble and Roll"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">身躯翻覆</span><span class="orig">Bodies Will Tumble and Roll</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Eli Vazquez</dd></div>
+<div><dt>制片</dt><dd>Lauren Nichols</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">当一支问题重重的有色人种啦啦队被送去林中解决内部矛盾，她们必须学会成为一支团队，才能从连环杀手手中救下自己的教练。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt20518728/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Echoes_d3a88c.jpg" alt="Echoes"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">回声</span><span class="orig">Echoes</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Garrick Foxx, Natasha Makin</dd></div>
+<div><dt>编剧</dt><dd>Garrick Foxx</dd></div>
+<div><dt>制片</dt><dd>Garrick Foxx, Alex Iraheta, Lorenzo Gonzalez</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一群朋友去徒步旅行，回来时却很快发现：这个世界已经不一样了。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14954498/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_The_Evil_is_Inside_b40eef.jpg" alt="The Evil is Inside"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">邪在屋内</span><span class="orig">The Evil is Inside</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Martin Sharpe</dd></div>
+<div><dt>制片</dt><dd>Martin Sharpe, Benjamin Rigby</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一位刚离婚的父亲向朋友倾诉：他在家里一直看见恶魔。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt20454124/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Scraps_022012.jpg" alt="Scraps"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">残片</span><span class="orig">Scraps</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Tony J Rivas</dd></div>
+<div><dt>制片</dt><dd>Tony J Rivas, Sharon Reza</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个年轻女子去男友家拜访，却在这里懂得了「家」的含义。</p>
+</div></article>
+</section>
+<section class="season" id="动画短片-ANIMATED-SHORT"><h2>动画短片（ANIMATED SHORT）</h2>
+<p>共 6 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Adventures_with_the_Caretaker_18adde.jpg" alt="Adventures with the Caretaker"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">守护者奇遇记</span><span class="orig">Adventures with the Caretaker</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Peter Gardner</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个男人有一份秘密工作：照料大脚怪、尼斯湖水怪、雪人等生物。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt21938830/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film noposter">
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">骑士之梦</span><span class="orig">A Biker’s Dream</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>海报</dt><dd>官方与公开渠道均未检索到经逐条核验的对应海报（不采用近似图或他片图片替代）</dd></div>
+<div><dt>导演/编剧/制片</dt><dd>Ken Glaser</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">《一个骑车人的梦》是肯·格拉泽对自己毕生热爱之一——摩托车——的奇想式致敬。这部 3 分钟动画短片最初是一首诗，后来演变成一段独特的视听旅程，飞离被地面道路束缚的边界。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Hey_Toby_Hey_Owen_This_is_Not_Sponsored__efdb1d.jpg" alt="Hey Toby Hey Owen: This is Not Sponsored by Valvoline"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">嘿托比嘿欧文：本条非胜牌赞助</span><span class="orig">Hey Toby Hey Owen: This is Not Sponsored by Valvoline</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/制片</dt><dd>Owen Dennis</dd></div>
+<div><dt>编剧</dt><dd>Owen Dennis, Toby Jones, Madeline Queripel</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">欧文、托比和特邀嘉宾麦迪——三位失业的动画行业从业者——决定去看一部他们从没听说过的电影，顺便去 Valvoline 换个机油（同时确保让你知道这部卡通绝对没有 Valvoline 赞助）。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt23396618/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Reginald_the_Flying_Llama_b128e5.jpg" alt="Reginald the Flying Llama"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">飞天大羊驼雷金纳德</span><span class="orig">Reginald the Flying Llama</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Lauren Richmond</dd></div>
+<div><dt>编剧</dt><dd>Lauren Richmond</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一只名叫雷金纳德的羊驼有着高到天上的梦想，因为他想要的只是能飞。雷金纳德能否飞起来，还是注定要一生留在地面？</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Suddenly_1493de.jpg" alt="Suddenly"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">刹那间</span><span class="orig">Suddenly</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Nic Gregory</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">一道闪电从天空劈向地面的旅程，映照出「一生在眼前闪过」这句老话。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14904622/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Trojan_Horace_8037f4.jpg" alt="Trojan Horace"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 6. 特洛伊的贺拉斯</span><span class="orig">Trojan Horace</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Scott Graham</dd></div>
+<div><dt>编剧</dt><dd>Scott Graham, Ted Pratt</dd></div>
+<div><dt>制片</dt><dd>Allison Dean, Joel Reid, Astrid Williams</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳动画短片（Animated Short）·Scott Graham（导演）</dd></div>
+</dl>
+<p class="abstract">一群希腊武士试图穿过特洛伊城的城墙，却在一个糊里糊涂的特洛伊守卫面前无计可施。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt21036492/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="国际短片-INTERNATIONAL-SHORT"><h2>国际短片（INTERNATIONAL SHORT）</h2>
+<p>共 6 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Cocoon_2819d8.jpg" alt="Cocoon"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">青春簡單愛</span><span class="orig">Cocoon</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Yavar Darehzami</dd></div>
+<div><dt>制片</dt><dd>Samaneh Esmaeili</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">这个矮个子男人在媒体的影响下给自己造了一只人造肢体，长高了，走出家门——结果我们看到，所有人都很矮。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt10107222/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Disoriented_Guide_ouisi.jpg" alt="Disoriented Guide"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">迷途向导</span><span class="orig">Disoriented Guide</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Diego Mejia Lartilleux, Carolina Mejía Lartilleux</dd></div>
+<div><dt>制片</dt><dd>Andrea Reyes Retana, Carlos Isaías Perez, Ismael Capistran, Pablo Martinez</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">为了证明自己跟自家那一窝小偷是一路的，一个患哮喘的年轻人从豪宅里偷走几只贵重箱子；可抢劫出了岔子，他只好假扮导游以图脱身。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Djibril_s_Forest_af7ea3.jpg" alt="Djibril's Forest"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">吉布里尔的森林</span><span class="orig">Djibril's Forest</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Thomas Ceulemans</dd></div>
+<div><dt>编剧</dt><dd>Kristoff Leue</dd></div>
+<div><dt>制片</dt><dd>Kristoff Leue, Saydou Kalaga</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">吉布里尔是萨赫勒地区的年轻牧羊人，为了寻找祖父讲过无数遍的那片森林走了很远。他付出了高昂的代价：遭到背叛与欺辱，最后才发现那片森林早已不存在。但这时，他的父亲赶来帮他。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Dream_d3fc47.jpg" alt="Dream"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">梦想</span><span class="orig">Dream</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Armen Arutiunian</dd></div>
+<div><dt>制片</dt><dd>Zare Isayan</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">故事发生在 2020 年深秋亚美尼亚与阿塞拜疆交战期间的亚美尼亚乡村，跟随出租车司机阿尔托——他帮助一个自己在战时庇护过的难民家庭：一位母亲和她的三个孩子。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt11122698/" target="_blank" rel="noopener">IMDb</a>
+<a class="chip douban" href="https://movie.douban.com/subject/34848578/" target="_blank" rel="noopener">豆瓣</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Marie_Luise_f2084c.jpg" alt="Marie-Luise"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">玛丽-路易丝</span><span class="orig">Marie-Luise</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>编剧/制片</dt><dd>Marion H von Loewenstern</dd></div>
+<div><dt>导演</dt><dd>Hervine De Boodt</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">三个人，以及他们在彼此偶然相遇中映照出的命运。赫克托是任性的梦想家；玛丽-路易丝困在童年创伤里；伊娃是成功却不快乐的女演员，想逃离职业生活的浅薄。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Troubadours_Celestes_d29afc.jpg" alt="Troubadours Celestes"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">天上行吟诗人</span><span class="orig">Troubadours Celestes</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>编剧/制片</dt><dd>Marion H von Loewenstern</dd></div>
+<div><dt>导演</dt><dd>Hervine De Boodt</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个关于我们人类存在及其种种境况的故事，也关于那些往往超出我们想象与预期的可能性。我们身外与身内的世界都在变化，而我们全部的潜能就在于接纳，以及适应这些变化的柔韧。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt15712038/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="短片-SHORT"><h2>短片（SHORT）</h2>
+<p>共 10 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Chasing_Phantoms_3a4555.jpg" alt="Chasing Phantoms"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">追魅</span><span class="orig">Chasing Phantoms</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Greg Berg</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">反复梦见母亲之死的妮可被逼到崩溃边缘，她回到关系疏远的继父家中，希望他用自己的发明删掉这段纠缠她的记忆；可用下去之后，事情远超她所料——机器揭开了她生父当年究竟遭遇了什么。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14820560/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Coma_e8d900.jpg" alt="Coma"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">昏迷</span><span class="orig">Coma</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Aaron Adrian</dd></div>
+<div><dt>制片</dt><dd>Rania Sulfa</dd></div>
+<div><dt>译名来源</dt><dd>维基数据中文标签</dd></div>
+</dl>
+<p class="abstract">在一个重要的生意日里，伊莎贝尔因为父亲的消息突然来到医院——这个在她人生中大半缺席的男人正昏迷不醒。在那里她遇到了哥哥斯科特，自母亲去世后两人就断了联系。兄妹重逢，却继续为父亲争吵：伊莎贝尔冷漠，斯科特试着原谅。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt17308130/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Dreams_of_Ambivalence_f5c051.jpg" alt="Dreams of Ambivalence"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">矛盾的梦</span><span class="orig">Dreams of Ambivalence</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Ren Collantes</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个单身、不负责任、却有音乐天赋的父亲，在意识到年幼的儿子有潜力凭天赋在音乐上成功之后，开始努力支撑他。与此同时，这位父亲也意识到：自己也许是在借儿子实现未竟的梦。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Eternal_5153fe.jpg" alt="Eternal"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">永恒</span><span class="orig">Eternal</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/制片</dt><dd>Ivan Shalaev</dd></div>
+<div><dt>编剧</dt><dd>Ivan Shalaev, Greta Vislockyte</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个与父亲、祖父同住的男孩，试图弄明白铁门后那些房间里到底发生着什么。他想要改变这间公寓里住户们的命运。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt19496260/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_A_Life_Within_a0497a.jpg" alt="A Life Within"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">内里的生命</span><span class="orig">A Life Within</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Claire Imler, Mady Dever</dd></div>
+<div><dt>制片</dt><dd>Kylia LaMure</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一位年轻女子开始做居家照护护士，决心尽力做到最好，并渐渐与自己的病人结成一段独特的羁绊。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14370540/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Magician_Game_of_Detective_e183e6.jpg" alt="Magician: Game of Detective"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">魔术师：侦探游戏</span><span class="orig">Magician: Game of Detective</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Tanxuan Shi</dd></div>
+<div><dt>制片</dt><dd>Peipei Duan, Zeron Zhao</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一心想证明自己的中国魔术师张诚，在美国留学时被 FBI 探员斯托姆发现。他将凭变脸与中国传统戏法的本领，协助 FBI 抓捕精通变脸与易装的日本女盗「章鱼」。一场「变脸对变脸」的较量就此开始……</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_The_Normal_Girl_853828.jpg" alt="The Normal Girl"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">普通女孩</span><span class="orig">The Normal Girl</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Lasley Lui</dd></div>
+<div><dt>编剧</dt><dd>Lasley Lui</dd></div>
+<div><dt>制片</dt><dd>Kevin Li</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">悦是一名大学生，高中时被诊断出多囊卵巢综合征。不吃避孕药，她就没有规律的月经。悦生活在单亲家庭，和强势的母亲同住。在母亲心里，不能怀孕的女人就不算女人。在这样的压力下，悦渴望一次重生。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt36414650/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Pure_Modern_Love_90ae12.jpg" alt="Pure Modern Love"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">纯现代爱情</span><span class="orig">Pure Modern Love</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Katherine J. Espin</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一部默片，灵感来自乔治·格什温《蓝色狂想曲》的美妙乐章。我们跟随一对年轻情侣的后疫情爱情故事：他们住在同一栋公寓楼，却第一次才「遇见」彼此，并且要应对种种沟通错位，让一场简单的约会迟迟无法成行。他们黑白分明的日常，最终也许、或者不会绽放出色彩。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt13931688/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Saving_the_Caretakers_d7618f.jpg" alt="Saving the Caretakers"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">拯救照护者</span><span class="orig">Saving the Caretakers</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/制片</dt><dd>Mariana Gomez</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">戈麦斯·鲁伊斯一家本已在应付多重难处：一个自闭症儿子、与刚被诊断出精神疾病的女儿之间有毒的关系；如今他们又要面对新的挑战——新冠，全家必须一起努力，比以往任何时候都更坚强。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt14602408/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_To_Be_Traumatized_d096f2.jpg" alt="To Be Traumatized"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">10</span><span class="cn">创伤之后</span><span class="orig">To Be Traumatized</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Shelby Stewart</dd></div>
+<div><dt>制片</dt><dd>Emily McTyre</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">《留下创伤》是一位年轻女子的自传式旅程：在医生的一次疏忽之后，她穿行于伤害与疗愈之间。在一次心理治疗中，她拆解自己最创伤的那段记忆，以一串梦一般的片段呈现出来。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt19767070/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+</section>
+<section class="season" id="超短片-SHORT-SHORT"><h2>超短片（SHORT SHORT）</h2>
+<p>共 9 部 · 获奖 0 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_9_Minutes_8a3ea5.jpg" alt="9 Minutes"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">九分钟</span><span class="orig">9 Minutes</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Gabrielle Archambault</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一颗小行星正冲向地球，一位科学家和一位视频聊天应召女郎为「人与人之间的连结」做最后一次努力。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Addictions_972d6b.jpg" alt="Addictions"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">瘾</span><span class="orig">Addictions</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧/制片</dt><dd>Sergei Stern</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个有「人肉瘾」却讨厌番茄酱，另一个有番茄酱瘾却讨厌人肉。谁先妥协？这个超现实的故事是不是某种隐喻……由你判断。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt30027108/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Preservation_24ea2c.jpg" alt="Preservation"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">守护</span><span class="orig">Preservation</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>编剧/制片</dt><dd>Laura Schuman</dd></div>
+<div><dt>导演</dt><dd>Harlow Schuman</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一部关于年少爱情、拯救海洋，以及守护我们在意之物需要付出多少努力的短片。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_An_Qing_97152a.jpg" alt="An Qing"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">4</span><span class="cn">安晴</span><span class="orig">An Qing</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Riri He</dd></div>
+<div><dt>制片</dt><dd>Jia Shi</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">大学毕业那天，住在得州达拉斯的女孩安庆收到了几年前去世的母亲留下的一封信。透过这封信，她得知了自己被收养的真相。安庆决定回中国寻找亲生父母。然而在离开之前，她必须面对养父的强烈反对。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_Shutter_104623.jpg" alt="Shutter"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">5</span><span class="cn">快门</span><span class="orig">Shutter</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Lua Maria</dd></div>
+<div><dt>编剧</dt><dd>Kat Szabo</dd></div>
+<div><dt>制片</dt><dd>Jonathan Tirado</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">摄影系新生亚历克斯从学校借出一台相机，却发现这台相机里装的不只是胶片。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Thoughts_and_Prayers_0921da.jpg" alt="Thoughts and Prayers"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">6</span><span class="cn">思念与祈祷</span><span class="orig">Thoughts and Prayers</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Lisa Gold</dd></div>
+<div><dt>编剧</dt><dd>Terry Rossio</dd></div>
+<div><dt>制片</dt><dd>Meghan Anne Smith, Mike Colon, Phil Fischer</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">今日待办：吃早饭、去上班／上学、中弹。呵——</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_The_Twin_eb4aac.jpg" alt="The Twin"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">7</span><span class="cn">双生</span><span class="orig">The Twin</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Aline Lino</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一对持怀疑态度的夫妻决定在僻静的山中尝试一个超自然游戏。出乎意料的是，他们的疑问就要被解答了。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt12390572/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Viktoriya_a85742.jpg" alt="Viktoriya"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">8</span><span class="cn">维多利亚</span><span class="orig">Viktoriya</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Harmony Smith</dd></div>
+<div><dt>制片</dt><dd>Tony Peña, Owen Beste</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一位与家人分离的年轻女子，必须找到一条安全的路，逃出她战火中的祖国。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_The_White_Rose_2ed2ba.jpg" alt="The White Rose"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">9</span><span class="cn">白玫瑰</span><span class="orig">The White Rose</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Ian Kim</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一个关于以散发传单抵抗纳粹的德国学生的故事，以定格动画呈现，经由前成员乔治·J·维滕斯坦的讲述。</p>
+</div></article>
+</section>
+<section class="season" id="综艺类超短片-VARIETY-SHORT-SHORT"><h2>综艺类超短片（VARIETY SHORT SHORT）</h2>
+<p>共 4 部 · 获奖 1 部 · 组内按英文片名 A-Z（忽略 The / A / An）</p>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Good_Vibes_8f9a99.jpg" alt="Good Vibes"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">1</span><span class="cn">好心情</span><span class="orig">Good Vibes</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/制片</dt><dd>Xiang "Shawn" Cao</dd></div>
+<div><dt>编剧</dt><dd>Dede Harlan</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">《美好共振》是一首关于挣脱压力、真正为自己而活的歌。MV 里，一名太空人逃出令他窒息飞船，变成游戏世界中的「人生玩家」。当太空与游戏世界相撞、流星出现在游戏世界中，时间与空间混为一体，他的人生在游戏世界里成了真实。</p>
+<div class="chips">
+<a class="chip imdb" href="https://www.imdb.com/title/tt20765840/" target="_blank" rel="noopener">IMDb</a>
+</div>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_I_Wish_I_Could_Dance_2600d7.jpg" alt="I Wish I Could Dance"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">2</span><span class="cn">我多想跳舞</span><span class="orig">I Wish I Could Dance</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演/编剧</dt><dd>Tigran Sargsyan</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">（注：官网此条梗概字段串位，实际填的是下一部影片的片名《Meet Me at the Barre》。）</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/omdb_The_Little_Man_17e662.jpg" alt="The Little Man"></div>
+<div class="body">
+<h4 class="fname"><span class="idx">3</span><span class="cn">小人</span><span class="orig">The Little Man</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>导演</dt><dd>Richard Kuller</dd></div>
+<div><dt>编剧</dt><dd>Richard Kuller, William Hughes Mearns, Bernard Hanighen, Harold Adamson</dd></div>
+<div><dt>制片</dt><dd>Richard Kuller, Gregory Gast, Suzanne Collins</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+</dl>
+<p class="abstract">一位大学讲师来到校园、打算独自在舞蹈室练功，却遇上了似乎是自己的其他版本。</p>
+</div></article>
+<article class="film">
+<div class="poster"><img loading="lazy" src="giff_media/2022/web_Meet_Me_at_the_Barre_1e04e7.jpg" alt="Meet Me at the Barre"></div>
+<div class="body">
+<h4 class="fname"><span class="cn">⭐ 4. 把杆边等我</span><span class="orig">Meet Me at the Barre</span><span class="yr">（2022）</span></h4>
+<dl class="fields">
+<div><dt>编剧/制片</dt><dd>Cynthia Gravinese</dd></div>
+<div><dt>导演</dt><dd>Vera Wagman, Dawn Cobalt, Jill Remez, Karen Bankhead</dd></div>
+<div><dt>译名来源</dt><dd>翻译版·非官方</dd></div>
+<div><dt>奖项</dt><dd>⭐ 最佳综艺短剧／网络剧（Best Variety Short Web Series）·Cynthia Gravinese</dd></div>
+</dl>
+<p class="abstract">当她大学时代的恋人为了一个千禧一代女孩离开她之后，这位不再抱有幻想的新近离婚女性，在当地基督教青年会找到慰藉——和一群协调性不错、以及不太协调的「舞者」一起，跟着一位前百老汇舞者在把杆边练功，再到另一家酒吧「快乐之地」借酒消愁。</p>
+</div></article>
+</section>
+</main>
+<nav class="toc"><div class="t">目录</div><a class="" href="#类别概览-按长片-中片-短片-超短片-剧本排序">类别概览（按长片 → 中片 → 短片 → 超短片 → 剧本排序）</a><a class="" href="#长片-FEATURE-FILMS">长片（FEATURE FILMS）</a><a class="" href="#国际长片-INTERNATIONAL-FEATURE">国际长片（INTERNATIONAL FEATURE）</a><a class="" href="#纪录片-DOCUMENTARY">纪录片（DOCUMENTARY）</a><a class="" href="#剧集-EP">剧集（EP）</a><a class="" href="#剧情短片-DRAMA-SHORT">剧情短片（DRAMA SHORT）</a><a class="" href="#喜剧短片-COMEDY-SHORT">喜剧短片（COMEDY SHORT）</a><a class="" href="#恐怖-惊悚短片-HORROR-THRILLER-SHORT">恐怖／惊悚短片（HORROR / THRILLER SHORT）</a><a class="" href="#动画短片-ANIMATED-SHORT">动画短片（ANIMATED SHORT）</a><a class="" href="#国际短片-INTERNATIONAL-SHORT">国际短片（INTERNATIONAL SHORT）</a><a class="" href="#短片-SHORT">短片（SHORT）</a><a class="" href="#超短片-SHORT-SHORT">超短片（SHORT SHORT）</a><a class="" href="#综艺类超短片-VARIETY-SHORT-SHORT">综艺类超短片（VARIETY SHORT SHORT）</a></nav>
+</div>
+<footer>本档案据影展官网与官方存档页逐条整理；站外链接仅保留可确证条目页，查证不到者不作链接。</footer>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function onScroll(){
+    var y=window.scrollY+120,idx=-1;
+    for(var i=0;i<secs.length;i++){if(secs[i]&&secs[i].offsetTop<=y)idx=i;}
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body></html>
